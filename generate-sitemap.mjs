@@ -9,6 +9,16 @@ import dotenv from "dotenv";
 
 dotenv.config({ path: ".env.local" });
 
+// Only production (published) builds need a sitemap. Draft builds (local dev,
+// the Vercel `preview` branch) skip it, so they need no public token and never
+// overwrite the tracked public/sitemap.xml.
+if (process.env.REACT_APP_STORYBLOK_VERSION !== "published") {
+  console.log(
+    `Skipping sitemap (REACT_APP_STORYBLOK_VERSION=${process.env.REACT_APP_STORYBLOK_VERSION}).`
+  );
+  process.exit(0);
+}
+
 // ─── CONFIG ────────────────────────────────────────────────────────────────────
 const STORYBLOK_TOKEN = process.env.REACT_APP_STORYBLOK_PUBLIC_TOKEN;
 if (!STORYBLOK_TOKEN) throw new Error("STORYBLOK_PUBLIC_TOKEN not found in .env");
