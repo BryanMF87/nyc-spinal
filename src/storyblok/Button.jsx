@@ -81,7 +81,10 @@ const Button = ({ blok }) => {
   };
 
 
-  const { bg, text: textColor, hoverBg, border, hoverText } = typeStyles[type][variant];
+  // Storyblok saves a cleared dropdown as "", which skips the defaults above.
+  // Fall back to primary/filled instead of crashing the whole page.
+  const { bg, text: textColor, hoverBg, border, hoverText } =
+    typeStyles[type]?.[variant] ?? typeStyles.primary.filled;
 
   const borderRadiusClass = radiusOptions[borderRadius];
   const sizeClass = sizeOptions[size] || "px-6 py-3";
