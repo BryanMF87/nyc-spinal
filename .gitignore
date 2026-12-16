@@ -25,3 +25,8 @@ yarn-error.log*
 # HTTPS Proxy certificates
 localhost.pem
 localhost-key.pem
+
+# Next.js
+/.next
+/out
+next-env.d.ts

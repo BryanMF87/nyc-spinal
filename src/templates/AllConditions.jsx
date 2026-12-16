@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { render } from "storyblok-rich-text-react-renderer";
 import { Link } from 'react-router-dom';
 import { Search, ChevronRight } from 'lucide-react';
 
@@ -79,7 +80,12 @@ const AllConditions = ({blok}) => {
                     <h3 className="text-xl font-semibold text-blue-900 group-hover:text-blue-600 transition-colors duration-300">
                       {condition.name}
                     </h3>
-                    <p className="text-gray-600">{condition.content.description}</p>
+                    {/* description is a rich-text field: render it, don't print the object */}
+                    <div className="text-gray-600 richtext">
+                      {typeof condition.content.description === "string"
+                        ? condition.content.description
+                        : render(condition.content.description)}
+                    </div>
                     <div className="flex items-center text-blue-600 font-medium">
                       {blok.button_text}
                       <ChevronRight className="ml-2 w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300" />

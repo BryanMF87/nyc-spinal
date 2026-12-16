@@ -57,12 +57,13 @@ const Hero = ({blok}) => {
 
       
       <div
-        className="absolute inset-0 opacity-20"
+        // Grid size via Tailwind breakpoints (md = 768px) instead of reading
+        // window.innerWidth during render, which fails when pre-rendering.
+        className="absolute inset-0 opacity-20 bg-[length:30px_30px] md:bg-[length:50px_50px]"
         style={{
           backgroundImage:
             'linear-gradient(0deg, transparent 24%, rgba(0, 98, 177, 0.3) 25%, rgba(0, 98, 177, 0.3) 26%, transparent 27%, transparent 74%, rgba(0, 98, 177, 0.3) 75%, rgba(0, 98, 177, 0.3) 76%, transparent 77%, transparent), ' +
             'linear-gradient(90deg, transparent 24%, rgba(0, 98, 177, 0.3) 25%, rgba(0, 98, 177, 0.3) 26%, transparent 27%, transparent 74%, rgba(0, 98, 177, 0.3) 75%, rgba(0, 98, 177, 0.3) 76%, transparent 77%, transparent)',
-          backgroundSize: window.innerWidth < 768 ? '30px 30px' : '50px 50px',
           transform: `translate(${mousePosition.x * 30}px, ${mousePosition.y * 30}px) rotate(${scrollY * 0.02}deg)`,
         }}
       />

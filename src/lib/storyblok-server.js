@@ -1,0 +1,81 @@
+// Server-only Storyblok access. Tokens are read here and never reach the browser.
+import "server-only";
+import crypto from "crypto";
+import { cache } from "react";
+import { apiPlugin } from "@storyblok/js"; // same version @storyblok/react 5.4.4 uses
+
+// 'component.field' pairs whose story references Storyblok should resolve
+export const RELATIONS = [
+  "services_grid.services",
+  "conditions_page.conditions",
+  "procedures_page.procedures",
+];
+
+const SPACE_ID = "296154492299094";
+export const isExport = process.env.BUILD_MODE === "export";
+
+// TODO(Phase 1): drop the REACT_APP_* fallbacks once Vercel/.env.local use the new names.
+const publicToken =
+  process.env.STORYBLOK_PUBLIC_TOKEN || process.env.REACT_APP_STORYBLOK_PUBLIC_TOKEN;
+const previewToken =
+  process.env.STORYBLOK_PREVIEW_TOKEN || process.env.REACT_APP_STORYBLOK_PREVIEW_TOKEN;
+
+// The SDK's apiPlugin returns an independent client per call, so we can hold
+// one client per token. No in-memory cache: drafts must always be fresh.
+const clients = {};
+function client(token) {
+  if (!token) throw new Error("Missing Storyblok access token.");
+  clients[token] ??= apiPlugin({
+    apiOptions: { accessToken: token, region: "eu", cache: { type: "none" } },
+  }).storyblokApi;
+  return clients[token];
+}
+
+/**
+ * True only for a genuine Visual Editor request. Storyblok signs the preview URL with
+ * sha1(space_id:preview_token:timestamp); we recompute it with the preview token, which
+ * only the server knows. Never true in export builds.
+ */
+export function isValidEditorRequest(searchParams = {}) {
+  if (isExport || !previewToken) return false;
+  const spaceId = searchParams["_storyblok_tk[space_id]"];
+  const timestamp = searchParams["_storyblok_tk[timestamp]"];
+  const token = searchParams["_storyblok_tk[token]"];
+  if (!spaceId || !timestamp || !token || String(spaceId) !== SPACE_ID) return false;
+
+  const ageSeconds = Math.floor(Date.now() / 1000) - Number(timestamp);
+  if (!(ageSeconds >= 0 && ageSeconds < 3600)) return false;
+
+  const expected = crypto
+    .createHash("sha1")
+    .update(`${spaceId}:${previewToken}:${timestamp}`)
+    .digest("hex");
+  return (
+    expected.length === String(token).length &&
+    crypto.timingSafeEqual(Buffer.from(expected), Buffer.from(String(token)))
+  );
+}
+
+/** Returns the story, or null when Storyblok answers 404. Other errors are thrown. */
+export const getStory = cache(async (slug, draft = false) => {
+  const api = client(draft ? previewToken : publicToken);
+  try {
+    const { data } = await api.get(`cdn/stories/${slug}`, {
+      version: draft ? "draft" : "published",
+      resolve_relations: RELATIONS.join(","),
+      ...(draft && { cv: Date.now() }),
+    });
+    return data.story;
+  } catch (error) {
+    if (error?.status === 404) return null;
+    throw error;
+  }
+});
+
+/** Every published page slug, for generateStaticParams. */
+export async function getAllPageSlugs() {
+  const links = await client(publicToken).getAll("cdn/links", { version: "published" });
+  return links
+    .filter((link) => !link.is_folder && link.slug !== "global-settings")
+    .map((link) => link.slug);
+}
