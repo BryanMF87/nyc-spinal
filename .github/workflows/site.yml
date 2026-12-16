@@ -1,0 +1,101 @@
+# Builds the static export, tests it, packages it, and (only once GoDaddy
+# secrets exist) uploads it to GoDaddy. Vercel builds its own deployments
+# separately; this workflow never deploys to Vercel.
+name: Site
+
+on:
+  push:
+    branches: [main, preview, nextjs]
+  pull_request:
+  workflow_dispatch: # the "Deploy now" button (Actions tab -> Site -> Run workflow)
+  repository_dispatch:
+    types: [storyblok-publish] # reserved for the Storyblok webhook relay at handoff
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and test the export
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      STORYBLOK_PUBLIC_TOKEN: ${{ secrets.STORYBLOK_PUBLIC_TOKEN }}
+      ALLOW_INDEXING: ${{ github.ref == 'refs/heads/main' && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check .htaccess matches docs/REDIRECT_MAP.md
+        run: npm run htaccess && git diff --exit-code public/.htaccess
+      - name: Build static export
+        run: npm run build:export
+      - name: Smoke test
+        run: npm run test:export
+      - name: Apache test (.htaccess, 404, redirects, headers)
+        run: bash scripts/apache-test.sh
+      - name: Package site.zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: out/
+          include-hidden-files: true # keep .htaccess
+          retention-days: 14
+
+  deploy-godaddy:
+    name: Deploy to GoDaddy
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # One upload at a time; a newer trigger waits, older waiting ones are dropped.
+    concurrency:
+      group: godaddy-deploy
+      cancel-in-progress: false
+    env:
+      SFTP_HOST: ${{ secrets.GODADDY_SFTP_HOST }}
+      SFTP_USER: ${{ secrets.GODADDY_SFTP_USER }}
+      SFTP_PASSWORD: ${{ secrets.GODADDY_SFTP_PASSWORD }}
+      SFTP_PATH: ${{ vars.GODADDY_SFTP_PATH || 'public_html' }}
+      DELETE_STALE: ${{ vars.GODADDY_DELETE_STALE || 'false' }}
+      SUCURI_API_KEY: ${{ secrets.SUCURI_API_KEY }}
+      SUCURI_API_SECRET: ${{ secrets.SUCURI_API_SECRET }}
+    steps:
+      - name: Skip until GoDaddy credentials exist
+        id: gate
+        run: |
+          if [ -z "$SFTP_HOST" ] || [ -z "$SFTP_USER" ] || [ -z "$SFTP_PASSWORD" ]; then
+            echo "GoDaddy secrets not set: skipping deploy (see docs/NEXTJS_MIGRATION_PLAN.md, Handoff)."
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.gate.outputs.enabled == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: out
+      - name: Upload over SFTP
+        if: steps.gate.outputs.enabled == 'true'
+        run: |
+          sudo apt-get install -y -qq lftp >/dev/null
+          # Deleting remote files the build no longer has is opt-in
+          # (repo variable GODADDY_DELETE_STALE=true) and never touches
+          # .well-known or cgi-bin.
+          DEL=""; [ "$DELETE_STALE" = "true" ] && DEL="--delete"
+          lftp -u "$SFTP_USER","$SFTP_PASSWORD" "sftp://$SFTP_HOST" -e "
+            set sftp:auto-confirm yes; set net:max-retries 3;
+            mirror --reverse --only-newer --parallel=4 $DEL \
+              --exclude-glob .well-known/ --exclude-glob cgi-bin/ \
+              out/ $SFTP_PATH/; bye"
+      - name: Clear Sucuri cache
+        if: steps.gate.outputs.enabled == 'true' && env.SUCURI_API_KEY != ''
+        # Sucuri WAF API v2; confirm the call against Sucuri's docs at handoff.
+        run: |
+          curl -sf -X POST "https://waf.sucuri.net/api?v2" \
+            --data-urlencode "k=$SUCURI_API_KEY" \
+            --data-urlencode "s=$SUCURI_API_SECRET" \
+            --data-urlencode "a=clear_cache"
