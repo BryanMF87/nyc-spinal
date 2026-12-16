@@ -1,6 +1,6 @@
 # Migration plan: Create React App → Next.js, with production on GoDaddy
 
-Status: approved direction, not started (updated 2026-12-16). Nothing in this plan has been implemented yet.
+Status: **Phase 0 passed (2026-12-16).** The proof of concept is on the `nextjs` branch. Next up: Phases 1–2.
 
 ## 1. Context and constraints
 
@@ -85,6 +85,21 @@ Checked on 2026-12-16 with read-only requests to https://nyspinaldisorders.com:
 | Security headers | Partly: set in `.htaccess`, which takes effect at handoff |
 | Leftover debug logs, unused dependencies, dead files | Closed during the port |
 
+## Phase 0 results (2026-12-16)
+
+| Check | Result |
+|---|---|
+| Old URL inventory | 85 live URLs: 13 unchanged and 72 that move. See [REDIRECT_MAP.md](REDIRECT_MAP.md); 23 rows matched by hand still need confirming. |
+| Legacy templates in use | Only `condition`, `procedure`, `conditions_page` and `procedures_page`. The other 17 in `src/templates` are deleted, not ported. |
+| Webhooks | Storyblok can't send custom headers; the free plan has no signing secret; failed webhooks are never retried. **Decision:** a relay API route that checks a secret in the URL, plus a "Deploy now" button and a nightly build as a safety net. |
+| SDK and framework | **Decision: Next.js 15 with `@storyblok/react` 5.4.4** (v5 supports Next 13–15, not 16). Fetching uses `apiPlugin` from `@storyblok/js` 4.2.4, the same version the SDK uses; the SDK's `/rsc` entry is avoided because it contains a server action, which static export rejects. Moving to Next.js 16 and SDK v8 comes later, as a separate step. |
+| Static export | ✅ All 85 pages plus `404.html`. Real content in the HTML. No tokens anywhere in `out/`. |
+| Draft and live editing | ✅ Passed in the Visual Editor on Vercel: the page loads, clicking a blok selects it, typing updates live, saved drafts persist, and drafts are not visible to the public. **Change from plan:** no draft-mode cookie. Each request's `_storyblok_tk` signature is checked on the server, so iframe cookie blocking doesn't matter and no `pageExtensions` trick is needed. |
+| Real 404 | ✅ HTTP 404 in server mode. On GoDaddy it will come from `ErrorDocument` in `.htaccess`. |
+| Pre-rendering caught real bugs | `/all-conditions` crashed on the current site (a rich-text object was printed as text) and is now fixed. The Hero read `window` during render; it now uses Tailwind breakpoints. |
+| Not yet verified | Live editing on a page with related stories. Moved to Phase 4. |
+| Local environment | Windows Application Control blocks Next's native SWC binary, so local builds use the slower WebAssembly fallback. Vercel isn't affected. |
+
 ## 7. Phases
 
 Work happens on a new `nextjs` branch created from `preview`. The current Create React App site keeps running on `preview` and `main` until Phase 6.
@@ -127,9 +142,10 @@ Work happens on a new `nextjs` branch created from `preview`. The current Create
 - `app/sitemap.js` and `app/robots.js` replace `generate-sitemap.mjs`. `robots` disallows everything unless `ALLOW_INDEXING=true`.
 
 ### Phase 4: Preview on Vercel (server mode)
-- A draft-mode route checks Storyblok's editor signature (`_storyblok_tk`, a SHA-1 hash of space ID, preview token and timestamp) before enabling drafts.
+- ✅ Done in Phase 0: each request's `_storyblok_tk` signature (a SHA-1 hash of space ID, preview token and timestamp, under an hour old) is checked on the server before draft content is served. No cookie.
 - Live editing uses the SDK's documented approach (`StoryblokPreview` in v8, or `useStoryblokState` in v5). No hand-written bridge code.
-- Update the Visual Editor URL in Storyblok to point at the draft route.
+- When `nextjs` replaces `preview`, the existing Visual Editor URL keeps working unchanged.
+- Still to verify: live editing on a page with related stories.
 - **Check:** the preview token appears in **no** JavaScript file served by the preview.
 
 ### Phase 5: Production pipeline (GitHub Actions)
