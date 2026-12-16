@@ -1,7 +1,9 @@
 import { StoryblokComponent } from "@storyblok/react";
 import { sbImage } from "@/lib/sb-image";
+import { useHeadingTag } from "@/lib/heading-level";
 
 const FeaturedDoctorCardOverlay = ({blok}) => {
+  const H = useHeadingTag("item"); // level follows the page structure
   
   if (!blok) return null; // safety check
   
@@ -26,9 +28,9 @@ const FeaturedDoctorCardOverlay = ({blok}) => {
           <div className="absolute inset-0 bg-gradient-to-r from-sky-500/20 via-[#0062B1]/20 to-[#003666]/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
           <div className="relative">
-            <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
+            <H className="text-2xl md:text-3xl font-bold text-white mb-2">
               {name}
-            </h3>
+            </H>
 
             {title && (
               <p className="text-lg md:text-xl text-white mb-1">

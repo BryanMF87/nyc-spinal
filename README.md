@@ -123,6 +123,15 @@ Documentation: https://www.storyblok.com/docs/guide/introduction
 3. Register it in `src/lib/storyblok-components.js`. The key is the Storyblok technical name.
 4. Until it's registered, the editor shows a "No React component for …" notice in its place.
 
+## Heading levels
+Never hard-code `<h2>`–`<h6>` in a blok. Levels are automatic (`src/lib/heading-level.js`), so pages always have one `<h1>` (the hero's title) and no skipped levels:
+- **A card or list item's heading:** `const H = useHeadingTag("item")`, then `<H className="…">`. With the Heading component: `<Heading … kind="item" />`.
+- **A section-style title:** `kind="title"`.
+- **A blok that draws a heading and then renders nested bloks:** wrap the nested bloks in `<ContentBelow level={…} bloks={body}>` (see `SubSection.jsx`).
+- **A blok that is a section:** wrap its body in `<SectionLevel bloks={body}>` (see `SectionWrapper.jsx`).
+
+The smoke test and the accessibility scan fail if a page has no `<h1>`, more than one, or skips a level.
+
 ## Rich text
 Uses [storyblok-rich-text-react-renderer](https://www.npmjs.com/package/storyblok-rich-text-react-renderer):
 ```jsx

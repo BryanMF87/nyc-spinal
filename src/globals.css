@@ -34,27 +34,33 @@ This defines STRUCTURE, not theme colors
 
   /* Heading structure (no colors here) */
 
-  .richtext h1 {
+  .richtext h1,
+  .richtext .rt-h1 {
     @apply text-5xl font-bold leading-[1.25] md:text-6xl;
   }
 
-  .richtext h2 {
+  .richtext h2,
+  .richtext .rt-h2 {
     @apply text-3xl font-bold leading-[1.25];
   }
 
-  .richtext h3 {
+  .richtext h3,
+  .richtext .rt-h3 {
     @apply text-xl font-bold leading-[1.25];
   }
 
-  .richtext h4 {
+  .richtext h4,
+  .richtext .rt-h4 {
     @apply text-lg font-semibold;
   }
 
-  .richtext h5 {
+  .richtext h5,
+  .richtext .rt-h5 {
     @apply text-base font-semibold leading-6;
   }
 
-  .richtext h6 {
+  .richtext h6,
+  .richtext .rt-h6 {
     @apply text-sm font-semibold leading-5;
   }
 

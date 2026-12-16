@@ -19,7 +19,7 @@ export function BasicCard({ blok }) {
   const shadowClass = shadow ? "shadow-lg" : "";
 
   const CardHeading = heading && (
-    <Heading title={heading} as="h3" variant="card" />
+    <Heading title={heading} kind="item" variant="card" />
   );
 
   const Icon = icon.icon && (

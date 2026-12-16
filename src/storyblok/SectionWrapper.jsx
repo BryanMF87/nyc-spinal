@@ -1,6 +1,7 @@
 import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
 import { getThemeClass } from "./themeClass.js";
 import { sbSrc } from "@/lib/sb-image";
+import { SectionLevel } from "@/lib/heading-level";
 
 export default function SectionWrapper({ blok }) {
 
@@ -65,9 +66,11 @@ export default function SectionWrapper({ blok }) {
 
         {/* Body block */}
         <div className={`grid grid-cols-1 ${gapClass}`}>
-          {blok.body?.map((nestedBlok) => (
-            <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
-          ))}
+          <SectionLevel bloks={blok.body}>
+            {blok.body?.map((nestedBlok) => (
+              <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
+            ))}
+          </SectionLevel>
         </div>
       </div>
     </section>

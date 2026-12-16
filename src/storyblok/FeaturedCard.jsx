@@ -1,7 +1,9 @@
 import { storyblokEditable, StoryblokComponent } from "@storyblok/react"
 import { sbImage } from "@/lib/sb-image";
+import { useHeadingTag } from "@/lib/heading-level";
 
 export default function FeaturedCard ({blok}) {
+  const H = useHeadingTag("item"); // level follows the page structure
     return (
         <div 
             {...storyblokEditable(blok)}
@@ -19,7 +21,7 @@ export default function FeaturedCard ({blok}) {
                     </div>
                 </div>
                 <div className="md:col-span-2 space-y-6">
-                    <h2 className="text-2xl md:text-3xl font-bold">{blok.heading}</h2>
+                    <H className="text-2xl md:text-3xl font-bold">{blok.heading}</H>
                     <p className="text-lg">{blok.description}</p>
                     {blok.button?.map((blok) => (
                         <StoryblokComponent blok={blok} key={blok._uid} />

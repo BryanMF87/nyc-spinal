@@ -4,7 +4,7 @@ import { sbImage } from "@/lib/sb-image";
 
 const LogoList = ({ blok }) => (
   <div className="mx-auto w-full">
-    <Heading title={blok.heading} as="h3" variant="label" />
+    <Heading title={blok.heading} kind="item" variant="label" />
 
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 place-items-center gap-6 mt-4">
       {(blok.logos || []).map((logo) => (

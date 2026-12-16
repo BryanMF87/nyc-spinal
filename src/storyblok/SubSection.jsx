@@ -1,5 +1,6 @@
 import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
 import Heading from "./Heading";
+import { ContentBelow, useHeadingLevel } from "@/lib/heading-level";
 
 export default function SubSection({ blok }) {
 
@@ -7,6 +8,7 @@ export default function SubSection({ blok }) {
     heading,
     body,
   } = blok;
+  const level = useHeadingLevel().title;
 
 
   return (
@@ -14,13 +16,15 @@ export default function SubSection({ blok }) {
         {...storyblokEditable(blok)}
         className={`w-full text-left`}
     >
-        {heading && (<Heading title={heading} variant="section" as="h2" />)}
+        {heading && (<Heading title={heading} variant="section" kind="title" />)}
 
-        {/* Body block */}
-        <div className="mt-6 flex flex-col gap-6"v>
-          {body?.map((nestedBlok) => (
-            <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
-          ))}
+        {/* Body block: one level below the heading (or at the same level without one) */}
+        <div className="mt-6 flex flex-col gap-6">
+          <ContentBelow level={heading ? level : level - 1} bloks={body}>
+            {body?.map((nestedBlok) => (
+              <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
+            ))}
+          </ContentBelow>
         </div>
     </div>
   );

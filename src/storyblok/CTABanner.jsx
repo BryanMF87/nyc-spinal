@@ -29,7 +29,7 @@ export default function CtaBanner({ blok }) {
       className={`${background} ${layoutStyle.alignment} p-8 rounded-2xl`}
     >
       {heading && (
-        <Heading title={heading} variant="section" as="h2" />
+        <Heading title={heading} variant="section" kind="title" />
       )}
 
       {text && (

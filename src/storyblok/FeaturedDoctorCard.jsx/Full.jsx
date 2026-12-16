@@ -1,7 +1,9 @@
 import { StoryblokComponent } from "@storyblok/react";
 import { sbImage } from "@/lib/sb-image";
+import { useHeadingTag } from "@/lib/heading-level";
 
 const FeaturedDoctorCardFull = ({blok}) => {
+  const H = useHeadingTag("item"); // level follows the page structure
   
   if (!blok) return null; // safety check
 
@@ -26,9 +28,9 @@ const FeaturedDoctorCardFull = ({blok}) => {
       {/* Content */}
       <div className="flex flex-col flex-grow justify-between p-6 md:p-8">
         <div>
-          <h2 className="text-2xl md:text-3xl font-bold mb-2">
+          <H className="text-2xl md:text-3xl font-bold mb-2">
             {name}
-          </h2>
+          </H>
 
           {title && (
             <p className="text-base md:text-lg text-secondary mb-2">

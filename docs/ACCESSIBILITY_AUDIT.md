@@ -26,7 +26,21 @@ Automated tools catch roughly a third of accessibility problems. This audit comb
 
 **Result:** 0 WCAG A/AA failures across all 86 pages × 2 widths (172 page views), including every toggle. Page text is unchanged apart from the new skip link.
 
-**Remaining warning (best practice, not WCAG):** on 6 text pages (Legal Disclaimer, No Surprises Act and similar), the `<h1>` title is followed by `<h3>` card headings with no `<h2>` between. Options: editors add a section heading, or the card heading level becomes a Storyblok field.
+## Phase A2: heading outline enforced (done 2026-12-16)
+- **Automatic heading levels** (`src/lib/heading-level.js`): levels follow the content structure, so no page can skip a level, whatever order editors put bloks in.
+  - Section titles (the Heading blok, plus the section-style headings of SectionCard, CTABanner and SubSection) sit at the section's level.
+  - Card and accordion-item headings sit one level below their section's title, or at the same level when the section has none.
+  - Content under a component's own heading (SubSection, AccordionCard) starts one level below it.
+- **Rich text:** the highest heading in each rich-text block lands at the current level, the rest keep their spacing, and none can become a second `<h1>`. An `rt-hN` class keeps the editor's chosen size.
+- **Checks:**
+  - The smoke test fails unless every page has exactly one `<h1>` and no skipped levels.
+  - The accessibility scan fails on `page-has-heading-one`, `heading-order` and `empty-heading`, including inside opened accordions.
+  - A nightly CI run (06:00 UTC) rebuilds `main` with the published content and runs every check, catching problems introduced by publishing, which rebuilds on Vercel without CI.
+- **Result:**
+  - 76 of 824 headings moved up one level to close gaps; text and CSS classes are unchanged.
+  - The 6 skipping pages are fixed.
+  - 0 failures and 0 warnings over 172 page views.
+- **Note:** the 18 rich-text H1s in Storyblok sit in `hero_banner`'s unused `text` field and never render. They're harmless leftovers that could be cleared.
 
 ## Colour policy
 Contrast fixes may adjust **neutral greys** only. If a fix would touch a brand colour (`primary` `#003666`, `secondary` `#0062B1`, or the brand utilities in `globals.css`), stop and bring the options to Bryan first: a stronger overlay, larger or bolder text, or a different background.

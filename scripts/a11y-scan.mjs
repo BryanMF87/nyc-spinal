@@ -7,8 +7,9 @@
 //
 // Each page is scanned as loaded, then every control with aria-expanded="false"
 // (accordions, menus) is opened one at a time and the panel it reveals is scanned.
-// Exit code 1 if any WCAG A/AA violation is found. Best-practice findings and
-// KNOWN issues are printed as warnings only.
+// Exit code 1 if any WCAG A/AA violation is found, or any of the best-practice
+// rules in ENFORCED. Other best-practice findings and KNOWN issues are printed
+// as warnings only.
 import fs from "node:fs";
 import http from "node:http";
 import path from "node:path";
@@ -19,6 +20,9 @@ const require = createRequire(import.meta.url);
 const AXE = fs.readFileSync(require.resolve("axe-core/axe.min.js"), "utf8");
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"];
 const WCAG = /^wcag2(1)?a{1,2}$/;
+
+// Best-practice rules treated as failures: the page outline must stay valid.
+const ENFORCED = new Set(["page-has-heading-one", "heading-order", "empty-heading"]);
 
 // Known issues tracked elsewhere (TODO.md / docs/ACCESSIBILITY_AUDIT.md).
 // A match turns a failure into a warning. Keep this list short and explained.
@@ -173,7 +177,7 @@ async function worker() {
     for (const v0 of violations) {
       for (const node of v0.nodes) {
         const known = KNOWN.find((k) => k.id === v0.id && k.match(node));
-        const isWcag = v0.tags.some((t) => WCAG.test(t));
+        const isWcag = v0.tags.some((t) => WCAG.test(t)) || ENFORCED.has(v0.id);
         const bucket = !known && isWcag ? failures : warnings;
         const key = known ? `${v0.id} (known: ${known.why})` : v0.id;
         if (!bucket.has(key)) bucket.set(key, { v: v0, where: new Set(), nodes: new Map() });
@@ -201,6 +205,6 @@ const print = (title, map) => {
   }
 };
 print("WARNINGS (best practice or known issues; not failing):", warnings);
-print("FAILURES (WCAG 2.1 A/AA):", failures);
+print("FAILURES (WCAG 2.1 A/AA, and heading outline):", failures);
 console.log(`\n${done} page views scanned. ${failures.size} failing rule(s), ${warnings.size} warning rule(s).`);
 process.exit(failures.size ? 1 : 0);

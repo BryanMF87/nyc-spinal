@@ -342,5 +342,6 @@ Background for future sessions. README.md has the full details; TODO.md is the p
 - **Local:** `npm.cmd run dev` (HTTPS at https://localhost:3010/, the Visual Editor's Local preview, with hot reload). Use `npm.cmd`, not `npm`: Windows Application Control blocks Next's native compiler when it's launched through the plain `npm` shim. `npm run build:export && npm run test:export` checks the static export.
 - **Constraints:** free tiers only (Vercel Hobby, Storyblok free, GitHub Actions on a public repo). There's no access to the client's GoDaddy account.
 - **Secrets:** Storyblok tokens are server-only (`STORYBLOK_PUBLIC_TOKEN`, `STORYBLOK_PREVIEW_TOKEN`). Never print them, never put them in a `NEXT_PUBLIC_` variable, never commit them. GoDaddy and Sucuri credentials are entered by the client directly as GitHub secrets, never through chat.
+- **Headings:** levels are automatic (`src/lib/heading-level.js`, see README "Heading levels"); never hard-code `<h2>`–`<h6>` in a blok. CI fails on a missing `<h1>` or a skipped level.
 - **Checks before merging:** both builds pass, `npm run test:export` passes, CI is green. For editor-facing changes, Bryan re-tests live editing in the Visual Editor.
 - **Don't** run `npm audit fix --force`, change Windows security settings, or push or merge to `main`/`preview` without Bryan's approval.

@@ -18,7 +18,7 @@ export default function SimpleDoctorCard({ blok }) {
 
       {/* Doctor Info */}
       <div className="p-6 text-left">
-        <Heading title={blok.name} variant="card" as="h3" />
+        <Heading title={blok.name} variant="card" kind="item" />
         <p className="mt-2">{blok.title}</p>
       </div>
 

@@ -1,7 +1,9 @@
 import { storyblokEditable } from "@storyblok/react";
 import { Icon } from "@iconify/react/dist/iconify.js";
+import { useHeadingTag } from "@/lib/heading-level";
 
 const AudioCard = ({ blok }) => {
+  const H = useHeadingTag("item"); // level follows the page structure
   const audioSrc = blok.audio_file?.filename || "";
   const transcriptHref = blok.link?.cached_url || "";
 
@@ -22,9 +24,9 @@ const AudioCard = ({ blok }) => {
         {/* Content */}
         <div className="flex-1">
           {blok.heading && (
-            <h3 className="text-lg font-semibold text-[#003666] mb-4">
+            <H className="text-lg font-semibold text-[#003666] mb-4">
               {blok.heading}
-            </h3>
+            </H>
           )}
 
           {audioSrc && (

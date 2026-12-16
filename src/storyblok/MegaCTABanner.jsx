@@ -1,6 +1,8 @@
 import { storyblokEditable, StoryblokComponent } from "@storyblok/react";
+import { useHeadingTag } from "@/lib/heading-level";
 
 export default function MegaCTABanner({ blok }) {
+  const H = useHeadingTag("item"); // level follows the page structure
   const {
     heading,
     text,
@@ -16,9 +18,9 @@ export default function MegaCTABanner({ blok }) {
 
       <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
         {heading && (
-          <h2 className="text-white text-4xl md:text-5xl font-bold mb-8">
+          <H className="text-white text-4xl md:text-5xl font-bold mb-8">
             {heading}
-          </h2>
+          </H>
         )}
 
         {text && (

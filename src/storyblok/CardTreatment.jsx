@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { storyblokEditable } from "@storyblok/react";
 import { sbImage } from "@/lib/sb-image";
+import { useHeadingTag } from "@/lib/heading-level";
 
 const CardTreatment = ({blok}) => {
+  const H = useHeadingTag("item"); // level follows the page structure
 
     const {
         image,
@@ -39,9 +41,9 @@ const CardTreatment = ({blok}) => {
 
                 <div className="relative h-full z-20 p-6 flex flex-col justify-between">
                   <div className="space-y-2">
-                    <h3 className="text-lg font-bold text-white group-hover:text-white transition-colors duration-300 drop-shadow-lg">
+                    <H className="text-lg font-bold text-white group-hover:text-white transition-colors duration-300 drop-shadow-lg">
                       {title}
-                    </h3>
+                    </H>
                     <p className="text-sm text-white/90 drop-shadow">
                       {text}
                     </p>

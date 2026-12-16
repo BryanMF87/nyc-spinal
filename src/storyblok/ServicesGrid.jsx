@@ -2,8 +2,10 @@ import Link from "next/link";
 import { storyblokEditable } from '@storyblok/react';
 import { render } from 'storyblok-rich-text-react-renderer';
 import { sbImage } from "@/lib/sb-image";
+import { useHeadingTag } from "@/lib/heading-level";
 
 const ServicesGrid = ({ blok }) => {
+  const H = useHeadingTag("item"); // level follows the page structure
   return (
     <div
       className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 w-full"
@@ -33,9 +35,9 @@ const ServicesGrid = ({ blok }) => {
           {/* Content */}
           <div className="relative h-full z-20 p-6 flex flex-col justify-between">
             <div className="space-y-2">
-              <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-white drop-shadow-lg">
+              <H className="text-lg sm:text-xl md:text-2xl font-bold text-white drop-shadow-lg">
                 {service.name}
-              </h3>
+              </H>
               <p className="text-sm sm:text-base md:text-lg text-white/90 drop-shadow">
                 {render(service.content.subheadline)}
               </p>

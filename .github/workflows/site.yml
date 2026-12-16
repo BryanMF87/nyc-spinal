@@ -10,6 +10,11 @@ on:
   workflow_dispatch: # the "Deploy now" button (Actions tab -> Site -> Run workflow)
   repository_dispatch:
     types: [storyblok-publish] # reserved for the Storyblok webhook relay at handoff
+  schedule:
+    # Nightly at 06:00 UTC: rebuild main with the content currently published in
+    # Storyblok and run every check, so problems introduced by publishing (which
+    # rebuilds on Vercel, not here) are caught within a day. Never deploys.
+    - cron: "0 6 * * *"
 
 permissions:
   contents: read
@@ -52,7 +57,7 @@ jobs:
   deploy-godaddy:
     name: Deploy to GoDaddy
     needs: build
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.event_name != 'schedule'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     # One upload at a time; a newer trigger waits, older waiting ones are dropped.

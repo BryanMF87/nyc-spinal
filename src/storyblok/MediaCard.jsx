@@ -39,7 +39,7 @@ const MediaCard = ({ blok }) => {
          {heading && (
           <Heading
             title={heading}
-            as="h3"
+            kind="item"
             variant="card"
           />
         )}

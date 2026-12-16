@@ -1,8 +1,11 @@
 import { useId, useState } from "react";
 import { storyblokEditable, StoryblokComponent } from "@storyblok/react";
 import { ChevronUp, ChevronDown } from "lucide-react";
+import { ContentBelow, useHeadingLevel, useHeadingTag } from "@/lib/heading-level";
 
 export default function AccordionCard({ blok }) {
+  const H = useHeadingTag("item"); // level follows the page structure
+  const level = useHeadingLevel().item;
 
   const [isOpen, setIsOpen] = useState(false);
   const id = useId();
@@ -23,7 +26,7 @@ export default function AccordionCard({ blok }) {
     >
       {/* Header: the heading wraps the button (WAI-ARIA accordion pattern), so
           screen readers get both the heading and the open/closed state. */}
-      <h3 className="mb-0">
+      <H className="mb-0">
         <button
           id={buttonId}
           onClick={toggle}
@@ -38,7 +41,7 @@ export default function AccordionCard({ blok }) {
             <ChevronDown aria-hidden="true" className="w-6 h-6 shrink-0 text-[#0062B1]" />
           )}
         </button>
-      </h3>
+      </H>
 
       {/* Expanded Content */}
       {isOpen && (
@@ -48,9 +51,11 @@ export default function AccordionCard({ blok }) {
           aria-labelledby={buttonId}
           className={`px-6 py-4 bg-sky-100 flex flex-col gap-4`}
         >
-            {body?.map((nestedBlok) => (
-                <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
-            ))}
+            <ContentBelow level={level} bloks={body}>
+              {body?.map((nestedBlok) => (
+                  <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
+              ))}
+            </ContentBelow>
         </div>
       )}
     </div>

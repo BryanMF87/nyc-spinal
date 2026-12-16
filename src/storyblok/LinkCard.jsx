@@ -1,6 +1,8 @@
 import { storyblokEditable } from "@storyblok/react";
+import { useHeadingTag } from "@/lib/heading-level";
 
 export default function LinkCard({ blok }) {
+  const H = useHeadingTag("item"); // level follows the page structure
 
   const {
     link,
@@ -14,9 +16,9 @@ export default function LinkCard({ blok }) {
       className="block p-4 bg-white rounded-lg hover:bg-white/40 transition duration-300" 
       href={link.cached_url}
     >
-      <h4 className="font-semibold text-base text-primary mb-1">
+      <H className="font-semibold text-base text-primary mb-1">
         {heading}
-      </h4>
+      </H>
       <p className="text-sm text-default">
         {text}
       </p>

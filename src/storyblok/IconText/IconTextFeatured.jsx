@@ -13,7 +13,7 @@ export default function IconTextFeatured({ blok }) {
           {icon.icon && (<IconifyIcon blok={icon} size="w-6 h-6" />)}
         </div>
 
-        {heading && (<Heading title={heading} variant="card" as="h3" />)}
+        {heading && (<Heading title={heading} variant="card" kind="item" />)}
       </div>
 
       {text && (

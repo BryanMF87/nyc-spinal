@@ -24,7 +24,7 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 - [ ] **Add security headers.** Partly done (Phase 5): `public/.htaccess` sets HSTS, X-Content-Type-Options, Referrer-Policy, Permissions-Policy and `frame-ancestors` (self + `app.storyblok.com`) for GoDaddy, tested in CI against Apache. Still to do:
   - a full Content-Security-Policy, which needs an inventory of what the site loads (Ruffle, Iconify, Storyblok assets, the bridge script in the editor)
   - the same headers for the Vercel deployments, in `vercel.json` or `next.config.mjs` `headers()` (server mode only; static export ignores it)
-- [ ] **Accessibility (WCAG 2.1 AA).** Audit done and Phase A code fixes shipped (2026-12-16): 0 WCAG A/AA failures across all 86 pages, and CI now fails on any new one (`npm run test:a11y`). Still open, see docs/ACCESSIBILITY_AUDIT.md:
+- [ ] **Accessibility (WCAG 2.1 AA).** Audit done, Phase A code fixes and Phase A2 heading outline shipped (2026-12-16): 0 WCAG A/AA failures and a valid heading outline on all 86 pages. CI fails on any new one, and a nightly run re-checks the published content. Still open, see docs/ACCESSIBILITY_AUDIT.md:
   - Phase B: keyboard walkthrough, 200% zoom and reflow, NVDA spot-check, text over hero images
   - Phase C (content): transcripts for 4 MP3 interviews and captions for 1 video (an AI transcription opportunity), replacing the 9 Flash animations, retitling the About page's second map
 - [ ] **Decide on analytics with HIPAA in mind.** If GA, Meta Pixel or similar is added, HHS guidance on tracking technologies on health sites applies, especially on appointment and condition pages. Choose a privacy-safe tool before adding any tracking.

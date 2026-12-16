@@ -1,5 +1,6 @@
 import { createContext, useContext } from "react";
 import { storyblokEditable } from "@storyblok/react";
+import { useHeadingTag } from "@/lib/heading-level";
 
 /* Semantic level is controlled by the parent component */
 
@@ -13,6 +14,7 @@ export default function Heading({
   variant,
   color,
   as,
+  kind = "title", // "title" (titles its container) or "item" (card in a list)
 }) {
 
   // Heading component is used in each front-end component
@@ -26,7 +28,9 @@ export default function Heading({
 
   const inPageTitle = useContext(PageTitleContext);
   const isTitleVariant = resolvedVariant === "page-hero" || resolvedVariant === "section-hero";
-  const Tag = as || (inPageTitle && isTitleVariant ? "h1" : "h2");
+  const structuralTag = useHeadingTag(kind);
+  // Page title in the hero -> h1; otherwise the level follows the page structure.
+  const Tag = as || (inPageTitle && isTitleVariant ? "h1" : structuralTag);
 
   const variants = {
     "page-hero": "text-4xl font-bold leading-[135%] md:text-6xl md:leading-[125%]",

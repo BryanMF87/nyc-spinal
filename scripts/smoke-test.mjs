@@ -78,7 +78,30 @@ const brokenLinks = new Map();
 })(OUT);
 for (const [href, pages] of brokenLinks) fail(`broken internal link ${href} on ${pages.length} page(s), e.g. ${pages[0]}`);
 
-// 4. Text files: no tokens, no relative ../images paths.
+// 4. Heading outline of every page: exactly one <h1>, and no skipped levels
+//    going down (h2 -> h4). Going back up (h4 -> h2) is fine.
+//    (Headings inside closed accordions aren't in the HTML; the accessibility
+//    scan opens them and checks those.)
+(function walkHeadings(dir) {
+  for (const name of fs.readdirSync(dir)) {
+    const p = path.join(dir, name);
+    if (fs.statSync(p).isDirectory()) { if (name !== "_next") walkHeadings(p); }
+    else if (name === "index.html" || name === "404.html") {
+      const rel = path.relative(OUT, p).replace(/\\/g, "/");
+      const levels = [...fs.readFileSync(p, "utf8").matchAll(/<h([1-6])[\s>]/g)].map((m) => Number(m[1]));
+      const h1s = levels.filter((l) => l === 1).length;
+      if (h1s !== 1) fail(`${rel} has ${h1s} <h1> elements (expected exactly 1)`);
+      for (let i = 1; i < levels.length; i++) {
+        if (levels[i] > levels[i - 1] + 1) {
+          fail(`${rel} skips a heading level: h${levels[i - 1]} -> h${levels[i]}`);
+          break;
+        }
+      }
+    }
+  }
+})(OUT);
+
+// 5. Text files: no tokens, no relative ../images paths.
 const tokens = [publicToken, process.env.STORYBLOK_PREVIEW_TOKEN].filter(Boolean);
 const TEXT = /\.(html|js|txt|json|xml|css|map|rsc)$/i;
 let scanned = 0;

@@ -19,7 +19,7 @@ export default function SectionCard({ blok }) {
   const shadowClass = shadow ? "shadow-lg" : "";
 
   const CardHeading = heading && (
-    <Heading title={heading} as="h2" variant="section" />
+    <Heading title={heading} kind="title" variant="section" />
   );
 
   const Icon = icon.icon && (
