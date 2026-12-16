@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import Link from "next/link";
 import { ArrowRight } from 'lucide-react';
 import { storyblokEditable, StoryblokComponent } from '@storyblok/react';
 
@@ -82,7 +82,7 @@ const Hero = ({blok}) => {
               
               {blok.button_1_text && (
                 <Link
-                  to={`/${blok.button_1_link?.cached_url}`}
+                  href={`/${blok.button_1_link?.cached_url}`}
                   className="group relative flex items-center justify-center px-6 md:px-8 py-3 md:py-4 bg-white rounded-full text-[#003666] font-bold text-sm md:text-base overflow-hidden w-full sm:w-auto"
                   onMouseEnter={() => setIsPlaying(true)}
                   onMouseLeave={() => setIsPlaying(false)}
@@ -101,7 +101,7 @@ const Hero = ({blok}) => {
 
               {blok.button_2_text && (
                 <Link
-                  to={`/${blok.button_2_link?.cached_url}`}
+                  href={`/${blok.button_2_link?.cached_url}`}
                   className="relative px-6 md:px-8 py-3 md:py-4 border-2 border-white text-white rounded-full transition-colors duration-300 text-sm md:text-base flex items-center justify-center overflow-hidden group"
                 >
                   <span className="relative z-10 group-hover:text-[#003666]">

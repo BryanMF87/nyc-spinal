@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import HeaderItemMobile from "./HeaderItemMobile";
 
@@ -12,7 +12,7 @@ const Header = ({ blok }) => {
       <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
 
         {/* Logo */}
-        <Link to="/" onClick={() => setMobileOpen(false)}>
+        <Link href="/" onClick={() => setMobileOpen(false)}>
           <img
             src={blok.logo.filename}
             alt={blok.logo.alt || "Logo"}

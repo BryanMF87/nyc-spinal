@@ -13,7 +13,7 @@ export default function Map({ blok }) {
 
   return (
     <div
-      className={`bg-white rounded-2xl shadow-lg ${paddingClass[blok.padding]} ${heightClass}`}
+      className={`bg-white rounded-2xl shadow-lg ${paddingClass} ${heightClass}`}
     >
       <iframe
         title={blok.title || "Map"}

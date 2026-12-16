@@ -14,11 +14,9 @@ export const RELATIONS = [
 const SPACE_ID = "296154492299094";
 export const isExport = process.env.BUILD_MODE === "export";
 
-// TODO(Phase 1): drop the REACT_APP_* fallbacks once Vercel/.env.local use the new names.
-const publicToken =
-  process.env.STORYBLOK_PUBLIC_TOKEN || process.env.REACT_APP_STORYBLOK_PUBLIC_TOKEN;
-const previewToken =
-  process.env.STORYBLOK_PREVIEW_TOKEN || process.env.REACT_APP_STORYBLOK_PREVIEW_TOKEN;
+// Server-only: no NEXT_PUBLIC_ prefix, so Next.js never inlines these into browser code.
+const publicToken = process.env.STORYBLOK_PUBLIC_TOKEN;
+const previewToken = process.env.STORYBLOK_PREVIEW_TOKEN; // Vercel `preview` branch + local only
 
 // The SDK's apiPlugin returns an independent client per call, so we can hold
 // one client per token. No in-memory cache: drafts must always be fresh.

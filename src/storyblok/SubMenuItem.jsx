@@ -1,11 +1,11 @@
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 
 const SubMenuItem = ({blok}) => {
     
     return (
         <Link
-            to={"/" + blok.link?.cached_url}
+            href={"/" + blok.link?.cached_url}
             onClick={(e) => {
                 e.currentTarget.blur(); // removes mouse hover focus context
             }}

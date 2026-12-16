@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { StoryblokComponent } from "@storyblok/react";
 
@@ -6,7 +6,7 @@ const HeaderItem = ({ blok }) => {
   return (
     <div className="relative group focus-within">
       <Link
-        to={"/" + blok.link?.cached_url}
+        href={"/" + blok.link?.cached_url}
         className="flex items-center space-x-1 text-default hover:text-secondary"
       >
         <span>{blok.title}</span>

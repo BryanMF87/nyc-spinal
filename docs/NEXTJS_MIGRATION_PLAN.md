@@ -1,6 +1,6 @@
 # Migration plan: Create React App → Next.js, with production on GoDaddy
 
-Status: **Phase 0 passed (2026-12-16).** The proof of concept is on the `nextjs` branch. Next up: Phases 1–2.
+Status: **Phases 0–2 done on the `nextjs` branch (2026-12-16).** Next up: Phase 3, then the editor re-test. See "Phase 1–2 results" below.
 
 ## 1. Context and constraints
 
@@ -99,6 +99,24 @@ Checked on 2026-12-16 with read-only requests to https://nyspinaldisorders.com:
 | Pre-rendering caught real bugs | `/all-conditions` crashed on the current site (a rich-text object was printed as text) and is now fixed. The Hero read `window` during render; it now uses Tailwind breakpoints. |
 | Not yet verified | Live editing on a page with related stories. Moved to Phase 4. |
 | Local environment | Windows Application Control blocks Next's native SWC binary, so local builds use the slower WebAssembly fallback. Vercel isn't affected. |
+
+## Phase 1–2 results (2026-12-16)
+
+- **Rendering decision: client-first.** Every blok is pre-rendered to full HTML, then hydrated in the browser. This keeps `useStoryblokState` live editing working unchanged; server components can come later as an optimisation.
+- **Environment variables:** `STORYBLOK_PUBLIC_TOKEN` and `STORYBLOK_PREVIEW_TOKEN` (server-only); the `REACT_APP_*` fallbacks are removed.
+- **Removed:**
+  - the Create React App entry files, `generate-sitemap.mjs`, and the tracked `public/sitemap.xml`
+  - the react-router and Helmet shims: 10 files now use `next/link`
+  - 18 unused legacy templates and 4 dead bloks
+  - 12 unused packages
+- **Kept:** `appointment_page`, because the unpublished draft "appointment" story uses it.
+- **Error handling:** each blok has its own error boundary, and Suspense wraps bloks **only for verified editor requests**. In visitor builds, Suspense let React move large sections to the end of the HTML (69 pages were affected in the first attempt), so it's left out there. Tested with a deliberate crash:
+  - the export refuses to build
+  - the editor gets a red notice while the rest of the page renders
+  - visitors are unaffected
+- **Regression check:** the visible text of all 87 exported pages is identical to the Phase 0 baseline. No tokens in `out/` or in browser JavaScript.
+- **Visible change:** `Map` padding now works when an editor enables it (it was ignored before).
+- **Local dev limitation:** on this PC, `next dev`'s browser runtime fails (`exports is not defined` inside Next itself), most likely because Windows Application Control forces the WebAssembly compiler. Production builds (`next build && next start`) and Vercel work. See TODO.md.
 
 ## 7. Phases
 

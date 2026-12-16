@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { render } from "storyblok-rich-text-react-renderer";
-import { Link } from 'react-router-dom';
+import Link from "next/link";
 import { Search, ChevronRight } from 'lucide-react';
 
 const AllConditions = ({blok}) => {
@@ -27,20 +27,6 @@ const AllConditions = ({blok}) => {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white overflow-x-hidden">
-      {/* <Helmet>
-        <title>Spine Conditions - New York Center for Spinal Disorders</title>
-        <meta name="description" content="Detailed information about spine conditions at NY Center for Spinal Disorders." />
-        <meta name="keywords" content="spine, conditions, back pain, spinal disorders, NY Center" />
-        <meta name="author" content="Dr. Nathaniel Tindel" />
-        <meta property="og:title" content="Spine Conditions - NY Center for Spinal Disorders" />
-        <meta property="og:description" content="Detailed information about spine conditions at NY Center for Spinal Disorders." />
-        <meta property="og:image" content="/images/logo-header.png" />
-        <meta property="og:url" content="https://www.nycspinaldisorders.com/conditions" />
-        <meta property="og:type" content="website" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Spine Conditions - NY Center for Spinal Disorders" />
-        <meta name="twitter:description" content="Detailed information about spine conditions at NY Center for Spinal Disorders." />
-      </Helmet> */}
 
       <div className="relative h-[40vh] bg-gradient-to-r from-[#003666] to-[#0062B1]">
         <div className="absolute inset-0">
@@ -75,7 +61,7 @@ const AllConditions = ({blok}) => {
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {filteredConditions.map((condition, index) => (
-                <Link key={index} to={`/conditions/${condition.slug}`} className="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
+                <Link key={index} href={`/conditions/${condition.slug}`} className="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
                   <div className="p-6 space-y-4">
                     <h3 className="text-xl font-semibold text-blue-900 group-hover:text-blue-600 transition-colors duration-300">
                       {condition.name}

@@ -1,11 +1,10 @@
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 
 const FooterLink = ({ blok }) => {
   const link = blok?.link;
   if (!link) return null;
 
-  console.log(blok.label, link);
 
   const label = blok.label || link?.story?.name || "Link";
 
@@ -26,7 +25,7 @@ const FooterLink = ({ blok }) => {
         : `/${link.cached_url}`;
 
     return (
-      <Link to={href} className={baseClasses}>
+      <Link href={href} className={baseClasses}>
         {content}
       </Link>
     );

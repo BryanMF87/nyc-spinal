@@ -4,32 +4,19 @@
 // all fetching happens on the server. It only registers components and, inside the
 // Visual Editor, loads the live-editing bridge.
 import { storyblokInit } from "@storyblok/react";
+import { withBlokBoundary, MissingBlok } from "@/storyblok/BlokErrorBoundary";
 import Hero from "@/storyblok/Hero";
 import ServicesGrid from "@/storyblok/ServicesGrid";
-import AboutOurPractice from "@/templates/About";
 import AllConditions from "@/templates/AllConditions";
 import AllProcedures from "@/templates/AllProcedures";
 import AppointmentPage from "@/templates/Appointment";
-import AccessibilityStatement from "@/templates/AccessibilityStatement";
-import ContactPage from "@/templates/Contact";
 import ConditionTemplate from "@/storyblok/ConditionTemplate";
 import ProcedureTemplate from "@/storyblok/ProcedureTemplate";
-import Spine101 from "@/templates/Spine101";
-import Section1557Statement from "@/templates/Section1557";
-import PrivacyPractice from "@/templates/PrivacyPractice";
-import PrivacyPolicy from "@/templates/PrivacyPolicy";
-import BeforeYourVisit from "@/templates/PrepareForVisit";
-import NoSurprisesAct from "@/templates/NoSurprisesAct";
-import MISS from "@/templates/MISS";
 import Page from "@/storyblok/Page";
 import Banner from "@/storyblok/Banner";
 import Column from "@/storyblok/Column";
 import Columns from "@/storyblok/Columns";
 import InfoCard from "@/storyblok/InfoCard";
-import InsuranceAndForms from "@/templates/InsuranceForms";
-import BookPage from "@/templates/GotYourBack";
-import OurPhysicians from "@/templates/OurPhysicians";
-import MeetDrShah from "@/templates/MeetDrShah";
 import Section from "@/storyblok/Section";
 import Header from "@/storyblok/Header";
 import HeaderItem from "@/storyblok/HeaderItem";
@@ -82,7 +69,7 @@ import ListItem from "@/storyblok/ListItem";
 import MediaBlock from "@/storyblok/MediaBlock";
 import SectionCard from "@/storyblok/SectionCard";
 
-export const components = {
+const rawComponents = {
 
     // global components
       footer: Footer,
@@ -93,40 +80,26 @@ export const components = {
       sub_menu_item: SubMenuItem,
       page: Page,
 
-    // page template components - depreciating
-      about_page: AboutOurPractice,
-      accessibility_page: AccessibilityStatement,
+    // legacy page templates still used by stories (conditions/procedures lists; the draft "appointment" story)
       appointment_page: AppointmentPage,
-      before_your_visit: BeforeYourVisit,
       condition: ConditionTemplate,
       conditions_page: AllConditions,
-      contact_page: ContactPage,
-      dr_shah: MeetDrShah,
-      got_your_back_page: BookPage,
-      insurance_page: InsuranceAndForms,
-      miss_page: MISS,
-      no_surprises_act: NoSurprisesAct,
-      our_doctors: OurPhysicians,
-      privacy_policy_page: PrivacyPolicy,
-      privacy_practice_page: PrivacyPractice,
       procedure: ProcedureTemplate,
       procedures_page: AllProcedures,
-      spine_101_page: Spine101,
-      section_1557_page: Section1557Statement,
 
 
     // Page building components
 
       // Sections
-        section: Section, // depreciating
-        section_1_col: Section1Col, // depreciating
+        section: Section, // deprecated
+        section_1_col: Section1Col, // deprecated
         section_wrapper: SectionWrapper,
-        section_2_col_uneven: Section2ColAsym, // depreciating
-        sub_section: SubSection, // depreciating
+        section_2_col_uneven: Section2ColAsym, // deprecated
+        sub_section: SubSection, // deprecated
 
       // Layouts
-        column: Column, // depreciating
-        columns: Columns, // depreciating
+        column: Column, // deprecated
+        columns: Columns, // deprecated
         grid: Grid,
         layout_2_columns: Layout2Columns,
 
@@ -176,4 +149,14 @@ export const components = {
         thumbnail_card: ThumbnailCard,
 };
 
-storyblokInit({ components });
+// Every blok gets its own error boundary: one broken blok can't blank the page.
+export const components = Object.fromEntries(
+  Object.entries(rawComponents).map(([name, C]) => [name, withBlokBoundary(C, name)])
+);
+
+storyblokInit({
+  components,
+  // Unknown blok types: a notice in the Visual Editor, nothing for visitors.
+  enableFallbackComponent: true,
+  customFallbackComponent: MissingBlok,
+});

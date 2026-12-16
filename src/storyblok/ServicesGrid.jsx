@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from "next/link";
 import { storyblokEditable } from '@storyblok/react';
 import { render } from 'storyblok-rich-text-react-renderer';
 
@@ -10,7 +10,7 @@ const ServicesGrid = ({ blok }) => {
     >
       {blok.services.map((service) => (
         <Link
-          to={service.path}
+          href={service.path || `/${service.full_slug}`}
           key={service.content._uid}
           className="group relative text-left bg-white rounded-xl shadow-lg overflow-hidden w-full aspect-[4/3] sm:aspect-[5/4] md:aspect-[4/3] transition-all duration-500 hover:shadow-2xl hover:scale-105"
         >

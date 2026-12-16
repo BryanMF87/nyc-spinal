@@ -7,7 +7,7 @@ const TableSection = ({ blok }) => {
         <table className="w-full border-collapse">
           <thead className="bg-gray-50">
             <tr>
-              {blok.table.thead.map((head) => (
+              {(blok.table?.thead ?? []).map((head) => (
                 <th
                   key={head._uid}
                   className="px-6 py-4 text-left text-sm font-semibold text-gray-600"
@@ -19,7 +19,7 @@ const TableSection = ({ blok }) => {
           </thead>
 
           <tbody className="divide-y divide-gray-200">
-            {blok.table.tbody.map((row) => (
+            {(blok.table?.tbody ?? []).map((row) => (
               <tr key={row._uid} className="hover:bg-gray-50">
                 {row.body.map((col) => (
                   <td

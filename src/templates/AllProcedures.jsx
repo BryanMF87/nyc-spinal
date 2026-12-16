@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from "next/link";
 import { Search, ChevronRight } from 'lucide-react';
 
 const AllProcedures = ({ blok }) => {
@@ -89,7 +89,7 @@ const AllProcedures = ({ blok }) => {
                 {filteredNonSurgical.map((procedure, index) => (
                   <Link
                     key={index}
-                    to={`/procedures/${procedure.slug}`}
+                    href={`/procedures/${procedure.slug}`}
                     className="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden"
                   >
                     <div className="p-6 space-y-4">
@@ -118,7 +118,7 @@ const AllProcedures = ({ blok }) => {
                 {filteredSurgical.map((procedure, index) => (
                   <Link
                     key={index}
-                    to={`/procedures/${procedure.slug}`}
+                    href={`/procedures/${procedure.slug}`}
                     className="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden"
                   >
                     <div className="p-6 space-y-4">

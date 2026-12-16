@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 
 const HeaderItemMobile = ({ blok }) => {
@@ -10,7 +10,7 @@ const HeaderItemMobile = ({ blok }) => {
     <div className="border-b border-gray-100 pb-2 mb-2">
       <div className="flex justify-between items-center">
         <Link
-          to={"/" + blok.link?.cached_url}
+          href={"/" + blok.link?.cached_url}
           className="py-2 text-gray-700"
         >
           {blok.title}

@@ -30,7 +30,6 @@ const StatusAlert = ({ type, message }) => {
 
 const AppointmentPage = ({blok}) => {
 
-  console.log('appointment page', blok);
 
 
   const [formData, setFormData] = useState({
@@ -101,28 +100,6 @@ const AppointmentPage = ({blok}) => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white">
 
-      {/* <Helmet>
-        <title>Request an Appointment - New York Center for Spinal Disorders</title>
-        <meta name="description" content="Schedule an appointment with the expert spine specialists at the New York Center for Spinal Disorders. Contact us today to receive personalized spine care in Manhattan." />
-        <meta name="keywords" content="appointment, spinal disorders, spine specialist, back pain consultation, scoliosis treatment, New York, Dr. Tindel, Dr. Shah, orthopedic surgeon, spine care" />
-        <meta name="author" content="Dr. Nathaniel Tindel, Dr. Neel P. Shah" />
-        <meta name="robots" content="index, follow" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta property="og:title" content="Request an Appointment - New York Center for Spinal Disorders" />
-        <meta property="og:description" content="Book an appointment with our leading spine specialists at the New York Center for Spinal Disorders. Get expert, compassionate care for your spine health." />
-        <meta property="og:image" content="/images/logo-header.png" />
-        <meta property="og:url" content="https://www.nycspinaldisorders.com/appointment" />
-        <meta property="og:type" content="website" />
-        <meta property="og:locale" content="en_US" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Request an Appointment - New York Center for Spinal Disorders" />
-        <meta name="twitter:description" content="Schedule your appointment with our expert spine specialists at the New York Center for Spinal Disorders. Receive advanced, patient-centered spine care today." />
-        <meta name="twitter:image" content="/images/logo-header.png" />
-        <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="theme-color" content="#4a90e2" />
-        <meta name="mobile-web-app-capable" content="yes" />
-      </Helmet>
-       */}
       <div className="relative h-[40vh] bg-gradient-to-r from-[#003666] to-[#0062B1]">
         <div className="absolute inset-0">
           <div className="absolute inset-0 bg-gradient-to-r from-[#003666] to-[#0062B1]" />

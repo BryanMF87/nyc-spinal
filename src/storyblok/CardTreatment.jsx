@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { storyblokEditable } from "@storyblok/react";
 
 const CardTreatment = ({blok}) => {
@@ -12,7 +12,7 @@ const CardTreatment = ({blok}) => {
 
     return (
             <Link
-                to={
+                href={
                   link?.cached_url
                     ? link.cached_url.startsWith("/")
                       ? link.cached_url
