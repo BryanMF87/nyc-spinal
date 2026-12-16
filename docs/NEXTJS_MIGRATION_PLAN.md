@@ -1,0 +1,220 @@
+# Migration plan: Create React App → Next.js, with production on GoDaddy
+
+Status: approved direction, not started (updated 2026-12-16). Nothing in this plan has been implemented yet.
+
+## 1. Context and constraints
+
+- **The client's live site** (https://nyspinaldisorders.com) runs on GoDaddy and is an older Create React App build **without Storyblok**. This project rebuilds it on Storyblok. The client may or may not adopt it, but we build it as if they will.
+- **We have no access to the client's GoDaddy account.** Everything up to the actual upload must work without it.
+- **Free tiers only:** Vercel Hobby, GitHub Actions, and Storyblok's free plan. Paid Storyblok features such as Releases are not available.
+- **Final domain:** `https://nyspinaldisorders.com`.
+- **A delay of a few minutes** between publishing and the change going live is acceptable.
+
+## 2. Verdict
+
+**Next.js can produce a site that runs on the current GoDaddy hosting.** Its *static export* mode (`output: "export"`) generates a plain HTML file for every page at build time. GoDaddy serves those files the same way it serves today's React build: no Node.js server is needed.
+
+The trade-off: a static export can't use Next.js features that need a server at request time. Publishing in Storyblok therefore triggers a rebuild and upload, which takes a few minutes, instead of going live instantly.
+
+## 3. What we know about the GoDaddy setup
+
+Checked on 2026-12-16 with read-only requests to https://nyspinaldisorders.com:
+
+| Finding | What it means |
+|---|---|
+| It serves an **older Create React App build** (`/static/js/main.eb54f609.js`). | Today someone builds the site and copies the files to GoDaddy. A static export fits that process. |
+| It sits behind **`Server: Sucuri/Cloudproxy`**, GoDaddy's Website Security firewall and CDN. | Sucuri caches pages, so the cache must be cleared after each deploy. |
+| `/.htaccess` returns 403 (the file exists and is protected). | The host is Apache, so we can use `.htaccess` for 404s, redirects, HTTPS and headers. |
+| `/conditions` and `/does-not-exist` return **404**. | Deep links on the current live site probably fail when reloaded. Static export fixes this, because every page is a real file. |
+| `/backend/appointment.php` returns 404. | The old PHP form handler isn't there, so the appointment form on the live site doesn't work either. |
+
+## 4. Target architecture
+
+```
+                  Storyblok (content)
+                   │              │
+   Visual Editor ──┘              └── "Story published" webhook
+         │                                   │
+         ▼                                   ▼
+  Vercel: `preview` branch            GitHub Actions on `main`
+  Next.js in SERVER mode              Next.js in EXPORT mode
+  - draft content                     1. build static HTML for all pages
+  - preview token stays on server     2. smoke-test the output
+  - live editing via draft mode       3. publish to the Vercel stand-in
+  - noindex                           4. attach a zip of the site to the run
+                                      5. upload to GoDaddy over SFTP and clear
+                                         the Sucuri cache (DISABLED until the
+                                         client provides credentials; see §11)
+                                             │
+                          ┌──────────────────┴──────────────────┐
+                          ▼                                     ▼
+            Vercel `main`: production stand-in        GoDaddy (Apache + Sucuri)
+            nyc-spinal.vercel.app                     https://nyspinaldisorders.com
+            the exact same files, noindex             only once the client goes live
+```
+
+- **One codebase, two build modes.** An environment variable switches between `output: "export"` and Next.js's normal server mode.
+  - **The `preview` branch** runs in server mode, so draft mode keeps the preview token on the server.
+  - **The `main` branch** builds the exact static files that GoDaddy would receive.
+- **The production stand-in.** Until the client goes live, `nyc-spinal.vercel.app` serves the `main` export. That way we test the real production files on free hosting. The only thing it can't test is the Apache-specific `.htaccess` file.
+- **No tokens in production.** Content is fetched while the site is built, never in a visitor's browser.
+- **Search engines index only the GoDaddy build.** Canonical URLs point to `https://nyspinaldisorders.com`, which today still serves the old site. To avoid confusing Google, every build sets `noindex` unless `ALLOW_INDEXING=true`, and only the GoDaddy deploy sets that.
+
+## 5. Publishing and rebuilds
+
+- **What triggers a build:** Storyblok's "story published" webhook (plus every push to `main`).
+- **A relay may be needed:** GitHub's dispatch API requires an auth header, and Storyblok webhooks may not support custom headers. If they don't, a small relay passes the call on: a free n8n workflow, or a serverless function on the preview deployment. Phase 0 confirms which.
+- **Frequent publishing is batched automatically.** The workflow uses GitHub's `concurrency` setting: one deploy runs at a time, and only the newest trigger waits in the queue (`cancel-in-progress: false`, so an upload is never cut off halfway). Ten publishes in five minutes produce about two builds, and the last one always includes the latest content.
+- **"Deploy now" button:** a manual `workflow_dispatch` trigger for urgent fixes or a missed webhook.
+- **Fallback if publishing is very frequent:** switch to scheduled builds, for example hourly during office hours, plus the manual button.
+- **Cost:** a build takes about 3 minutes. GitHub's free tier (2,000 minutes per month for private repos, unlimited for public) covers hundreds of deploys a month. Each build makes about 90 Storyblok API requests, however many visitors there are. Today, every visitor's browser calls the API.
+- **Expected delay from publish to live:** about 3–6 minutes.
+
+## 6. Which TODO items this closes
+
+| TODO item | Result |
+|---|---|
+| Replace Create React App, plus the 67 audit findings | Closed |
+| Crawlers and link previews see an empty page | Closed (every page is full HTML) |
+| Preview token in public JavaScript | Closed (it stays on the Vercel server; production has no token) |
+| 404 and error handling | Closed (`not-found.js` as a real 404 via `.htaccess`; `error.js`; per-blok error boundary) |
+| Default viewport tag and titles | Closed (metadata API) |
+| Pick one canonical domain | Closed (`SITE_URL=https://nyspinaldisorders.com`, used everywhere) |
+| `noindex` on the preview deployment | Closed (`noindex` everywhere except the GoDaddy build) |
+| Live-editing script loaded in production | Closed (production has no live-editing code at all) |
+| Security headers | Partly: set in `.htaccess`, which takes effect at handoff |
+| Leftover debug logs, unused dependencies, dead files | Closed during the port |
+
+## 7. Phases
+
+Work happens on a new `nextjs` branch created from `preview`. The current Create React App site keeps running on `preview` and `main` until Phase 6.
+
+### Phase 0: Discovery and proof of concept (1 session, then a go/no-go decision)
+1. **Inventory the old URLs** from the live site's `sitemap.xml` and map them to the new addresses (these become the redirects in the handoff package).
+2. **List which legacy page templates (`src/pages`) published stories still use.** Only those get ported; the rest are deleted.
+3. **Build a proof of concept on Vercel that confirms the risky parts:**
+   - One codebase builds in both modes. The export build must not fail on the draft-mode route; the planned technique is a different file extension per mode, set in `pageExtensions`.
+   - Draft mode works inside the Visual Editor's iframe, with live editing working, including the draft cookie inside the iframe (Storyblok's docs flag this).
+   - Check whether Storyblok webhooks can send custom headers. This decides whether the relay in §5 is needed.
+4. **Choose the Storyblok SDK version:** stay on v5 (its `@storyblok/react/rsc` entry) or upgrade to v8, which is built for the Next.js App Router. I lean towards v8, so we don't migrate twice.
+
+**Go/no-go:** if the dual-mode build or editing inside the iframe fails, the fallback is to make the preview a static export too, with drafts fetched in the browser as today. Everything else still works; only the preview token stays exposed, as it is now.
+
+### Phase 1: Scaffold
+- Next.js (App Router, JavaScript; TypeScript later), Tailwind 3 with the current config, design tokens and safelist, and `globals.css`.
+- Storyblok setup in `src/lib/storyblok.js`, with the component map moved over from `index.js`.
+- Environment variables:
+  - `STORYBLOK_PUBLIC_TOKEN` and `STORYBLOK_PREVIEW_TOKEN`: **server-only** (no `NEXT_PUBLIC_` prefix), so they never end up in the browser.
+  - `SITE_URL=https://nyspinaldisorders.com`.
+  - `BUILD_MODE`: `export` or `server`.
+  - `ALLOW_INDEXING`: `false` everywhere except the GoDaddy deploy.
+- In export mode, `next.config.js` uses `output: "export"`, `trailingSlash: true` (each page becomes a folder with an `index.html`, which suits Apache) and a custom image loader for Storyblok's image service.
+
+### Phase 2: Port the components (the bulk of the work)
+- **73 Storyblok components.** Only **8** use state, effects or click handlers; they get `"use client"`. The rest work as server components unchanged.
+- **25 files with react-router `Link`** switch to `next/link` (`to=` becomes `href=`).
+- **Helmet** (5 files) is replaced by `generateMetadata()`, which reads the `seo` blok. `ScrollToTop` is deleted, because Next.js handles scroll position itself.
+- The header and footer from `global-settings` are fetched once in `app/layout.js`.
+- Legacy templates still used by published stories are ported; the rest are deleted.
+- Each blok is wrapped in a per-blok error boundary, so one broken blok shows a placeholder in the editor and nothing for visitors. The SDK's fallback component is switched on inside the Visual Editor only.
+
+### Phase 3: Routing and data
+- `app/[[...slug]]/page.js` handles every page, with `generateStaticParams()` listing all published slugs from Storyblok's `cdn/links` endpoint.
+- In export mode, `dynamicParams = false` makes unknown URLs fall through to `not-found.js`.
+- The `RELATIONS` array is reused for `resolve_relations`.
+- `app/not-found.js`: Home, Contact and (212) 249-3840, with `noindex`.
+- `app/error.js`: the same contact options plus "Try again".
+- `app/sitemap.js` and `app/robots.js` replace `generate-sitemap.mjs`. `robots` disallows everything unless `ALLOW_INDEXING=true`.
+
+### Phase 4: Preview on Vercel (server mode)
+- A draft-mode route checks Storyblok's editor signature (`_storyblok_tk`, a SHA-1 hash of space ID, preview token and timestamp) before enabling drafts.
+- Live editing uses the SDK's documented approach (`StoryblokPreview` in v8, or `useStoryblokState` in v5). No hand-written bridge code.
+- Update the Visual Editor URL in Storyblok to point at the draft route.
+- **Check:** the preview token appears in **no** JavaScript file served by the preview.
+
+### Phase 5: Production pipeline (GitHub Actions)
+- Triggers: a push to `main`, the Storyblok publish webhook (directly or through the relay), and the manual "Deploy now" button. Concurrency batching as described in §5.
+- Steps:
+  1. build with `BUILD_MODE=export`
+  2. smoke-test the output: every expected page exists, and no file contains a token
+  3. deploy to the Vercel stand-in
+  4. attach `site.zip` to the run
+  5. upload to GoDaddy over SFTP and clear Sucuri — **written and documented, but skipped unless the GoDaddy secrets exist**
+- Write the `.htaccess` file now; it's part of the handoff package:
+  - `ErrorDocument 404 /404.html`
+  - force HTTPS
+  - choose between `www.` and the bare domain (one redirects to the other)
+  - the 301 redirects from Phase 0
+  - cache headers
+  - security headers
+
+### Phase 6: Switch the repo over
+- Point the Vercel `main` deployment at the export build (the stand-in) and the `preview` deployment at server mode.
+- Run the verification checklist (§8) against both.
+- Prepare the handoff package (§11).
+
+### Phase 7: Clean-up
+- Remove `react-scripts`, `react-router-dom`, `react-helmet-async`, the CRA files and the unused dependencies.
+- Update the README, `claude.md` and TODO.md.
+
+## 8. Verification checklist
+- [ ] All roughly 85 published pages exist in the export and render the same as the current Vercel site (side-by-side comparison of home, a condition, a procedure, a physician page and the forms page).
+- [ ] View-source shows real content and the correct `<title>`, description, canonical URL (`https://nyspinaldisorders.com/...`) and Open Graph tags.
+- [ ] Every non-GoDaddy build shows `noindex` in its HTML and disallows crawling in `robots.txt`.
+- [ ] Unknown URL → the 404 page. (A real 404 *status* on Apache is checked at handoff via `.htaccess`.)
+- [ ] No Storyblok token in any production file. The preview token is absent from the preview's JavaScript.
+- [ ] Visual Editor: live typing updates the preview, including on a page with related stories. Publishing triggers the production rebuild, and the change is on the stand-in within minutes. Rapid publishes are batched.
+- [ ] Lighthouse SEO and performance scores at least as good as the current site.
+- [ ] Mobile layout, header menus and the accordion, audio and Ruffle components still work.
+
+## 9. Risks and mitigations
+
+| Risk | Mitigation |
+|---|---|
+| Dual-mode build (export plus draft mode) proves fragile | Proven in Phase 0 first; documented fallback to a static preview. |
+| The draft-mode cookie is blocked in the editor iframe | Tested in Phase 0; Storyblok's docs describe the issue and the fix. |
+| Storyblok webhooks can't authenticate with GitHub | A relay (n8n or a small function), or fall back to scheduled builds plus the manual button. |
+| Frequent publishing causes many builds | Concurrency batching; scheduled builds as a fallback. |
+| The `.htaccess` file can't be tested without GoDaddy access | Keep it small and standard; test it during handoff on a staging subdomain if the client allows one. |
+| The Storyblok SDK upgrade (v5 → v8) causes changes | Decided in Phase 0 with a working proof of concept; the per-blok error boundaries limit the damage. |
+
+## 10. Effort estimate
+Roughly **6–8 working sessions**:
+- Phase 0: 1
+- Phases 1–3: 3–4
+- Phase 4: 1
+- Phases 5–7: 1–2
+
+This assumes Phase 0 passes.
+
+## 11. Handoff checklist (only if the client goes live)
+
+Prepared during Phases 5–6 and completed with the client. The repo stays fully usable without it.
+
+### What we prepare in advance
+- [ ] `.htaccess` (404 page, HTTPS, `www.` redirect, the 301 redirects from the old URLs, cache and security headers)
+- [ ] **Old URL → new URL redirect map** (from the Phase 0 inventory)
+- [ ] **"Deploying to GoDaddy" guide** in the README:
+  - manual upload of `site.zip` to `public_html`
+  - clearing the Sucuri cache
+  - rollback by re-uploading the previous zip
+- [ ] The GoDaddy deploy step in the workflow, ready to enable with secrets
+- [ ] An editor guide: publishing goes live in about 3–6 minutes, and the "Deploy now" button handles urgent fixes
+
+### What we need from the client
+- [ ] **SFTP (or FTP) access to GoDaddy for automated deploys.** Without it, every Storyblok publish needs someone to upload the files by hand, which undermines the point of the CMS. This is the key requirement.
+- [ ] **A Sucuri API key** (GoDaddy Website Security dashboard) for automatic cache clearing, or acceptance of manual clearing.
+- [ ] **What else is in the hosting account** (other folders, email-related files), so the deploy never touches them.
+- [ ] **Their choice of `www.` or the bare domain** as the main address.
+- [ ] **Optional: a staging subdomain** (for example `new.nyspinaldisorders.com`) to test `.htaccess` and sign off before going live.
+- [ ] **Preview hosting decision.** Vercel Hobby is for non-commercial use. For a live client site, the preview either moves to a free host that allows commercial use (Netlify or Cloudflare, to be re-checked for Next.js server features) or the client pays for Vercel Pro.
+- [ ] **Storyblok plan check:** confirm the free plan's limits (users, API requests) fit the client's editors.
+- [ ] **Forms and booking decision.** The old PHP appointment form doesn't work. For anything collecting patient health information, use a HIPAA-appropriate third-party embed such as ZocDoc.
+
+### Go-live steps
+1. Back up the current GoDaddy site files.
+2. The client adds SFTP and Sucuri credentials as GitHub Actions secrets. They enter them directly, never through chat or email.
+3. Set `ALLOW_INDEXING=true` for the GoDaddy deploy only.
+4. Deploy (to staging first if it exists), clear Sucuri, run the §8 checklist, and confirm real 404 statuses and the redirects.
+5. Submit `https://nyspinaldisorders.com/sitemap.xml` in Google Search Console and watch for crawl errors for two weeks.
+6. Rollback if needed: restore the backup or the previous zip, then clear Sucuri.

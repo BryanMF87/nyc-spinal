@@ -1,15 +1,15 @@
 # Production-readiness to-do list
 
-Findings from a codebase review on 2026-12-14. Items are grouped by priority and ordered within each group. "Verify" means the item comes from reading the code and still needs to be confirmed on the live site.
+Findings from a codebase review on 2026-12-14. Items are grouped by priority and ordered within each group.
+
+**Current focus (2026-12-16): migrating to Next.js.** Many items below are resolved by it. See [docs/NEXTJS_MIGRATION_PLAN.md](docs/NEXTJS_MIGRATION_PLAN.md), including its handoff checklist. "Verify" means the item comes from reading the code and still needs to be confirmed on the live site.
 
 ## P0: Fix before treating this as production
 
-- [ ] **The appointment form posts to an endpoint that doesn't exist.** [src/pages/Appointment.jsx](src/pages/Appointment.jsx) sends name, phone, email and condition to `/backend/appointment.php`, a leftover from the old PHP host. Vercel doesn't serve it, so every submission fails. The form also collects health information (PHI), so the replacement has to be HIPAA-appropriate: a serverless function that forwards to a vendor that has signed a BAA, or an embedded scheduling tool such as ZocDoc (`index.html` already has a commented-out ZocDoc widget). First confirm with the practice whether this page is still linked.
-- [ ] **`public/index.html` has no `<meta name="viewport">` and no `<title>`.** The viewport tag is only added by the `seo` blok, so any page without that blok renders at desktop width on phones. Move the viewport tag and a default title into `index.html`, and delete the viewport line from `SEO.jsx`.
-- [ ] **Pick one canonical domain.** The live site (on GoDaddy) is `https://nyspinaldisorders.com/`, and none of the domains in the code match it. Today there are three: `SEO.jsx` uses `https://www.nycspinaldisorders.com`, `robots.txt` uses `spinaldisorders.com`, and `generate-sitemap.mjs` uses a Vercel preview host with no `https://`, which makes every sitemap URL invalid. Put the domain in a single `REACT_APP_SITE_URL` env var and use it in all three places.
+- [ ] **Pick one canonical domain.** **Decided 2026-12-16: `https://nyspinaldisorders.com`.** Implement it as a single `SITE_URL` during the Next.js migration. The live site (on GoDaddy) is `https://nyspinaldisorders.com/`, and none of the domains in the code match it. Today there are three: `SEO.jsx` uses `https://www.nycspinaldisorders.com`, `robots.txt` uses `spinaldisorders.com`, and `generate-sitemap.mjs` uses a Vercel preview host with no `https://`, which makes every sitemap URL invalid. Put the domain in a single `REACT_APP_SITE_URL` env var and use it in all three places.
 - [x] **Separate preview from production on Vercel.** Done 2026-12-14. One Vercel project: `main` builds `published` with the public token, and the `preview` branch builds `draft` with the preview token (branch-scoped variables). The Storyblok Visual Editor points at the preview branch. See the README section "Preview vs Production".
-- [ ] **Add 404 and error handling.** When a slug doesn't exist, `useStoryblok` never returns a story, so the page shows "Loading..." indefinitely. Add a "Not found" state, a fallback when the API is unreachable, and a React error boundary so that one broken blok can't blank the whole page. (Verify.)
-- [ ] **Verify that deep links survive a refresh on Vercel.** `BrowserRouter` needs every path to be rewritten to `index.html`. If `/conditions/sciatica` returns a 404 on reload, add a `vercel.json` rewrite.
+- [ ] **Add 404 and error handling.** Confirmed twice in practice on 2026-12-14. A draft "Contact Us" button with an empty Type crashed every page, because one bad blok blanks the whole page. A mistyped URL hangs on "Loading..." forever: the Storyblok client rejects with `{ status: 404 }`, `useStoryblok` doesn't catch it, and the story never arrives. Add a "Not found" state, a fallback for when the API is unreachable, and a per-blok error boundary. Folded into the Next.js migration (`not-found.js`, `error.js`, per-blok error boundary).
+- [x] **Verify that deep links survive a refresh on Vercel.** Verified 2026-12-15: `/conditions` and `/about-us` return 200. Vercel's Create React App preset already rewrites every path to `index.html`, so no `vercel.json` is needed.
 
 ## P1: SEO, performance, security
 
@@ -30,6 +30,8 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 
 - [ ] **Remove the leftover debug logs.** [src/storyblok/FooterLink.jsx:8](src/storyblok/FooterLink.jsx#L8) logs on every render; there are others in `Appointment.jsx`, `GotYourBack.jsx` and `OurPhysicians.jsx`.
 - [ ] **Fix the `Map.jsx` padding bug.** `paddingClass[blok.padding]` indexes into a string, so the padding is never applied ([src/storyblok/Map.jsx](src/storyblok/Map.jsx)).
+- [ ] **Delete the broken appointment form with the legacy templates.** [src/pages/Appointment.jsx](src/pages/Appointment.jsx) posts to `/backend/appointment.php`, which doesn't exist on Vercel. However, no published story uses the `appointment_page` template (checked 2026-12-15), so the form can't be reached. If online booking is wanted later, it collects health information (PHI) and needs a HIPAA-appropriate handler: a vendor that has signed a BAA, or an embedded scheduling tool such as ZocDoc.
+- [ ] **Add a default viewport tag and `<title>` to `public/index.html`.** Today the viewport tag comes from the `seo` blok. All 85 published pages have one (checked 2026-12-15), so the tag is only missing during "Loading..." and on error states. Next.js handles this automatically.
 - [ ] **Migrate off the legacy page templates.** 19 `*_page` and template components in `src/pages` hold hard-coded content and are marked "depreciating" in `index.js`. Rebuild those stories with `page` + bloks in Storyblok, then delete the components and their entries in the component map.
 - [ ] **Delete the dead files that nothing imports:** `src/pages/{CommonDiagnoses, DiscReplacementShah, EducationCredentials, Home, HomePreview, LegalDisclaimer, MediaInterviews, MeetDrTindel, NeelShahPublications, Publications, SpineSpecialties}.jsx`, `src/components/{Header, Footer, RufflePlayer}.jsx`, `src/components/postProcess.js`, `src/storyblok/{BookExcerpt, IconPlusText, ImageCardShort}.jsx` and `src/logo.svg`.
 - [ ] **Clean up dependencies.**
@@ -37,7 +39,10 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
   - In the wrong section: `@iconify/react` is used at runtime but listed in devDependencies, and `dotenv` is build-only but listed in dependencies.
   - Version mismatch: `react` is 18.3.1 but `react-dom` is 18.2.0.
   - Conflict: the standalone `jest` 27 duplicates the Jest that react-scripts bundles.
-- [ ] **Replace Create React App.** `react-scripts` is deprecated and unmaintained, and most of the 73 `npm audit` findings come from its build toolchain. This is solved by the Next.js migration above, or by Vite if SSR isn't pursued.
+- [ ] **Replace Create React App.** `react-scripts` is deprecated and unmaintained. **Decided: migrate to Next.js, using a static export for GoDaddy** (see docs/NEXTJS_MIGRATION_PLAN.md).
+  - **`npm audit` (2026-12-15):** 67 findings (1 critical, 15 high). All of them are in build, test or dev-server tooling, or in unused packages; none are in code that ships to the browser. Decision: defer until the move off Create React App.
+  - **Never run `npm audit fix --force`.** It would install `react-scripts@0.0.0` and break the build. Plain `npm audit fix` changes nothing.
+  - **Optional interim mitigation:** add `HOST=localhost` to `.env.local`. The dev server currently accepts connections from the whole local network, and that is how the critical `websocket-driver` and high `webpack-dev-middleware` findings could be reached.
 - [ ] **Tests and CI.** Delete or replace the failing default `App.test.js`. Add smoke tests that render key bloks from fixture JSON, then add a GitHub Actions workflow that runs the build and tests on every PR.
 - [ ] **Put the Storyblok content model under version control.** Pull the component schemas with the Storyblok CLI and generate TypeScript types, so code and CMS schema changes are reviewed together.
 - [ ] **Repo hygiene.**
