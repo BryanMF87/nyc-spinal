@@ -52,7 +52,33 @@ if (exists("sitemap.xml")) {
   if (locs !== slugs.length) fail(`sitemap.xml has ${locs} URLs, expected ${slugs.length}`);
 }
 
-// 3. Text files: no tokens, no relative ../images paths.
+// 3. Internal links in the HTML point at pages or files that exist.
+//    (Links inside closed accordions are rendered in the browser and aren't checked.)
+const linkTargetExists = (href) => {
+  const u = decodeURIComponent(href.split("#")[0].split("?")[0]);
+  if (u === "/" || u === "") return true;
+  const p = path.join(OUT, u);
+  if (fs.existsSync(p) && fs.statSync(p).isFile()) return true;
+  return fs.existsSync(path.join(p, "index.html"));
+};
+const brokenLinks = new Map();
+(function walkLinks(dir) {
+  for (const name of fs.readdirSync(dir)) {
+    const p = path.join(dir, name);
+    if (fs.statSync(p).isDirectory()) { if (name !== "_next") walkLinks(p); }
+    else if (name.endsWith(".html")) {
+      for (const m of fs.readFileSync(p, "utf8").matchAll(/<a\b[^>]*href="(\/[^"/][^"]*|\/)"/g)) {
+        if (!linkTargetExists(m[1])) {
+          if (!brokenLinks.has(m[1])) brokenLinks.set(m[1], []);
+          brokenLinks.get(m[1]).push(path.relative(OUT, p).replace(/\\/g, "/"));
+        }
+      }
+    }
+  }
+})(OUT);
+for (const [href, pages] of brokenLinks) fail(`broken internal link ${href} on ${pages.length} page(s), e.g. ${pages[0]}`);
+
+// 4. Text files: no tokens, no relative ../images paths.
 const tokens = [publicToken, process.env.STORYBLOK_PREVIEW_TOKEN].filter(Boolean);
 const TEXT = /\.(html|js|txt|json|xml|css|map|rsc)$/i;
 let scanned = 0;

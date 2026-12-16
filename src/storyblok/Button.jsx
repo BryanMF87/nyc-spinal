@@ -1,5 +1,6 @@
 import { storyblokEditable } from "@storyblok/react";
 import { ChevronRight } from "lucide-react";
+import { storyHref } from "@/lib/links";
 
 const Button = ({ blok }) => {
 
@@ -102,7 +103,7 @@ const Button = ({ blok }) => {
       case "url":
         return link.url || link.cached_url || "#";
       case "story":
-        return "/" + link.cached_url;
+        return storyHref(link.cached_url);
       case "email":
         return `mailto:${link.email}`;
       case "asset":

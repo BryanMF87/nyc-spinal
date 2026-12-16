@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { storyHref } from "@/lib/links";
 
 const FooterLink = ({ blok }) => {
   const link = blok?.link;
@@ -19,10 +20,7 @@ const FooterLink = ({ blok }) => {
   );
 
   if (link.linktype === "story") {
-    const href =
-      link.cached_url === "home"
-        ? "/"
-        : `/${link.cached_url}`;
+    const href = storyHref(link.cached_url);
 
     return (
       <Link href={href} className={baseClasses}>

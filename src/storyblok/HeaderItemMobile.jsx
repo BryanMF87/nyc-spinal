@@ -1,6 +1,7 @@
 import { useId, useState } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
+import { storyHref } from "@/lib/links";
 
 const HeaderItemMobile = ({ blok }) => {
   const [open, setOpen] = useState(false);
@@ -11,7 +12,7 @@ const HeaderItemMobile = ({ blok }) => {
     <div className="border-b border-gray-100 pb-2 mb-2">
       <div className="flex justify-between items-center">
         <Link
-          href={"/" + blok.link?.cached_url}
+          href={storyHref(blok.link?.cached_url)}
           className="py-2 text-gray-700"
         >
           {blok.title}
