@@ -1,116 +1,143 @@
-# Storyblok
+# New York Center for Spinal Disorders: website
 
-used to change content without code using reusable components defined on the Storyblok space and mapped to corresponding React components
-Documentation - https://www.storyblok.com/technologies#react
+A marketing site for the practice, built with **Next.js 15** (App Router) and **Storyblok** (headless CMS). Editors build pages from reusable bloks in Storyblok's Visual Editor. Each Storyblok component maps to a React component in this repo.
 
-## index.js
+- **Live site (not yet on this code):** https://nyspinaldisorders.com, hosted by GoDaddy. See [Going live on GoDaddy](#going-live-on-godaddy).
+- **Production stand-in:** https://nyc-spinal.vercel.app (the exact static files GoDaddy would get)
+- **Editing site:** https://nyc-spinal-git-preview-bryanmf87s-projects.vercel.app (the Visual Editor's default preview)
 
-import react components and storyblok component equivilants here via storyblokInit function
+## How it works
 
-## app.js
+One codebase builds in two modes:
 
-Fetch the home story of your Storyblok space. StoryblokComponent will resolve and render all of your Storyblok components.
+| Mode | Command | Used by | What it does |
+|---|---|---|---|
+| **Static export** | `npm run build:export` → `out/` | `main` on Vercel, and GoDaddy | Every published page is pre-rendered to HTML at build time with the **public** token. No server, no secrets in the output. |
+| **Server mode** | `npm run build` | `preview` on Vercel, `npm run local` | Pages are rendered on request. A request from the Visual Editor, verified by Storyblok's signed `_storyblok_tk` parameter, gets **draft** content using the **preview** token, which never leaves the server. Everyone else gets published content. |
 
-## Important blocks
-- Page : A content block that makes up the foundation of 90% of our site. Automatically added as you create each new story.
-- Condition / Procedure Template : A content block that makes up the foundation for reusable condition / procedure pages. These do not use Page content blocks.
-- Section : Used directly on content blocks to create a new section of content. Houses all other building blocks
-- Layout : Layout blocks like layout_2_col, grid, etc help our content editors define the organization of smaller building blocks and are used directly inside Section blocks.
+Key files:
+- `src/app/[[...slug]]/page.js`: one route for every page; it fetches the story and builds the page's metadata from its `seo` blok.
+- `src/lib/storyblok-server.js`: the server-only Storyblok client (tokens, `getStory`, `getAllPages`, editor-signature check, `RELATIONS`).
+- `src/lib/storyblok-components.js`: the map of Storyblok component names to React components. **Register every new blok here.**
+- `src/storyblok/`: the blok components. `BlokErrorBoundary.jsx` wraps each one, so a broken blok shows a notice in the editor and nothing to visitors, instead of breaking the page.
+- `src/app/sitemap.js`, `src/app/robots.js`, `src/app/not-found.js`, `src/app/error.js`.
+- `src/lib/sb-image.js`: resizes Storyblok images through Storyblok's image service. Use `{...sbImage(image.filename, { sizes })}` on `<img>`.
+- `src/lib/site.js`: `SITE_URL`, the phone number, and the indexing switch.
 
-## Richtext
-https://www.npmjs.com/package/storyblok-rich-text-react-renderer
-    To parse the stylized data we need three elements -
-        1. A parent div with a className of "richtext"
-        2. The render function, imported from 'storyblok-rich-text-react-renderer'
-        3. The target field used as the arguement for the render function
-        i.e. - <div className="richtext">{render(content.info)}</div>
-    - Styling of richtext elements can be done via styling the richtext class in globals.css
+## Scripts
 
-## Rendering referenced stories
-src/storyblok/StoryblokPage.js holds the RELATIONS array used to resolve relations upon page upload
-- Just write the page component and that component's field with refernences to resolve, separated by comma
-- i.e - 'conditions_page.conditions'
+| Command | What it does |
+|---|---|
+| `npm run local` | Build in server mode, then serve at **https://localhost:3010/** for the Visual Editor's "Local" preview (see [Local development](#local-development)) |
+| `npm run local:serve` | Serve the existing build again without rebuilding |
+| `npm run build` | Server-mode build (what Vercel runs for `preview`) |
+| `npm run build:export` | Static export to `out/` (what Vercel runs for `main`, and what goes to GoDaddy) |
+| `npm run test:export` | Smoke-test `out/`: every published page exported, sitemap, robots, `.htaccess`, no tokens |
+| `npm run htaccess` | Regenerate `public/.htaccess` from `docs/REDIRECT_MAP.md` |
+| `npm run dev` | Next.js dev server. **Doesn't work on Bryan's PC** (Windows Application Control blocks Next's native compiler); use `npm run local`. |
 
-## Icons
-How to edit icons in Storyblok - https://github.com/jpkha/iconify-storyblok-fieldtype
-Iconify icons in React https://github.com/iconify/iconify/tree/main/components/react
-- To add an icon,
-        1. Navigate to the story or component inside Storyblok
-        2. Add an "iconBlok" to any storyblok "blocks" field type
-        3. The iconBlok has a single input field that will provide a list of available icons you can choose from
-        4. Picking your desired icon from the list will automatically add an icon to that component
-        5. Add "import { Icon } from '@iconify/react/dist/iconify.js';" to the top of the react component
+## Local development
 
-## Deployment
+1. Copy `.env.example` to `.env.local` and fill in both Storyblok tokens (Storyblok → Settings → Access Tokens).
+2. One-time HTTPS certificate (mkcert):
+   ```
+   mkcert -install
+   mkcert -key-file .certs/localhost-key.pem -cert-file .certs/localhost.pem localhost 127.0.0.1 ::1
+   ```
+   `.certs/` is git-ignored. On Bryan's PC, run mkcert from `%LOCALAPPDATA%\mkcert\mkcert-v1.4.4-windows-amd64.exe`; the Chocolatey shim is blocked.
+3. `npm run local`, then open a story in Storyblok and switch the preview to **Local**.
+   - **Content edits** update live as you type.
+   - **Code changes** need a rebuild: stop the server (Ctrl+C) and run `npm run local` again.
+4. In Chrome, allow both **"Local network access"** and **"Apps on device"** for app.storyblok.com. Without them, the editor can't load localhost.
 
-### Preview vs Production
+To check the static export locally: `npm run build:export && npm run test:export`.
 
-https://www.storyblok.com/tp/create-preview-production-environments-and-deploy
+## Branches and deployments
 
-One Vercel project, two kinds of deployment, selected by git branch:
+| Branch | Vercel | Build | URL |
+|---|---|---|---|
+| `preview` | Preview (branch overrides) | server mode | editing site, above |
+| `main` | Production | static export (`BUILD_MODE=export`) | https://nyc-spinal.vercel.app |
+| any other branch | Preview | server mode, published content only | generated per deployment |
 
-| Branch | Vercel environment | URL | Content | Token in the JS bundle |
-|---|---|---|---|---|
-| `main` | Production | https://nyc-spinal.vercel.app/ | `published` | Public token |
-| `preview` | Preview (branch override) | https://nyc-spinal-git-preview-bryanmf87s-projects.vercel.app/ | `draft` | Preview token |
-| any other branch | Preview | auto-generated per deployment | `published` | Public token |
+### Workflow
+1. Work on `preview`, or a feature branch merged into `preview`. Test with `npm run local`.
+2. Push to `preview`. Vercel deploys the editing site; check it in the Visual Editor.
+3. Merge `preview` into `main` **before** publishing content that uses new or changed bloks. Otherwise the next production build receives content for components it doesn't have.
+4. Publish in Storyblok. The webhook rebuilds `main`, and the change is live in about 1.5 minutes.
 
-The live site, https://nyspinaldisorders.com/, is still hosted by GoDaddy. It isn't deployed from this repo yet.
+### Publishing → rebuild
+Storyblok → Settings → Webhooks has a webhook ("Vercel rebuild") for story published, unpublished, deleted and moved. It calls a Vercel Deploy Hook for `main` (Vercel → Settings → Git → Deploy Hooks). Treat the hook URL like a password: anyone with it can trigger builds. If a build is ever missed, redeploy `main` in Vercel.
 
-#### Vercel environment variables (Project → Settings → Environment Variables)
+### Vercel environment variables (Project → Settings → Environment Variables)
 
 | Variable | Scope | Value |
 |---|---|---|
-| `REACT_APP_STORYBLOK_PUBLIC_TOKEN` | Production and Preview | Storyblok public token |
-| `REACT_APP_STORYBLOK_VERSION` | Production and Preview | `published` |
-| `REACT_APP_STORYBLOK_VERSION` | Preview, branch `preview` | `draft` (overrides the row above) |
-| `REACT_APP_STORYBLOK_PREVIEW_TOKEN` | Preview, branch `preview` only | Storyblok preview token |
+| `STORYBLOK_PUBLIC_TOKEN` | Production and Preview | Storyblok public token (published content only) |
+| `STORYBLOK_PREVIEW_TOKEN` | Preview, branch `preview` only | Storyblok preview token (can read drafts). **Never add it to Production.** |
+| `BUILD_MODE` | Production | `export` |
 
-- `REACT_APP_*` values are copied into the public JavaScript at build time. That is why Vercel warns that they expose secrets.
-  - **Public token:** designed to be public.
-  - **Preview token:** read-only, but it can read unpublished drafts. Keep it scoped to the `preview` branch, and never add it to Production.
-- Changing a variable only affects new deployments. Redeploy after editing one.
-- Only `published` builds generate `public/sitemap.xml`. Draft builds skip that step (see `generate-sitemap.mjs`).
-- Deployment Protection (Vercel Authentication) is off, so the Storyblok Visual Editor can load the preview URL in its iframe. Anyone who finds that URL can see drafts.
+- None of these names starts with `NEXT_PUBLIC_`, so Next.js never puts them in browser JavaScript. The CI smoke test fails if a token appears in the output.
+- `SITE_URL` defaults to `https://nyspinaldisorders.com`. `ALLOW_INDEXING` is not set on Vercel, so every Vercel deployment is `noindex` and its `robots.txt` blocks crawlers. Only the GoDaddy build sets `ALLOW_INDEXING=true`.
+- A changed variable only affects new deployments. Redeploy after editing one.
+- Deployment Protection (Vercel Authentication) is off, so the Visual Editor can load the preview in its iframe. That's safe now: drafts are only served to signed editor requests.
 
-#### Storyblok Visual Editor (Settings → Visual Editor)
-- Default location: the `preview` branch URL above.
-- Additional preview URL: Local, `https://localhost:3010/`.
-- Don't use the production URL here. It only fetches published content, so live edits disappear when the page reloads on save.
+### Storyblok Visual Editor (Settings → Visual Editor)
+- **Default:** the `preview` URL above.
+- **Local:** `https://localhost:3010/` (`npm run local`).
+- Don't use `nyc-spinal.vercel.app` here. It's static and published-only, so saved drafts never appear.
 
-#### Workflow
-1. Develop locally on a feature branch, or directly on `preview` (`npm start`, then use "Local" in the Visual Editor).
-2. Push to `preview`. Vercel deploys the draft site, and the Visual Editor uses it.
-3. Build and check content in the Visual Editor against that deployment.
-4. Merge `preview` into `main` **before** publishing content that uses new or changed bloks. Otherwise production receives content for components it doesn't have yet.
-5. Publish in Storyblok. Production fetches published content at runtime, so no redeploy is needed. The sitemap only updates on the next production deploy.
+### CI (GitHub Actions, `.github/workflows/site.yml`)
+On every push to `main` or `preview`, and on pull requests, CI:
+1. checks that `.htaccess` matches the redirect map
+2. builds the static export
+3. runs the smoke test
+4. tests `.htaccess` against a real Apache 2.4 (404, redirects, HTTPS and www, headers)
+5. uploads the export as the `site` artifact
 
-#### Localhost
-`.env.local` (copy it from `.env.example`) uses `draft` and the preview token, so the local Visual Editor shows drafts. To check production behaviour locally, set `REACT_APP_STORYBLOK_VERSION=published` and restart `npm start`.
+It needs the repository secret `STORYBLOK_PUBLIC_TOKEN`. A `deploy-godaddy` job is ready, but skips itself until GoDaddy secrets exist.
 
-##### Local HTTPS setup
-The Visual Editor's local preview URL is https://localhost:3010/. `.env.local` sets `PORT=3010` and `HTTPS=true`.
-- **Without** `SSL_CRT_FILE`/`SSL_KEY_FILE`, the dev server uses its own self-signed certificate. That works once Chrome trusts it.
-- **For a trusted certificate:** run `mkcert -install` and `mkcert localhost` in the project root once. This creates `localhost.pem` and `localhost-key.pem`, which are git-ignored. Then add `SSL_CRT_FILE=localhost.pem` and `SSL_KEY_FILE=localhost-key.pem` to `.env.local`.
-- Run `npm start`. No separate proxy is needed.
-- In Chrome, allow both "Local network access" and "Apps on device" for app.storyblok.com. Without them, the editor can't load localhost.
+### Rollback
+In Vercel → Deployments, open the last good deployment → **Instant Rollback**. Then revert the bad commit on the branch.
+
+## Going live on GoDaddy
+The static export runs on GoDaddy unchanged: `out/` plus `public/.htaccess` (redirects from the old site's URLs, HTTPS, the bare domain, the 404 page, security and cache headers). The full checklist is in [docs/NEXTJS_MIGRATION_PLAN.md](docs/NEXTJS_MIGRATION_PLAN.md), under "Handoff checklist". It covers the SFTP and Sucuri secrets, the webhook relay, and confirming the 23 hand-matched redirects in [docs/REDIRECT_MAP.md](docs/REDIRECT_MAP.md).
+
+# Content model (Storyblok)
+
+Documentation: https://www.storyblok.com/docs/guide/introduction
+
+## Important bloks
+- **Page:** the foundation of about 90% of the site. Added automatically when you create a story.
+- **Condition / Procedure template:** the foundation for reusable condition and procedure pages. These don't use Page.
+- **Section:** used directly on content types to start a new section of content. It holds all other bloks.
+- **Layout:** bloks such as `layout_2_col` and `grid` organise smaller bloks, and are used directly inside Section bloks.
+
+## Adding a blok
+1. Create the component in Storyblok.
+2. Create the React component in `src/storyblok/`. Spread `{...storyblokEditable(blok)}` on its root element so it's clickable in the editor.
+3. Register it in `src/lib/storyblok-components.js`. The key is the Storyblok technical name.
+4. Until it's registered, the editor shows a "No React component for …" notice in its place.
+
+## Rich text
+Uses [storyblok-rich-text-react-renderer](https://www.npmjs.com/package/storyblok-rich-text-react-renderer):
+```jsx
+<div className="richtext">{render(blok.info)}</div>
+```
+Style rich-text elements through the `.richtext` class in `src/globals.css`.
+
+## Referenced stories
+`RELATIONS` in `src/lib/storyblok-server.js` lists the fields whose referenced stories are resolved, written as `component.field` (for example `conditions_page.conditions`). Add an entry when a blok references other stories.
+
+## Icons
+- Icon field type: https://github.com/jpkha/iconify-storyblok-fieldtype
+- React: https://github.com/iconify/iconify/tree/main/components/react
+
+To add an icon in Storyblok, add an `iconBlok` to any blocks field and pick an icon from its list. In a React component, use `import { Icon } from "@iconify/react";`.
 
 # Design
 
 ## Color design tokens
-- Storyblok holds color databases for text and background options which will reflect custom css colors
-- Globals.css holds custom CSS colors: @layer utilities (brand-specific, not Tailwind-native)
-- Tailwind-native colors that are used as design tokens must be safelisted in tailwind.config
-
-
-=======================================
-
-# Notes from the original developer
-
-The "build" folder contains the compiled website files.
-
-Drag all the contents of the build folder into the root or /public directory of the site. It is usually a directory that may contain index.html.
-
-The "source" folder contains the source code for the website.
-
-=======================================
+- Storyblok holds color datasources for text and background options, which map to custom CSS colors.
+- `src/globals.css` holds the custom colors in `@layer utilities` (brand-specific, not Tailwind-native).
+- Tailwind-native colors used as design tokens must be safelisted in `tailwind.config.js`.

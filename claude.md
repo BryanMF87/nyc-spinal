@@ -326,3 +326,21 @@ Do not modify files during the initial inspection unless I explicitly request it
 Present your findings and recommend the first improvement we should tackle.
 
 Remember: our goal is not simply to produce more code. It is to develop my ability to understand, improve, and implement modern software products using AI as a technical collaborator.
+
+---
+
+## 10. Project notes: nyc-spinal
+
+Background for future sessions. README.md has the full details; TODO.md is the prioritized backlog; docs/NEXTJS_MIGRATION_PLAN.md records how the site got here and holds the GoDaddy handoff checklist.
+
+- **What it is:** the marketing site for the New York Center for Spinal Disorders. The live site, https://nyspinaldisorders.com, is still the old one on GoDaddy. This project may or may not go live, but we build as if it will.
+- **Stack:** Next.js 15 (App Router, React 19) + Storyblok (EU space 296154492299094) + Tailwind 3. Plain JavaScript.
+- **Two build modes from one codebase:**
+  - `main`: static export (`BUILD_MODE=export`) on Vercel as the production stand-in (https://nyc-spinal.vercel.app); the same files would go to GoDaddy.
+  - `preview`: server mode, the Visual Editor's default preview. Drafts are served only to requests with a valid Storyblok `_storyblok_tk` signature.
+- **Workflow:** work on `preview` → check in the Visual Editor → merge into `main` before publishing content that needs new bloks. A Storyblok publish webhook rebuilds `main` (about 1.5 minutes).
+- **Local:** `npm run dev` does NOT work on Bryan's PC (Windows Application Control blocks Next's native compiler). Use `npm run local` (build + HTTPS at https://localhost:3010/) for the Visual Editor's Local preview, and `npm run build:export && npm run test:export` to check the static export.
+- **Constraints:** free tiers only (Vercel Hobby, Storyblok free, GitHub Actions on a public repo). There's no access to the client's GoDaddy account.
+- **Secrets:** Storyblok tokens are server-only (`STORYBLOK_PUBLIC_TOKEN`, `STORYBLOK_PREVIEW_TOKEN`). Never print them, never put them in a `NEXT_PUBLIC_` variable, never commit them. GoDaddy and Sucuri credentials are entered by the client directly as GitHub secrets, never through chat.
+- **Checks before merging:** both builds pass, `npm run test:export` passes, CI is green. For editor-facing changes, Bryan re-tests live editing in the Visual Editor.
+- **Don't** run `npm audit fix --force`, change Windows security settings, or push or merge to `main`/`preview` without Bryan's approval.

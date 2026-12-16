@@ -1,6 +1,6 @@
 # Migration plan: Create React App → Next.js, with production on GoDaddy
 
-Status: **Phases 0–2 done on the `nextjs` branch (2026-12-16).** Next up: Phase 3, then the editor re-test. See "Phase 1–2 results" below.
+Status: **Migration complete (2026-12-16).** `preview` and `main` run Next.js, and the `nextjs` working branch is merged and retired. What remains is the GoDaddy handoff (§11), which only applies if the client goes live.
 
 ## 1. Context and constraints
 
@@ -151,6 +151,21 @@ Routing, the 404 page and the error page were already built in Phases 0–2, so 
   - **Indexing:** `main` CI builds use `ALLOW_INDEXING=true`, because that artifact is what GoDaddy serves. Vercel builds never set it.
 - **Needs:** a GitHub Actions secret `STORYBLOK_PUBLIC_TOKEN`.
 
+## Phase 6 results (2026-12-16)
+
+- **Vercel:** `BUILD_MODE=export` (Production), `STORYBLOK_PUBLIC_TOKEN` (Production and Preview), `STORYBLOK_PREVIEW_TOKEN` (Preview, branch `preview`), and a Deploy Hook for `main`.
+- **`preview`** fast-forwarded to the Next.js code. Server mode: signed editor requests get drafts, visitors and forged signatures get published content, real 404, `noindex`, no tokens in browser JavaScript. Bryan's Visual Editor test passed 6/6, including drafts no longer being visible to normal visitors.
+- **`main`** fast-forwarded. Vercel's first export-mode build worked: real HTML, 404, sitemap, `noindex`, robots `Disallow: /`, no tokens, and no drafts even for a signed editor request (it's static). CI on `main` passed; the GoDaddy job skipped.
+- **Storyblok webhook** ("Vercel rebuild": published, unpublished, deleted, moved) → Deploy Hook. Tested by publishing a change and reverting it: each publish started one build within seconds, and each build was Ready in 1m 31s.
+
+## Phase 7 results (2026-12-16)
+
+- **README** rewritten for Next.js: modes, scripts, local development, branches, environment variables, webhook, CI, rollback, content model.
+- **`.env.example`:** only the variables the code uses. The `REACT_APP_*` and CRA HTTPS settings are gone (also from Bryan's `.env.local`).
+- **Local Visual Editor preview:** `npm run local` (`scripts/local-https.mjs`) builds in server mode and serves `https://localhost:3010/` with an mkcert certificate in `.certs/` (git-ignored), because `next dev` can't run on Bryan's PC. Verified: visitors get published content, signed editor requests get drafts, real 404. Content edits are live; code changes need a rebuild.
+- **CI** runs on `main`, `preview` and pull requests. The `nextjs` branch was deleted after merging.
+- **TODO.md** updated: CRA replaced, crawlers, 404 and error handling, preview token, and editing script all done.
+
 ## 7. Phases
 
 Work happens on a new `nextjs` branch created from `preview`. The current Create React App site keeps running on `preview` and `main` until Phase 6.
@@ -256,32 +271,40 @@ This assumes Phase 0 passes.
 
 ## 11. Handoff checklist (only if the client goes live)
 
-Prepared during Phases 5–6 and completed with the client. The repo stays fully usable without it.
+The repo is fully usable without this. Everything in "Ready now" is built and tested in CI. The rest needs the client.
 
-### What we prepare in advance
-- [ ] `.htaccess` (404 page, HTTPS, `www.` redirect, the 301 redirects from the old URLs, cache and security headers)
-- [ ] **Old URL → new URL redirect map** (from the Phase 0 inventory)
-- [ ] **"Deploying to GoDaddy" guide** in the README:
-  - manual upload of `site.zip` to `public_html`
-  - clearing the Sucuri cache
-  - rollback by re-uploading the previous zip
-- [ ] The GoDaddy deploy step in the workflow, ready to enable with secrets
-- [ ] An editor guide: publishing goes live in about 3–6 minutes, and the "Deploy now" button handles urgent fixes
+### Ready now
+- [x] **`public/.htaccess`:** 404 page, HTTPS, `www.` → bare domain, trailing slash, 49 redirects, cache and security headers. Tested against Apache 2.4 on every push.
+- [x] **Redirect map:** `docs/REDIRECT_MAP.md`, from the Phase 0 inventory. `npm run htaccess` regenerates `.htaccess` from it.
+- [x] **GoDaddy deploy job** (`deploy-godaddy` in `.github/workflows/site.yml`). It skips itself until these GitHub Actions secrets exist: `GODADDY_SFTP_HOST`, `GODADDY_SFTP_USER`, `GODADDY_SFTP_PASSWORD`, plus optional `SUCURI_API_KEY` and `SUCURI_API_SECRET`. Optional repository variables: `GODADDY_SFTP_PATH` (default `public_html`) and `GODADDY_DELETE_STALE` (default `false`).
+- [x] **The `main` CI build sets `ALLOW_INDEXING=true`,** so the `site` artifact is exactly what GoDaddy should serve. Vercel builds never set it.
+- [x] **"Deploy now":** GitHub → Actions → Site → Run workflow (branch `main`).
+
+### To do at handoff
+- [ ] **Confirm the 23 hand-matched redirects** in `docs/REDIRECT_MAP.md` with the content owner. Change each row's Match column to `confirmed`, then run `npm run htaccess` and commit.
+- [ ] **Storyblok → GoDaddy trigger.** Storyblok's webhook can't send the auth header GitHub requires, so add a small relay: for example a route on the `preview` deployment, `/api/storyblok-publish?secret=…`, that calls GitHub's `repository_dispatch` (`storyblok-publish`) with a fine-grained token limited to this repo. The workflow already listens for it. Until then, use "Deploy now" after publishing.
+- [ ] **Check the Sucuri cache-clear call** against Sucuri's current API documentation, using the client's key.
+- [ ] **Manual fallback, documented for the client:**
+  - download the `site` artifact from the latest successful `main` run
+  - upload its contents to `public_html`, including the hidden `.htaccess` file
+  - clear Sucuri
+  - roll back by re-uploading the previous artifact (they're kept for 14 days)
+- [ ] **Editor guide:** publishing goes live after the build and upload, about 3–6 minutes.
 
 ### What we need from the client
-- [ ] **SFTP (or FTP) access to GoDaddy for automated deploys.** Without it, every Storyblok publish needs someone to upload the files by hand, which undermines the point of the CMS. This is the key requirement.
-- [ ] **A Sucuri API key** (GoDaddy Website Security dashboard) for automatic cache clearing, or acceptance of manual clearing.
-- [ ] **What else is in the hosting account** (other folders, email-related files), so the deploy never touches them.
-- [ ] **Their choice of `www.` or the bare domain** as the main address.
-- [ ] **Optional: a staging subdomain** (for example `new.nyspinaldisorders.com`) to test `.htaccess` and sign off before going live.
-- [ ] **Preview hosting decision.** Vercel Hobby is for non-commercial use. For a live client site, the preview either moves to a free host that allows commercial use (Netlify or Cloudflare, to be re-checked for Next.js server features) or the client pays for Vercel Pro.
-- [ ] **Storyblok plan check:** confirm the free plan's limits (users, API requests) fit the client's editors.
-- [ ] **Forms and booking decision.** The old PHP appointment form doesn't work. For anything collecting patient health information, use a HIPAA-appropriate third-party embed such as ZocDoc.
+- [ ] **SFTP access to GoDaddy** for automated deploys. Without it, every publish needs a manual upload. This is the key requirement.
+- [ ] **A Sucuri API key and secret** (GoDaddy Website Security dashboard), or acceptance of clearing the cache manually.
+- [ ] **What else is in the hosting account** (other folders, email-related files), so the deploy never touches them. Keep `GODADDY_DELETE_STALE` off until this is known.
+- [ ] **Their choice of `www.` or the bare domain.** `.htaccess` currently redirects `www.` to the bare domain, matching `SITE_URL`.
+- [ ] **Optional: a staging subdomain** (for example `new.nyspinaldisorders.com`) to sign off before going live.
+- [ ] **Preview hosting decision.** Vercel Hobby is for non-commercial use. For a live client site, the editing preview either moves to a free host that allows commercial use or the client pays for Vercel Pro.
+- [ ] **Storyblok plan check:** confirm the free plan's limits fit the client's editors.
+- [ ] **Forms and booking decision.** For anything collecting patient health information, use a HIPAA-appropriate third-party embed such as ZocDoc.
 
 ### Go-live steps
 1. Back up the current GoDaddy site files.
-2. The client adds SFTP and Sucuri credentials as GitHub Actions secrets. They enter them directly, never through chat or email.
-3. Set `ALLOW_INDEXING=true` for the GoDaddy deploy only.
-4. Deploy (to staging first if it exists), clear Sucuri, run the §8 checklist, and confirm real 404 statuses and the redirects.
+2. The client adds the SFTP and Sucuri secrets in GitHub (Settings → Secrets and variables → Actions). They enter them directly, never through chat or email.
+3. Run "Deploy now" on `main` (to staging first if it exists), then run the §8 checklist and confirm real 404 statuses and the redirects.
+4. Add the Storyblok → GoDaddy relay webhook.
 5. Submit `https://nyspinaldisorders.com/sitemap.xml` in Google Search Console and watch for crawl errors for two weeks.
-6. Rollback if needed: restore the backup or the previous zip, then clear Sucuri.
+6. Rollback if needed: restore the backup or re-upload the previous artifact, then clear Sucuri.

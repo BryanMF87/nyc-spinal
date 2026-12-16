@@ -5,7 +5,7 @@ name: Site
 
 on:
   push:
-    branches: [main, preview, nextjs]
+    branches: [main, preview]
   pull_request:
   workflow_dispatch: # the "Deploy now" button (Actions tab -> Site -> Run workflow)
   repository_dispatch:

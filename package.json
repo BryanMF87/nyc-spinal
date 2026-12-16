@@ -19,7 +19,9 @@
     "start": "next start",
     "build:export": "cross-env BUILD_MODE=export next build",
     "test:export": "node scripts/smoke-test.mjs",
-    "htaccess": "node scripts/generate-htaccess.mjs"
+    "htaccess": "node scripts/generate-htaccess.mjs",
+    "local": "next build && node scripts/local-https.mjs",
+    "local:serve": "node scripts/local-https.mjs"
   },
   "browserslist": {
     "production": [

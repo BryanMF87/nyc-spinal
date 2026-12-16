@@ -30,3 +30,6 @@ localhost-key.pem
 /.next
 /out
 next-env.d.ts
+
+# Local HTTPS certificate for npm run local (mkcert)
+/.certs
