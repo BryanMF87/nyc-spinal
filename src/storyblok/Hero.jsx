@@ -46,7 +46,7 @@ const Hero = ({blok}) => {
           height="800"
           alt=""
           loading="eager"
-          fetchpriority="high"
+          fetchPriority="high"
           className="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-normal will-change-transform"
           style={{
             transform: `scale(1.1) translate(${mousePosition.x * 20}px, ${mousePosition.y * 20}px)`,

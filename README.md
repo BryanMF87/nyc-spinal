@@ -28,13 +28,13 @@ Key files:
 
 | Command | What it does |
 |---|---|
-| `npm run local` | Build in server mode, then serve at **https://localhost:3010/** for the Visual Editor's "Local" preview (see [Local development](#local-development)) |
+| `npm.cmd run dev` | **Day-to-day development.** Dev server at **https://localhost:3010/** (the Visual Editor's "Local" preview) with hot reload: code changes appear in seconds. See [Local development](#local-development). |
+| `npm run local` | Production build served at https://localhost:3010/. Use it only to check how the built site behaves; it has no hot reload. |
 | `npm run local:serve` | Serve the existing build again without rebuilding |
 | `npm run build` | Server-mode build (what Vercel runs for `preview`) |
 | `npm run build:export` | Static export to `out/` (what Vercel runs for `main`, and what goes to GoDaddy) |
 | `npm run test:export` | Smoke-test `out/`: every published page exported, sitemap, robots, `.htaccess`, no tokens |
 | `npm run htaccess` | Regenerate `public/.htaccess` from `docs/REDIRECT_MAP.md` |
-| `npm run dev` | Next.js dev server. **Doesn't work on Bryan's PC** (Windows Application Control blocks Next's native compiler); use `npm run local`. |
 
 ## Local development
 
@@ -45,9 +45,11 @@ Key files:
    mkcert -key-file .certs/localhost-key.pem -cert-file .certs/localhost.pem localhost 127.0.0.1 ::1
    ```
    `.certs/` is git-ignored. On Bryan's PC, run mkcert from `%LOCALAPPDATA%\mkcert\mkcert-v1.4.4-windows-amd64.exe`; the Chocolatey shim is blocked.
-3. `npm run local`, then open a story in Storyblok and switch the preview to **Local**.
+3. `npm.cmd run dev`, then open a story in Storyblok and switch the preview to **Local**.
+   - **Code changes** reload in the browser within seconds.
    - **Content edits** update live as you type.
-   - **Code changes** need a rebuild: stop the server (Ctrl+C) and run `npm run local` again.
+   - **On Bryan's PC, run `npm.cmd`, not `npm`.** Windows Application Control blocks Next's native compiler when it's launched through the plain `npm` shim (for example from Git Bash). Launched through `npm.cmd` it loads normally.
+   - A browser-console warning that `<body>` attributes like `cz-shortcut-listen` don't match comes from Chrome extensions (ColorZilla and similar), not from the site.
 4. In Chrome, allow both **"Local network access"** and **"Apps on device"** for app.storyblok.com. Without them, the editor can't load localhost.
 
 To check the static export locally: `npm run build:export && npm run test:export`.

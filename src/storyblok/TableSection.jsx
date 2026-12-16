@@ -21,12 +21,12 @@ const TableSection = ({ blok }) => {
           <tbody className="divide-y divide-gray-200">
             {(blok.table?.tbody ?? []).map((row) => (
               <tr key={row._uid} className="hover:bg-gray-50">
-                {row.body.map((col) => (
-                  <td
-                    key={col._uid}
-                    className="px-6 py-4 text-gray-600"
-                    dangerouslySetInnerHTML={{ __html: col.value }}
-                  />
+                {(row.body ?? []).map((col) => (
+                  // Plain text: React escapes it, so HTML typed into a cell is
+                  // shown as text instead of running in visitors' browsers.
+                  <td key={col._uid} className="px-6 py-4 text-gray-600">
+                    {col.value}
+                  </td>
                 ))}
               </tr>
             ))}

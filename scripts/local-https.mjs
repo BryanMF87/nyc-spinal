@@ -1,6 +1,6 @@
-// Serves the production build over HTTPS at https://localhost:3010 so the
-// Storyblok Visual Editor's "Local" preview URL works on this PC, where
-// `next dev` can't run (Windows blocks Next's native compiler).
+// Serves the production build over HTTPS at https://localhost:3010, to check
+// how the built site behaves in the Storyblok Visual Editor's "Local" preview.
+// For day-to-day work use `npm.cmd run dev` (hot reload, same URL).
 //   npm run local          build in server mode, then serve
 //   npm run local:serve    serve the existing build (no rebuild)
 // Content edits update live in the editor; code changes need a rebuild.
