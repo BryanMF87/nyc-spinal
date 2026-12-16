@@ -1,5 +1,6 @@
 import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
 import { getThemeClass } from "./themeClass.js";
+import { sbSrc } from "@/lib/sb-image";
 
 export default function SectionWrapper({ blok }) {
 
@@ -47,7 +48,7 @@ export default function SectionWrapper({ blok }) {
           className="absolute z-0 inset-0 bg-cover bg-center"
           style={background_image?.filename
             ? { 
-                backgroundImage: `url(${background_image.filename})`, 
+                backgroundImage: `url(${sbSrc(background_image.filename, 2000)})`, 
                 backgroundSize: "cover", 
                 backgroundPosition: "center",
                 opacity: `${background_image_opacity}%`,

@@ -118,6 +118,19 @@ Checked on 2026-12-16 with read-only requests to https://nyspinaldisorders.com:
 - **Visible change:** `Map` padding now works when an editor enables it (it was ignored before).
 - **Local dev limitation:** on this PC, `next dev`'s browser runtime fails (`exports is not defined` inside Next itself), most likely because Windows Application Control forces the WebAssembly compiler. Production builds (`next build && next start`) and Vercel work. See TODO.md.
 
+## Phase 3 results (2026-12-16)
+
+Routing, the 404 page and the error page were already built in Phases 0–2, so Phase 3 covered SEO files and images.
+
+- **`app/sitemap.js`:** 85 published pages on `https://nyspinaldisorders.com`, each with its last-published date (`cdn/links` with `include_dates=1`). Built at build time (`dynamic = "force-static"`), so it's part of the static export.
+- **`app/robots.js`:** `Disallow: /` unless `ALLOW_INDEXING=true`, which allows crawling and adds the sitemap URL. Both modes were checked. `public/robots.txt` was deleted.
+- **Images:** `src/lib/sb-image.js` adds Storyblok's `/m/<width>x0` resizing (WebP when the browser accepts it, never wider than the original), plus `srcset`/`sizes`, across 18 components. Images below the first screen are `loading="lazy"`. SVG, GIF, video and local files are left unchanged. Plain `<img>` was kept instead of `next/image`, which would change layout and gives nothing extra in a static export.
+  - Home: 9,236 KB → 586 KB of images. About: 4,920 KB → 531 KB.
+  - All 66 resized URLs return 200.
+- **Bug found:** `../images/...` paths broke on the new trailing-slash URLs (`/conditions/x/` + `../images` = `/conditions/images`, a 404). Switched to `/images/...` on condition pages and All Procedures.
+- **SDK patch rolled back.** `@storyblok/react` 5.4.23 adds a `css-what` advisory chain (audit 3 → 8) and fixes none. Staying on 5.4.4 until the v8 / Next 16 upgrade.
+- **Checks:** both builds pass; page text 87/87 identical to the Phase 0 baseline; 0 tokens in `out/` and `.next/static`; npm audit still 3.
+
 ## 7. Phases
 
 Work happens on a new `nextjs` branch created from `preview`. The current Create React App site keeps running on `preview` and `main` until Phase 6.

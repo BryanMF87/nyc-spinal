@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { storyblokEditable } from "@storyblok/react";
+import { sbImage } from "@/lib/sb-image";
 
 const CardTreatment = ({blok}) => {
 
@@ -24,7 +25,8 @@ const CardTreatment = ({blok}) => {
                 <div {...storyblokEditable(blok)} className="absolute inset-0">
                   {image && 
                     <img
-                      src={image.filename}
+                      {...sbImage(image.filename, { sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" })}
+                      loading="lazy"
                       alt={image.alt || ""}
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />

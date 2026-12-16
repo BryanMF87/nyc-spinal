@@ -71,9 +71,17 @@ export const getStory = cache(async (slug, draft = false) => {
 });
 
 /** Every published page slug, for generateStaticParams. */
-export async function getAllPageSlugs() {
-  const links = await client(publicToken).getAll("cdn/links", { version: "published" });
+// Every published page: { slug, publishedAt }. Used for static params and the sitemap.
+export const getAllPages = cache(async () => {
+  const links = await client(publicToken).getAll("cdn/links", {
+    version: "published",
+    include_dates: 1,
+  });
   return links
     .filter((link) => !link.is_folder && link.slug !== "global-settings")
-    .map((link) => link.slug);
+    .map((link) => ({ slug: link.slug, publishedAt: link.published_at || null }));
+});
+
+export async function getAllPageSlugs() {
+  return (await getAllPages()).map((page) => page.slug);
 }

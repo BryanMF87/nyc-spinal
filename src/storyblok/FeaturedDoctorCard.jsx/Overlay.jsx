@@ -1,4 +1,5 @@
 import { StoryblokComponent } from "@storyblok/react";
+import { sbImage } from "@/lib/sb-image";
 
 const FeaturedDoctorCardOverlay = ({blok}) => {
   
@@ -13,7 +14,8 @@ const FeaturedDoctorCardOverlay = ({blok}) => {
         <div className="relative h-[320px] md:h-[420px] overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-t from-[#003666]/90 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />
           <img
-            src={image?.filename}
+            {...sbImage(image?.filename, { sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" })}
+            loading="lazy"
             alt={image?.alt || name}
             className="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
             style={{ objectPosition: "center 25%" }}

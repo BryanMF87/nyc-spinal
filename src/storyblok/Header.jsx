@@ -3,6 +3,7 @@ import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import HeaderItemMobile from "./HeaderItemMobile";
+import { sbImage } from "@/lib/sb-image";
 
 const Header = ({ blok }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -14,7 +15,7 @@ const Header = ({ blok }) => {
         {/* Logo */}
         <Link href="/" onClick={() => setMobileOpen(false)}>
           <img
-            src={blok.logo.filename}
+            {...sbImage(blok.logo.filename, { sizes: "180px", widths: [180, 360] })}
             alt={blok.logo.alt || "Logo"}
             width={180}
             height={50}

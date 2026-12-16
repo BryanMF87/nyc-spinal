@@ -2,6 +2,7 @@ import { useState } from "react";
 import { render } from "storyblok-rich-text-react-renderer";
 import Link from "next/link";
 import { Search, ChevronRight } from 'lucide-react';
+import { sbImage } from "@/lib/sb-image";
 
 const AllConditions = ({blok}) => {
 
@@ -30,7 +31,7 @@ const AllConditions = ({blok}) => {
 
       <div className="relative h-[40vh] bg-gradient-to-r from-[#003666] to-[#0062B1]">
         <div className="absolute inset-0">
-          <img src={`${blok.image.filename}`} alt={`${blok.image.alt}`} className="w-full h-full object-cover opacity-50" />
+          <img {...sbImage(blok.image.filename)} alt={blok.image.alt || ""} className="w-full h-full object-cover opacity-50" />
         </div>
         <div className="relative h-full max-w-6xl mx-auto px-4 flex items-center">
           <div>

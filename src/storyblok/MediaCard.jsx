@@ -1,5 +1,6 @@
 import Heading from "./Heading";
 import LinkBlok from "./LinkBlok";
+import { sbImage } from "@/lib/sb-image";
 
 const MediaCard = ({ blok }) => {
   const { asset, heading, text, link } = blok;
@@ -24,7 +25,8 @@ const MediaCard = ({ blok }) => {
             </video>
           ) : (
             <img
-              src={asset.filename}
+              {...sbImage(asset.filename, { sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" })}
+              loading="lazy"
               alt={asset.alt || ""}
               className="w-full h-48 object-cover rounded-t-xl"
             />

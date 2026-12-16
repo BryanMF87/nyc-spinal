@@ -1,4 +1,5 @@
 import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
+import { sbImage } from "@/lib/sb-image";
 
 const Footer = ({ blok }) => {
   const year = new Date().getFullYear();
@@ -18,7 +19,8 @@ const Footer = ({ blok }) => {
           <div className="pt-16 pb-12 flex items-center justify-center">
             <div className="relative">
                 <img
-                src={blok.logo.filename}
+                {...sbImage(blok.logo.filename, { sizes: "200px", widths: [200, 400] })}
+                loading="lazy"
                 alt="Footer Logo"
                 width={200}
                 height={50}

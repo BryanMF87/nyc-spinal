@@ -1,4 +1,5 @@
 import { storyblokEditable, StoryblokComponent } from "@storyblok/react"
+import { sbImage } from "@/lib/sb-image";
 
 export default function FeaturedCard ({blok}) {
     return (
@@ -10,7 +11,8 @@ export default function FeaturedCard ({blok}) {
                 <div className="md:col-span-1">
                     <div className="rounded-full overflow-hidden border-4 border-white/20 mx-auto max-w-xs">
                         <img 
-                            src={blok.image?.filename}
+                            {...sbImage(blok.image?.filename, { sizes: "320px", widths: [320, 640] })}
+                            loading="lazy"
                             alt={blok.image?.alt || ""} 
                             className="w-full h-auto" 
                         />

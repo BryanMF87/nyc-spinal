@@ -1,4 +1,5 @@
 import Heading from "./Heading";
+import { sbImage } from "@/lib/sb-image";
 
 
 const LogoList = ({ blok }) => (
@@ -12,7 +13,8 @@ const LogoList = ({ blok }) => (
           className="flex justify-center items-center w-40 h-16"
         >
           <img
-            src={logo.filename}
+            {...sbImage(logo.filename, { sizes: "200px", widths: [200, 400] })}
+            loading="lazy"
             alt={logo.alt || "logo"}
             className="w-full h-full object-contain opacity-80 hover:opacity-100 transition-opacity duration-500"
             style={{

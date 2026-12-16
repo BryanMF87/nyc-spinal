@@ -1,4 +1,5 @@
 import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
+import { sbImage } from "@/lib/sb-image";
 
 const Card = ({ blok }) => {
   const {
@@ -68,7 +69,8 @@ const Card = ({ blok }) => {
               </video>
             ) : (
               <img
-                src={image.filename}
+                {...sbImage(image.filename, { sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" })}
+                loading="lazy"
                 alt={image.alt || ""}
                 className={`w-full h-full object-cover rounded-t-${rounding}`}
               />

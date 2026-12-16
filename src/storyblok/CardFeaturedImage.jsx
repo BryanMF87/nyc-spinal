@@ -1,5 +1,6 @@
 import { render } from "storyblok-rich-text-react-renderer";
 import { storyblokEditable } from "@storyblok/react";
+import { sbImage } from "@/lib/sb-image";
 
 export default function CardFeaturedImage({ blok }) {
   const { heading, text, image, decor } = blok;
@@ -15,7 +16,8 @@ export default function CardFeaturedImage({ blok }) {
             {...storyblokEditable(blok)}
           >
             <img
-              src={image?.filename}
+              {...sbImage(image?.filename, { sizes: "(min-width: 768px) 50vw, 100vw" })}
+              loading="lazy"
               alt={image?.alt || ""}
               className="h-full w-full object-cover rounded-2xl"
             />

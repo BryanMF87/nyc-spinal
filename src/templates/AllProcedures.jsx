@@ -51,7 +51,7 @@ const AllProcedures = ({ blok }) => {
       <div className="relative h-[40vh] bg-gradient-to-r from-[#003666] to-[#0062B1]">
         <div className="absolute inset-0">
           <img
-            src="../images/spinebackground.png"
+            src="/images/spinebackground.png"
             alt="Spine Conditions Background"
             className="w-full h-full object-cover opacity-50"
           />

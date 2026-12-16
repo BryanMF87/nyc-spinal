@@ -1,3 +1,4 @@
+import { sbImage } from "@/lib/sb-image";
 const ThumbnailCard = ({ blok }) => {
   if (blok.card_background) {
     return (
@@ -6,7 +7,8 @@ const ThumbnailCard = ({ blok }) => {
         className="bg-white rounded-2xl shadow-lg overflow-hidden"
       >
         <img
-          src={blok.image.filename}
+          {...sbImage(blok.image.filename, { sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" })}
+          loading="lazy"
           alt={blok.image.alt || ""}
           className="w-full h-auto object-contain p-2 md:p-4 max-h-48 md:max-h-none rounded-[40px]"
         />
@@ -30,7 +32,8 @@ const ThumbnailCard = ({ blok }) => {
     >
       <div className="w-full aspect-square rounded-lg bg-gray-100 overflow-hidden">
         <img
-          src={blok.image.filename}
+          {...sbImage(blok.image.filename, { sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" })}
+          loading="lazy"
           alt={blok.image.alt || ""}
           className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
         />

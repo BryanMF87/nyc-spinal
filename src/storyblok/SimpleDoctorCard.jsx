@@ -1,5 +1,6 @@
 import { StoryblokComponent } from "@storyblok/react";
 import Heading from "./Heading";
+import { sbImage } from "@/lib/sb-image";
 
 export default function SimpleDoctorCard({ blok }) {
   return (
@@ -8,7 +9,8 @@ export default function SimpleDoctorCard({ blok }) {
       {/* Doctor Image */}
       {blok.image?.filename && (
         <img
-          src={blok.image.filename}
+          {...sbImage(blok.image.filename, { sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" })}
+          loading="lazy"
           alt={blok.image.alt || blok.title || "Doctor image"}
           className="w-full h-92 object-cover object-top"
         />

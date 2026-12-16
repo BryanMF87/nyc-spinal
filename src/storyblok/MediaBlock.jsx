@@ -1,3 +1,4 @@
+import { sbImage } from "@/lib/sb-image";
 const MediaBlock = ({ blok }) => {
   const { image, video, height, rounded } = blok;
 
@@ -29,7 +30,8 @@ const MediaBlock = ({ blok }) => {
         />
       ) : (
         <img
-          src={mediaSrc}
+          {...sbImage(mediaSrc, { sizes: "(min-width: 768px) 50vw, 100vw" })}
+          loading="lazy"
           alt={image.alt || ""}
           className="w-full h-full object-cover"
         />

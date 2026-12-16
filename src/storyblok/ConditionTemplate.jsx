@@ -10,7 +10,7 @@ const ConditionTemplate = ({blok}) => {
       <div className="flex items-center relative min-h-[40vh] bg-gradient-to-r from-[#003666] to-[#0062B1] py-8">
         <div className="absolute inset-0">
           <img
-            src="../images/circles.jpg"
+            src="/images/circles.jpg"
             alt={''}
             className="w-full h-full object-cover opacity-20"
           />

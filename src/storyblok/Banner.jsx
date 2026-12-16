@@ -1,4 +1,5 @@
 import { storyblokEditable } from '@storyblok/react';
+import { sbImage } from "@/lib/sb-image";
 
 export default function Banner({ blok }) {
 
@@ -11,8 +12,8 @@ export default function Banner({ blok }) {
           <div className="absolute inset-0">
             <div className="absolute inset-0 bg-gradient-to-br from-[#003666]/90 to-[#0062B1]/90" />
             <img
-              src={`${blok.image.filename}`}
-              alt={`${blok.image.alt}` || ''}
+              {...sbImage(blok.image.filename)}
+              alt={blok.image.alt || ""}
               className="w-full h-full object-cover opacity-50"
             />
           </div>

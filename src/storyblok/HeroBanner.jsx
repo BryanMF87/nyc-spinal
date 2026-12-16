@@ -1,4 +1,5 @@
 import { storyblokEditable, StoryblokComponent } from '@storyblok/react';
+import { sbImage } from "@/lib/sb-image";
 
 export default function HeroBanner({ blok }) {
 
@@ -8,7 +9,7 @@ export default function HeroBanner({ blok }) {
     <div {...storyblokEditable(blok)} className="relative">
         <div className="relative bg-gradient">
           <img
-            src={blok.image.filename}
+            {...sbImage(blok.image.filename)}
             alt={blok.image.alt || ''}
             className={`absolute w-full h-full object-cover ${opacityClass}`}
           />

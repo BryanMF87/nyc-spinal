@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { storyblokEditable } from '@storyblok/react';
 import { render } from 'storyblok-rich-text-react-renderer';
+import { sbImage } from "@/lib/sb-image";
 
 const ServicesGrid = ({ blok }) => {
   return (
@@ -18,7 +19,8 @@ const ServicesGrid = ({ blok }) => {
           <div className="absolute inset-0">
             {service.content.image && (
               <img
-                src={service.content.image.filename}
+                {...sbImage(service.content.image.filename, { sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" })}
+                loading="lazy"
                 alt={service.content.image.alt || ""}
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
               />

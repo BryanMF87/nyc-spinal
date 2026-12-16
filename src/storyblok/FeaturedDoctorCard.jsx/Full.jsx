@@ -1,4 +1,5 @@
 import { StoryblokComponent } from "@storyblok/react";
+import { sbImage } from "@/lib/sb-image";
 
 const FeaturedDoctorCardFull = ({blok}) => {
   
@@ -14,7 +15,8 @@ const FeaturedDoctorCardFull = ({blok}) => {
       {image?.filename && (
         <div className="h-64 md:h-[390px] overflow-hidden">
           <img
-            src={image.filename}
+            {...sbImage(image.filename, { sizes: "(min-width: 768px) 50vw, 100vw" })}
+            loading="lazy"
             alt={image.alt || name}
             className="w-full h-full object-cover object-[center_30%]"
           />

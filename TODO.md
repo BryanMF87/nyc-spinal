@@ -6,14 +6,14 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 
 ## P0: Fix before treating this as production
 
-- [ ] **Pick one canonical domain.** **Decided 2026-12-16: `https://nyspinaldisorders.com`.** Implement it as a single `SITE_URL` during the Next.js migration. The live site (on GoDaddy) is `https://nyspinaldisorders.com/`, and none of the domains in the code match it. Today there are three: `SEO.jsx` uses `https://www.nycspinaldisorders.com`, `robots.txt` uses `spinaldisorders.com`, and `generate-sitemap.mjs` uses a Vercel preview host with no `https://`, which makes every sitemap URL invalid. Put the domain in a single `REACT_APP_SITE_URL` env var and use it in all three places.
+- [x] **Pick one canonical domain: `https://nyspinaldisorders.com`.** Done on `nextjs` (Phase 3): one `SITE_URL` setting drives canonical URLs, Open Graph tags, `sitemap.xml` and `robots.txt`. The old `public/robots.txt` (pointing at `spinaldisorders.com`) is deleted.
 - [x] **Separate preview from production on Vercel.** Done 2026-12-14. One Vercel project: `main` builds `published` with the public token, and the `preview` branch builds `draft` with the preview token (branch-scoped variables). The Storyblok Visual Editor points at the preview branch. See the README section "Preview vs Production".
 - [ ] **Add 404 and error handling.** Confirmed twice in practice on 2026-12-14. A draft "Contact Us" button with an empty Type crashed every page, because one bad blok blanks the whole page. A mistyped URL hangs on "Loading..." forever: the Storyblok client rejects with `{ status: 404 }`, `useStoryblok` doesn't catch it, and the story never arrives. Add a "Not found" state, a fallback for when the API is unreachable, and a per-blok error boundary. Folded into the Next.js migration. On `nextjs`: `not-found.js` and `error.js`, a per-blok error boundary (a notice in the Visual Editor, nothing for visitors, and a crashing published blok fails the build), and an editor-only notice for missing components.
 - [x] **Verify that deep links survive a refresh on Vercel.** Verified 2026-12-15: `/conditions` and `/about-us` return 200. Vercel's Create React App preset already rewrites every path to `index.html`, so no `vercel.json` is needed.
 
 ## P1: SEO, performance, security
 
-- [ ] **Tell search engines not to index the preview deployment.** Add `noindex` in draft builds (a meta tag, or an `X-Robots-Tag` header). Do this as part of the SEO work.
+- [x] **Tell search engines not to index the preview deployment.** Done on `nextjs`: every build except one with `ALLOW_INDEXING=true` (the future GoDaddy deploy) sends `noindex` on each page and `Disallow: /` in `robots.txt`.
 - [ ] **Keep the preview token out of the browser.** It's still in the `preview` deployment's JavaScript, and that deployment is public because Vercel Authentication was turned off so the Visual Editor iframe can load it. Fix: a Vercel serverless function holds the preview token and only returns draft content when the request carries a valid Storyblok editor signature (`_storyblok_tk`, as described in Storyblok's Visual Editor docs). This also comes with a Next.js migration.
 - [ ] **Turn off the Storyblok live-editing script in published builds** (`bridge: version === "draft"` in `storyblokInit`). It's low impact, because the script only loads when the URL contains `_storyblok_tk`. Do it with the security headers.
 
@@ -27,6 +27,9 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 - [ ] **Add error monitoring** (for example Sentry) and uptime checks, so a failed Storyblok fetch or a render crash in production gets noticed.
 
 ## P2: Code health and maintainability
+
+- [x] **Images served at full upload size.** Done on `nextjs` (Phase 3): `src/lib/sb-image.js` resizes Storyblok images through Storyblok's image service, with `srcset`/`sizes` and lazy loading. Home went from 9.2 MB of images to 586 KB, About from 4.9 MB to 531 KB. It also fixed `../images/` paths that broke on the new trailing-slash URLs (condition pages and All Procedures).
+- [ ] **`@storyblok/react` 5.4.4 → 5.4.23: tried and rolled back (2026-12-16).** It fixes no audit finding (the 3 remaining all come from the `postcss` copy inside Next 15), and its newer `@storyblok/js` adds a moderate `css-what` chain through `@storyblok/richtext`, which this site doesn't use. Revisit with the SDK v8 / Next 16 upgrade.
 
 - [ ] **Local `next dev` doesn't work on this PC.** The browser runtime fails with `exports is not defined` inside Next.js itself, most likely because Windows Application Control blocks Next's native compiler (`@next/swc-win32-x64-msvc`) and forces the WebAssembly fallback. Production builds work locally (`npm run build && npx next start`), and so does Vercel. Options:
   - test through `next build` + `next start`, or through Vercel `nextjs` deployments
