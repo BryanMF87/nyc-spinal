@@ -1,6 +1,11 @@
+import { createContext, useContext } from "react";
 import { storyblokEditable } from "@storyblok/react";
 
 /* Semantic level is controlled by the parent component */
+
+// Set to true by the top-of-page hero bloks (Hero, HeroBanner). A hero-style
+// heading inside them is the page title, so it renders as the page's <h1>.
+export const PageTitleContext = createContext(false);
 
 export default function Heading({
   blok,
@@ -19,7 +24,9 @@ export default function Heading({
   const resolvedVariant = blok?.variant || variant;
   const resolvedColor = blok?.color || color || "inherit";
 
-  const Tag = as || "h2";
+  const inPageTitle = useContext(PageTitleContext);
+  const isTitleVariant = resolvedVariant === "page-hero" || resolvedVariant === "section-hero";
+  const Tag = as || (inPageTitle && isTitleVariant ? "h1" : "h2");
 
   const variants = {
     "page-hero": "text-4xl font-bold leading-[135%] md:text-6xl md:leading-[125%]",

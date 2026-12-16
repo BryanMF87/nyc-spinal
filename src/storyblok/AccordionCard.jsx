@@ -1,10 +1,13 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { storyblokEditable, StoryblokComponent } from "@storyblok/react";
 import { ChevronUp, ChevronDown } from "lucide-react";
 
 export default function AccordionCard({ blok }) {
 
   const [isOpen, setIsOpen] = useState(false);
+  const id = useId();
+  const buttonId = `${id}-button`;
+  const panelId = `${id}-panel`;
 
   const {
     title,
@@ -18,22 +21,33 @@ export default function AccordionCard({ blok }) {
       {...storyblokEditable(blok)}
       className={`w-full bg-white rounded-2xl shadow-lg overflow-hidden transition-all duration-300`}
     >
-      {/* Header Button */}
-      <button
-        onClick={toggle}
-        className="w-full px-6 py-4 flex justify-between items-center hover:bg-sky-50 transition-colors duration-200"
-      >
-        <h3 className="text-xl font-semibold text-[#003666] mb-0">{title}</h3>
-        {isOpen ? (
-          <ChevronUp className="w-6 h-6 text-[#0062B1]" />
-        ) : (
-          <ChevronDown className="w-6 h-6 text-[#0062B1]" />
-        )}
-      </button>
+      {/* Header: the heading wraps the button (WAI-ARIA accordion pattern), so
+          screen readers get both the heading and the open/closed state. */}
+      <h3 className="mb-0">
+        <button
+          id={buttonId}
+          onClick={toggle}
+          aria-expanded={isOpen}
+          aria-controls={panelId}
+          className="w-full px-6 py-4 flex justify-between items-center text-left hover:bg-sky-50 transition-colors duration-200"
+        >
+          <span className="text-xl font-semibold text-[#003666]">{title}</span>
+          {isOpen ? (
+            <ChevronUp aria-hidden="true" className="w-6 h-6 shrink-0 text-[#0062B1]" />
+          ) : (
+            <ChevronDown aria-hidden="true" className="w-6 h-6 shrink-0 text-[#0062B1]" />
+          )}
+        </button>
+      </h3>
 
       {/* Expanded Content */}
       {isOpen && (
-        <div className={`px-6 py-4 bg-sky-100 flex flex-col gap-4`}>
+        <div
+          id={panelId}
+          role="region"
+          aria-labelledby={buttonId}
+          className={`px-6 py-4 bg-sky-100 flex flex-col gap-4`}
+        >
             {body?.map((nestedBlok) => (
                 <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
             ))}

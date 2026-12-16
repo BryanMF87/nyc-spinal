@@ -26,7 +26,7 @@ const Footer = ({ blok }) => {
                 height={50}
                 className="brightness-0 invert opacity-90"
                 />
-                <div className="absolute -inset-4 border border-blue-400 rounded-full opacity-20 animate-pulse"></div>
+                <div className="absolute -inset-4 border border-blue-400 rounded-full opacity-20 motion-safe:animate-pulse"></div>
             </div>
           </div>
         )}
@@ -53,7 +53,7 @@ const Footer = ({ blok }) => {
 
         {/* Bottom Info */}
         <div className="border-t border-gray-800 py-6 text-center space-y-2 mt-10">
-          <p className="text-gray-500 text-sm">
+          <p className="text-gray-400 text-sm">
             © {year} {blok?.copyright_text}
           </p>
         </div>

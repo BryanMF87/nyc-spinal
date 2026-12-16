@@ -1,9 +1,10 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 
 const HeaderItemMobile = ({ blok }) => {
   const [open, setOpen] = useState(false);
+  const submenuId = useId();
   const hasChildren = blok.submenu?.length > 0;
 
   return (
@@ -19,9 +20,12 @@ const HeaderItemMobile = ({ blok }) => {
         {hasChildren && (
           <button
             onClick={() => setOpen(!open)}
-            aria-label="Toggle submenu"
+            aria-label={`${blok.title} submenu`}
+            aria-expanded={open}
+            aria-controls={submenuId}
           >
             <ChevronDown
+              aria-hidden="true"
               size={16}
               className={`transition-transform ${open ? "rotate-180" : ""}`}
             />
@@ -30,7 +34,7 @@ const HeaderItemMobile = ({ blok }) => {
       </div>
 
       {hasChildren && open && (
-        <div className="pl-4 mt-2 space-y-1">
+        <div id={submenuId} className="pl-4 mt-2 space-y-1">
           {blok.submenu.map((subItem) => (
             <HeaderItemMobile
               key={subItem._uid}

@@ -37,21 +37,28 @@ const Header = ({ blok }) => {
         <button
           className="md:hidden"
           onClick={() => setMobileOpen(!mobileOpen)}
-          aria-label="Toggle menu"
+          aria-label="Menu"
+          aria-expanded={mobileOpen}
+          aria-controls="mobile-navigation"
         >
-          {mobileOpen ? <X /> : <Menu />}
+          {mobileOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
       </div>
 
       {/* Mobile navigation */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-gray-200 px-4 py-4">
-          {blok.navigation.map((nestedBlok) => (
-            <HeaderItemMobile
-              key={nestedBlok._uid}
-              blok={nestedBlok}
-            />
-          ))}
+        <div id="mobile-navigation" className="md:hidden border-t border-gray-200 px-4 py-4">
+          {blok.navigation.map((nestedBlok) =>
+            // Menu items get the mobile layout; anything else in the list
+            // (e.g. the "Contact Us" button blok) renders as itself.
+            nestedBlok.component === "header_item" ? (
+              <HeaderItemMobile key={nestedBlok._uid} blok={nestedBlok} />
+            ) : (
+              <div key={nestedBlok._uid} className="pt-2">
+                <StoryblokComponent blok={nestedBlok} />
+              </div>
+            )
+          )}
         </div>
       )}
     </nav>

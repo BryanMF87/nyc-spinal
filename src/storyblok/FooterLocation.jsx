@@ -8,7 +8,7 @@ const FooterLocation = ({ blok }) => {
       <div className="flex items-start space-x-4 bg-gray-800/50 p-6 rounded-lg backdrop-blur-sm border border-gray-800 w-full">
         <Icon icon={blok.icon?.icon} className="w-6 h-6 text-blue-400 flex-shrink-0" />
         <div className="space-y-2">
-          <h3 className="text-gray-100 font-medium">{blok.title}</h3>
+          <h2 className="text-gray-100 font-medium">{blok.title}</h2>
           <a
             href={blok.google_map_link?.url}
             target={isPhone ? undefined : "_blank"}

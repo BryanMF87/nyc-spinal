@@ -13,8 +13,18 @@ export default function SiteShell({ globals, isEditor = false, hideGlobals = fal
     <EditorContext.Provider value={isEditor}>
       {/* "sb-editor" disables link clicks inside the Visual Editor (see globals.css) */}
       <div className={isEditor ? "sb-editor" : ""}>
+        {/* Hidden until focused with Tab: lets keyboard users jump past the menu. */}
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:font-semibold focus:text-[#003666] focus:shadow-lg"
+        >
+          Skip to main content
+        </a>
         {!hideGlobals && header && <StoryblokComponent blok={header} />}
-        <main>{children}</main>
+        {/* tabIndex -1: the skip link can move focus here; no outline on the whole region. */}
+        <main id="main-content" tabIndex={-1} className="focus:outline-none">
+          {children}
+        </main>
         {!hideGlobals && footer && <StoryblokComponent blok={footer} />}
       </div>
     </EditorContext.Provider>

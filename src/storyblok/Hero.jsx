@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import Link from "next/link";
 import { ArrowRight } from 'lucide-react';
 import { storyblokEditable, StoryblokComponent } from '@storyblok/react';
+import { PageTitleContext } from "./Heading";
 
 const Hero = ({blok}) => {
 
@@ -10,6 +11,9 @@ const Hero = ({blok}) => {
   const [isPlaying, setIsPlaying] = useState(false);
 
   useEffect(() => {
+    // Respect the visitor's "reduce motion" setting: no parallax or rotation.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
     const handleScroll = () => setScrollY(window.scrollY);
     const handleMouseMove = (e) => {
       setMousePosition({
@@ -72,9 +76,11 @@ const Hero = ({blok}) => {
       <div className="relative max-w-6xl mx-auto pt-12 px-4 pb-14 h-fit flex items-center">
         <div className="w-full md:w-2/3 space-y-6 md:space-y-8 py-8 md:py-0">
           <div className="theme-dark relative">
-            {blok.body?.map((nestedBlok) => (
-              <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
-            ))}
+            <PageTitleContext.Provider value={true}>
+              {blok.body?.map((nestedBlok) => (
+                <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
+              ))}
+            </PageTitleContext.Provider>
           </div>
 
           {(blok.button_1_text || blok.button_2_text) && (

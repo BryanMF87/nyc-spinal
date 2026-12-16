@@ -34,6 +34,7 @@ Key files:
 | `npm run build` | Server-mode build (what Vercel runs for `preview`) |
 | `npm run build:export` | Static export to `out/` (what Vercel runs for `main`, and what goes to GoDaddy) |
 | `npm run test:export` | Smoke-test `out/`: every published page exported, sitemap, robots, `.htaccess`, no tokens |
+| `npm run test:a11y` | Accessibility scan of `out/` (axe-core, WCAG 2.1 A/AA, every page at desktop and phone widths, every accordion and menu opened). Add `-- --base <url>` to scan a live site. See [docs/ACCESSIBILITY_AUDIT.md](docs/ACCESSIBILITY_AUDIT.md). |
 | `npm run htaccess` | Regenerate `public/.htaccess` from `docs/REDIRECT_MAP.md` |
 
 ## Local development
@@ -95,7 +96,8 @@ On every push to `main` or `preview`, and on pull requests, CI:
 2. builds the static export
 3. runs the smoke test
 4. tests `.htaccess` against a real Apache 2.4 (404, redirects, HTTPS and www, headers)
-5. uploads the export as the `site` artifact
+5. runs the accessibility scan, failing on any WCAG 2.1 A/AA violation
+6. uploads the export as the `site` artifact
 
 It needs the repository secret `STORYBLOK_PUBLIC_TOKEN`. A `deploy-godaddy` job is ready, but skips itself until GoDaddy secrets exist.
 

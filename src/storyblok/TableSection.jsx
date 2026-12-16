@@ -1,15 +1,26 @@
 import { storyblokEditable } from "@storyblok/react";
 
 const TableSection = ({ blok }) => {
+  const headers = (blok.table?.thead ?? []).map((head) => head.value).filter(Boolean);
+  const label = headers.length ? `Table: ${headers.join(", ")}` : "Table";
+
   return (
     <section {...storyblokEditable(blok)}>
-      <div className="overflow-x-auto bg-white rounded-xl shadow-lg">
+      {/* Focusable, labelled scroll region: keyboard users can scroll a table
+          that's wider than the screen (WCAG 2.1.1). */}
+      <div
+        className="overflow-x-auto bg-white rounded-xl shadow-lg"
+        tabIndex={0}
+        role="region"
+        aria-label={label}
+      >
         <table className="w-full border-collapse">
           <thead className="bg-gray-50">
             <tr>
               {(blok.table?.thead ?? []).map((head) => (
                 <th
                   key={head._uid}
+                  scope="col"
                   className="px-6 py-4 text-left text-sm font-semibold text-gray-600"
                 >
                   {head.value}

@@ -163,3 +163,14 @@ Controlled by parent components
     @apply bg-light-blue
   }
 }
+
+/* Visitors who ask their system for reduced motion get no animations or
+   transitions (WCAG 2.2.2 / 2.3.3). Everyone else is unaffected. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

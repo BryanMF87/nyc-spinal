@@ -1,5 +1,6 @@
 import { storyblokEditable, StoryblokComponent } from '@storyblok/react';
 import { sbImage } from "@/lib/sb-image";
+import { PageTitleContext } from "./Heading";
 
 export default function HeroBanner({ blok }) {
 
@@ -17,9 +18,11 @@ export default function HeroBanner({ blok }) {
           {/* Content */}
           <div className="relative max-w-6xl mx-auto py-24 px-6 flex items-center">
             <div className="max-w-3xl flex flex-col gap-4">
-                {blok.body?.map((nestedBlok) => (
-                  <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
-                ))}
+                <PageTitleContext.Provider value={true}>
+                  {blok.body?.map((nestedBlok) => (
+                    <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
+                  ))}
+                </PageTitleContext.Provider>
             </div>
           </div>
         </div>
