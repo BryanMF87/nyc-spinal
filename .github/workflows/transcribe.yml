@@ -52,7 +52,7 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-${{ matrix.model }}
-      - run: pip install --quiet faster-whisper==1.1.1
+      - run: pip install --quiet faster-whisper==1.1.1 requests  # faster-whisper imports requests but no longer declares it
       - name: Transcribe (output also saved as a log on the transcripts branch)
         run: |
           mkdir -p out
