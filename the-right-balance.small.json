@@ -1,0 +1,1443 @@
+{
+ "name": "the-right-balance",
+ "model": "small.en",
+ "audio_seconds": 1137.8,
+ "processing_seconds": 286.7,
+ "segments": [
+  {
+   "start": 0.46,
+   "end": 9.46,
+   "text": "The views and opinions expressed on this program are not necessarily those of the Accent Radio Network or the staff, management, and sponsors of this radio station."
+  },
+  {
+   "start": 9.46,
+   "end": 42.74,
+   "text": "And welcome to this hour of The Right Balance on the Accent Radio Network, over the air and on the internet."
+  },
+  {
+   "start": 42.74,
+   "end": 52.74,
+   "text": "Music in the background from the French Cookin' Blues Band, a great band out of New York City. Check them out when they're playing the Garage, BB Kings, and other places in town."
+  },
+  {
+   "start": 52.74,
+   "end": 60.74,
+   "text": "And now, or let's see, later on in this hour, among our scheduled guests, the former governor, by a couple of days now, former governor of Arkansas, Mike Huckabee,"
+  },
+  {
+   "start": 60.74,
+   "end": 66.74,
+   "text": "who I hope throws his hat into the ring because I think he's a very, very qualified man. I think he'd make a heck of a good president."
+  },
+  {
+   "start": 66.74,
+   "end": 80.74,
+   "text": "Right now, as regular members of our audience know, when we're not talking politics, we do talk health, and I'd be willing to bet we've got a lot of listeners right now of all age groups and all political stripes are going to want to listen for the next few minutes to what we're going to be talking about."
+  },
+  {
+   "start": 80.74,
+   "end": 93.74,
+   "text": "The book is I've Got Your Back, The Truth About Spine Surgery Straight From a Surgeon. And the surgeon in question happens to be the chief of spinal surgery at Jacobi Medical Center in New York City."
+  },
+  {
+   "start": 93.74,
+   "end": 98.74,
+   "text": "So the qualifications are there, certainly. Dr. Nathaniel Tyndall, welcome to the show."
+  },
+  {
+   "start": 98.74,
+   "end": 99.74,
+   "text": "Hi, good morning."
+  },
+  {
+   "start": 99.74,
+   "end": 107.74,
+   "text": "I know so many people who have had back problems. Gender doesn't matter. Age doesn't matter. Even weight at times doesn't matter."
+  },
+  {
+   "start": 107.74,
+   "end": 126.74,
+   "text": "I know thin people with back problems. Can I ask you, obviously, from an under-educated point of view, that's where I'm glad you're on, when it comes to the spine and when it comes to back problems, is there one area that dominates when it comes to something going wrong?"
+  },
+  {
+   "start": 127.74,
+   "end": 140.74,
+   "text": "Well, you know, one of the problems about the back is that, and one of the reasons why so many people have so many problems with their back, is that there are so many moving parts."
+  },
+  {
+   "start": 140.74,
+   "end": 148.74,
+   "text": "And the other problem is that we really weren't designed to be standing or walking or sitting. We were designed to be walking on all four limbs."
+  },
+  {
+   "start": 148.74,
+   "end": 155.74,
+   "text": "Now, I should point out Francine thinks I actually do walk on all four limbs, and I'm, in fact, the missing link. I'm just pointing that out. Okay."
+  },
+  {
+   "start": 155.74,
+   "end": 171.74,
+   "text": "But the fact is that nobody really knows for sure what causes back pain. In fact, I'd estimate that in over 85 percent of patients who have back pain, even if we made it our life's work, we would never know for sure what the cause of their pain was."
+  },
+  {
+   "start": 171.74,
+   "end": 181.74,
+   "text": "And that really gets to the heart of the matter. If we don't know what's causing the pain, can surgery, like a spinal fusion, a disc replacement, or a laminectomy, cure it?"
+  },
+  {
+   "start": 181.74,
+   "end": 184.74,
+   "text": "And the answer most of the time, in my opinion, no."
+  },
+  {
+   "start": 184.74,
+   "end": 196.74,
+   "text": "One thing I found out about those, my father had horrific back problems, for example, is that sometimes the cure is actually worse than what you have at the moment, that the surgery can create more problems than you already have."
+  },
+  {
+   "start": 196.74,
+   "end": 213.74,
+   "text": "That's correct. And I spent a lot of time in my book discussing all of the potential complications that can occur, not only during the surgery itself or immediately afterwards, but months and years later that people don't realize they're getting into when they sign up for surgery."
+  },
+  {
+   "start": 213.74,
+   "end": 221.74,
+   "text": "Well, I had knee problems quite a few years ago, and I had a choice, and I got two different opinions on the situation, and I decided not to get an operation."
+  },
+  {
+   "start": 221.74,
+   "end": 230.74,
+   "text": "And guess what? Except under extreme conditions, my knee is fine. The surgery could have given me more problems, and this connects in a much smaller way to what you're talking about."
+  },
+  {
+   "start": 230.74,
+   "end": 240.74,
+   "text": "I think it's very, very important for people out there, for the patient to realize that they have choices too, and I am a big believer in the second opinion. I'm certain you are as well."
+  },
+  {
+   "start": 240.74,
+   "end": 255.74,
+   "text": "Absolutely. I spend also quite a bit of time talking about the benefits of second and even third opinions, and what amazes me is that when people come to see me, how many different opinions they already have about the same condition."
+  },
+  {
+   "start": 255.74,
+   "end": 269.74,
+   "text": "And so it's a very confusing situation for many patients. You know, they have a particular condition, and it seems that there would just be one treatment option, but when you go to see one doctor and then another, it turns out you get a variety of different opinions."
+  },
+  {
+   "start": 270.74,
+   "end": 275.74,
+   "text": "We have a saying that if you put five spine surgeons in a room with a particular problem, you'll get six different opinions."
+  },
+  {
+   "start": 275.74,
+   "end": 282.74,
+   "text": "Well, I've said, and bear with me, doctor, because I think this makes sense in terms of what you're talking about when it comes to the word expert."
+  },
+  {
+   "start": 282.74,
+   "end": 289.74,
+   "text": "I've talked about this many times on our show. Let's say you need to know a hundred things about something, to know something."
+  },
+  {
+   "start": 289.74,
+   "end": 298.74,
+   "text": "If you know five things about something, and the average person only knows one thing, then you're the expert. You know five times more than the other guy."
+  },
+  {
+   "start": 298.74,
+   "end": 303.74,
+   "text": "But you still don't know 95 things. That's my point about that dangerous word expert."
+  },
+  {
+   "start": 303.74,
+   "end": 308.74,
+   "text": "Well, you pointed out something very interesting with regard to your knee, and if you don't mind, I'd like to elaborate on that."
+  },
+  {
+   "start": 308.74,
+   "end": 318.74,
+   "text": "I think as receivers of medical care, in a lot of respects, we've come to or become accustomed to our doctors and surgeons curing certain problems."
+  },
+  {
+   "start": 318.74,
+   "end": 326.74,
+   "text": "And actually, a knee problem is usually a problem that can be cured with surgery, whether it's a meniscal tear or an ACL injury or a hernia problem."
+  },
+  {
+   "start": 326.74,
+   "end": 330.74,
+   "text": "You go to your surgeon, he or she fixes the problem, and you're done with it."
+  },
+  {
+   "start": 330.74,
+   "end": 336.74,
+   "text": "And it's a fairly straightforward process, but that's not the case with back problems."
+  },
+  {
+   "start": 336.74,
+   "end": 344.74,
+   "text": "And oftentimes, people walk into these situations, into their doctor's office, thinking that their doctor's going to take over and fix their problem,"
+  },
+  {
+   "start": 344.74,
+   "end": 347.74,
+   "text": "and they're going to be left with no more pain or no more problem."
+  },
+  {
+   "start": 347.74,
+   "end": 350.74,
+   "text": "And unfortunately, it's not quite that simple."
+  },
+  {
+   "start": 350.74,
+   "end": 352.74,
+   "text": "Let's do this. We've got to cut away for a break."
+  },
+  {
+   "start": 352.74,
+   "end": 356.74,
+   "text": "Doctor, on the other side of this break, what is sciatica?"
+  },
+  {
+   "start": 356.74,
+   "end": 357.74,
+   "text": "That's the question."
+  },
+  {
+   "start": 357.74,
+   "end": 361.74,
+   "text": "The book in question, I've Got Your Back, back in a flash."
+  },
+  {
+   "start": 361.74,
+   "end": 373.25,
+   "text": "Cajun and sciatica, I truly, truly do."
+  },
+  {
+   "start": 373.25,
+   "end": 376.25,
+   "text": "We are the right balance on the Accent Radio Network a little bit later on this hour."
+  },
+  {
+   "start": 376.25,
+   "end": 381.25,
+   "text": "We'll be speaking with Governor Mike Huckabee, recently left office in Arkansas."
+  },
+  {
+   "start": 381.25,
+   "end": 382.25,
+   "text": "I hope he runs for president."
+  },
+  {
+   "start": 382.25,
+   "end": 383.25,
+   "text": "We'll talk about that as well."
+  },
+  {
+   "start": 383.25,
+   "end": 389.25,
+   "text": "Right now, we're talking about a fascinating book that I'm certain transcends politics, liberals and conservatives alike,"
+  },
+  {
+   "start": 390.25,
+   "end": 394.25,
+   "text": "who want to know about I've Got Your Back, the truth about spine surgery straight from a surgeon,"
+  },
+  {
+   "start": 394.25,
+   "end": 400.25,
+   "text": "their surgeon being our guest, Dr. Nathaniel Tyndall, the chief of spinal surgery at Jacobi Medical Center in New York City."
+  },
+  {
+   "start": 400.25,
+   "end": 406.25,
+   "text": "Sciatica sounds like something, oh, I had a great deal sciatica at my favorite Italian restaurant."
+  },
+  {
+   "start": 406.25,
+   "end": 409.25,
+   "text": "But the fact is, it's something very, very painful."
+  },
+  {
+   "start": 409.25,
+   "end": 411.25,
+   "text": "What is sciatica?"
+  },
+  {
+   "start": 411.25,
+   "end": 417.25,
+   "text": "It's one of the most commonly misunderstood problems when it comes to back issues."
+  },
+  {
+   "start": 418.25,
+   "end": 420.25,
+   "text": "Sciatica refers to pain that shoots down the leg."
+  },
+  {
+   "start": 420.25,
+   "end": 425.25,
+   "text": "It doesn't necessarily refer to back pain or any other types of pain,"
+  },
+  {
+   "start": 425.25,
+   "end": 429.25,
+   "text": "but it's the sharp shooting pain that people describe that runs down the leg."
+  },
+  {
+   "start": 429.25,
+   "end": 431.25,
+   "text": "And it's usually one leg, but it can be both legs."
+  },
+  {
+   "start": 431.25,
+   "end": 434.25,
+   "text": "Any idea as to what actually causes it?"
+  },
+  {
+   "start": 434.25,
+   "end": 436.25,
+   "text": "Is it dehydration, for example?"
+  },
+  {
+   "start": 436.25,
+   "end": 437.25,
+   "text": "No, no."
+  },
+  {
+   "start": 437.25,
+   "end": 443.25,
+   "text": "Sciatica has some very specific causes, and the most common cause is a herniated disc."
+  },
+  {
+   "start": 443.25,
+   "end": 448.25,
+   "text": "And if you don't mind, I just want to take a few moments and explain to the listeners what a herniated disc is,"
+  },
+  {
+   "start": 448.25,
+   "end": 451.25,
+   "text": "because that is also very commonly misunderstood."
+  },
+  {
+   "start": 451.25,
+   "end": 456.25,
+   "text": "A lot of people think the disc, which is the soft tissue between the two bones in your back,"
+  },
+  {
+   "start": 456.25,
+   "end": 459.25,
+   "text": "is kind of like either a pancake or a hamburger."
+  },
+  {
+   "start": 459.25,
+   "end": 463.25,
+   "text": "And when it slips out of pace, it's kind of like the hamburger falling off a grill."
+  },
+  {
+   "start": 463.25,
+   "end": 464.25,
+   "text": "But it's not that at all."
+  },
+  {
+   "start": 464.25,
+   "end": 466.25,
+   "text": "In fact, it's more like a jelly doughnut."
+  },
+  {
+   "start": 466.25,
+   "end": 470.25,
+   "text": "And when you think of it this way, you can really understand what a herniated disc is."
+  },
+  {
+   "start": 470.25,
+   "end": 474.25,
+   "text": "A herniated disc is what happens if you pick up the doughnut and bite into it,"
+  },
+  {
+   "start": 474.25,
+   "end": 476.25,
+   "text": "and the jelly runs down the side of your cheek."
+  },
+  {
+   "start": 476.25,
+   "end": 478.25,
+   "text": "That's the herniated disc."
+  },
+  {
+   "start": 478.25,
+   "end": 481.25,
+   "text": "The jelly inside the doughnut is released, or herniates."
+  },
+  {
+   "start": 481.25,
+   "end": 485.25,
+   "text": "And actually, as a result of the fact that it's not where it's supposed to be,"
+  },
+  {
+   "start": 485.25,
+   "end": 487.25,
+   "text": "it starts to put pressure on a nerve."
+  },
+  {
+   "start": 487.25,
+   "end": 490.25,
+   "text": "In the old days, they used to use the term slipped disc."
+  },
+  {
+   "start": 490.25,
+   "end": 494.25,
+   "text": "And I actually like that term better, because it really does describe what's happening."
+  },
+  {
+   "start": 494.25,
+   "end": 497.25,
+   "text": "Actually, even a better term would be pinched nerve,"
+  },
+  {
+   "start": 497.25,
+   "end": 499.25,
+   "text": "because what's happening is the disc slips."
+  },
+  {
+   "start": 499.25,
+   "end": 501.25,
+   "text": "It's pinching the nerve up against the bone."
+  },
+  {
+   "start": 501.25,
+   "end": 505.25,
+   "text": "And when it squeezes that nerve, it causes the pain that runs down the leg."
+  },
+  {
+   "start": 505.25,
+   "end": 509.25,
+   "text": "Now, let's talk about surgery for all these conditions, if you will."
+  },
+  {
+   "start": 509.25,
+   "end": 515.25,
+   "text": "To me, with anything involving a knife, you need more than one opinion, so on and so forth."
+  },
+  {
+   "start": 515.25,
+   "end": 519.25,
+   "text": "In your book, you certainly suggest, in fact, right on the cover it says,"
+  },
+  {
+   "start": 519.25,
+   "end": 524.25,
+   "text": "in 19 out of 20 cases, there is an alternative to back surgery."
+  },
+  {
+   "start": 524.25,
+   "end": 528.25,
+   "text": "Why do you believe that most of the time there is an alternative?"
+  },
+  {
+   "start": 528.25,
+   "end": 531.25,
+   "text": "Of course, obviously, you perform these operations."
+  },
+  {
+   "start": 531.25,
+   "end": 533.25,
+   "text": "You obviously know your stuff."
+  },
+  {
+   "start": 533.25,
+   "end": 535.25,
+   "text": "How do you draw this conclusion?"
+  },
+  {
+   "start": 535.25,
+   "end": 537.25,
+   "text": "Because it's what the literature shows."
+  },
+  {
+   "start": 537.25,
+   "end": 541.25,
+   "text": "It's what the medical literature tells us in the last five to ten years."
+  },
+  {
+   "start": 541.25,
+   "end": 547.25,
+   "text": "The world of back surgery has sort of come into the present-day reality"
+  },
+  {
+   "start": 547.25,
+   "end": 550.25,
+   "text": "of having very well-controlled studies."
+  },
+  {
+   "start": 550.25,
+   "end": 552.25,
+   "text": "And these studies are just starting to come out."
+  },
+  {
+   "start": 552.25,
+   "end": 556.25,
+   "text": "These are studies that are done with lots of patients and lots of diligence"
+  },
+  {
+   "start": 556.25,
+   "end": 558.25,
+   "text": "under strict controls and guidelines."
+  },
+  {
+   "start": 558.25,
+   "end": 561.25,
+   "text": "And we're just beginning to understand that some of the surgeries that we do"
+  },
+  {
+   "start": 561.25,
+   "end": 564.25,
+   "text": "don't work out as well as we thought they might have."
+  },
+  {
+   "start": 564.25,
+   "end": 567.25,
+   "text": "Of the surgeries that work better, what are they?"
+  },
+  {
+   "start": 567.25,
+   "end": 571.25,
+   "text": "Well, let's say you got thrown off your motorcycle going 60 miles an hour"
+  },
+  {
+   "start": 571.25,
+   "end": 574.25,
+   "text": "and you broke your back and you ended up in the trauma center"
+  },
+  {
+   "start": 574.25,
+   "end": 576.25,
+   "text": "with an unstable spinal fracture."
+  },
+  {
+   "start": 576.25,
+   "end": 580.25,
+   "text": "That's a great opportunity to really talk to your spine surgeon about spine surgery."
+  },
+  {
+   "start": 580.25,
+   "end": 584.25,
+   "text": "If your child has scoliosis, that's another condition."
+  },
+  {
+   "start": 584.25,
+   "end": 587.25,
+   "text": "We just talked about a herniated disc with shooting pain down the leg."
+  },
+  {
+   "start": 587.25,
+   "end": 590.25,
+   "text": "That's a very good reason if you've tried all the other alternatives"
+  },
+  {
+   "start": 590.25,
+   "end": 594.25,
+   "text": "that I talk about in the book and they don't work to consider spine surgery."
+  },
+  {
+   "start": 594.25,
+   "end": 600.25,
+   "text": "There's plenty of conditions for which surgery works real well and very predictable,"
+  },
+  {
+   "start": 600.25,
+   "end": 602.25,
+   "text": "but there are plenty where it doesn't."
+  },
+  {
+   "start": 602.25,
+   "end": 608.25,
+   "text": "As it relates to pain management, you hear that with a toothache, for example,"
+  },
+  {
+   "start": 608.25,
+   "end": 611.25,
+   "text": "some doctors will say take aspirin, others say take ibuprofen,"
+  },
+  {
+   "start": 611.25,
+   "end": 613.25,
+   "text": "someone else will say acetaminophen."
+  },
+  {
+   "start": 613.25,
+   "end": 617.25,
+   "text": "When it comes to this far more serious situation of the back,"
+  },
+  {
+   "start": 617.25,
+   "end": 620.25,
+   "text": "for the everyday person who may have been lifting something"
+  },
+  {
+   "start": 620.25,
+   "end": 624.25,
+   "text": "and all of a sudden there's back pain, what's the best thing for them to do?"
+  },
+  {
+   "start": 624.25,
+   "end": 626.25,
+   "text": "Well, let me just comment on something you just said."
+  },
+  {
+   "start": 626.25,
+   "end": 628.25,
+   "text": "You actually said take some aspirin."
+  },
+  {
+   "start": 628.25,
+   "end": 631.25,
+   "text": "You know the old saying, take two aspirin and call me in the morning."
+  },
+  {
+   "start": 631.25,
+   "end": 634.25,
+   "text": "I don't know any physicians these days that are actually recommending"
+  },
+  {
+   "start": 634.25,
+   "end": 636.25,
+   "text": "two regular aspens anymore."
+  },
+  {
+   "start": 636.25,
+   "end": 640.25,
+   "text": "Aspirin is actually a blood thinner and it's actually not recommended."
+  },
+  {
+   "start": 640.25,
+   "end": 644.25,
+   "text": "Some doctors do recommend a baby aspirin for heart issues, which is not my area,"
+  },
+  {
+   "start": 644.25,
+   "end": 647.25,
+   "text": "but we actually don't recommend aspirin for pain management."
+  },
+  {
+   "start": 647.25,
+   "end": 649.25,
+   "text": "In fact, aspirin is not a very good pain reliever."
+  },
+  {
+   "start": 649.25,
+   "end": 654.25,
+   "text": "But the good news to get to the question that you asked about back pain"
+  },
+  {
+   "start": 654.25,
+   "end": 658.25,
+   "text": "is that most patients who suffer back pain, and there's a lot of them,"
+  },
+  {
+   "start": 658.25,
+   "end": 662.25,
+   "text": "there are literally millions of people who have back pain right now in this country,"
+  },
+  {
+   "start": 662.25,
+   "end": 666.25,
+   "text": "is that most of the time it gets better in about six weeks."
+  },
+  {
+   "start": 666.25,
+   "end": 669.25,
+   "text": "And that goes true for no matter what you do, it just gets better."
+  },
+  {
+   "start": 669.25,
+   "end": 671.25,
+   "text": "It's what we call self-limited process."
+  },
+  {
+   "start": 671.25,
+   "end": 675.25,
+   "text": "In other words, like the common cold, give yourself seven to ten days you're over it."
+  },
+  {
+   "start": 675.25,
+   "end": 676.25,
+   "text": "That's right."
+  },
+  {
+   "start": 676.25,
+   "end": 677.25,
+   "text": "Isn't that funny how the body works?"
+  },
+  {
+   "start": 677.25,
+   "end": 678.25,
+   "text": "Amazing."
+  },
+  {
+   "start": 678.25,
+   "end": 680.25,
+   "text": "It really is. God did an amazing thing."
+  },
+  {
+   "start": 680.25,
+   "end": 684.25,
+   "text": "We have to cut away for a break in a couple of seconds, Dr. Tyndall,"
+  },
+  {
+   "start": 684.25,
+   "end": 687.25,
+   "text": "but on the other side of this break I've got some more questions for you."
+  },
+  {
+   "start": 687.25,
+   "end": 692.25,
+   "text": "For example, with everyday back pain, heat and cold, cold and heat,"
+  },
+  {
+   "start": 692.25,
+   "end": 694.25,
+   "text": "what makes sense? Back in a flash."
+  },
+  {
+   "start": 694.25,
+   "end": 701.93,
+   "text": "What a great guitar player, out of Germany of all places."
+  },
+  {
+   "start": 701.93,
+   "end": 707.93,
+   "text": "Gregor Hilden, brilliant player in the Peter Green Fleetwood Mac School."
+  },
+  {
+   "start": 707.93,
+   "end": 710.93,
+   "text": "We are the right balance on the Accent Radio Network."
+  },
+  {
+   "start": 710.93,
+   "end": 713.93,
+   "text": "Folks, I could not recommend a book more."
+  },
+  {
+   "start": 713.93,
+   "end": 715.93,
+   "text": "The book being, I've Got Your Back,"
+  },
+  {
+   "start": 715.93,
+   "end": 718.93,
+   "text": "the truth about spine surgery straight from a surgeon,"
+  },
+  {
+   "start": 718.93,
+   "end": 721.93,
+   "text": "and then the surgeon is Dr. Nathaniel Tyndall,"
+  },
+  {
+   "start": 721.93,
+   "end": 725.93,
+   "text": "the Chief of Spinal Surgery at Jacobi Medical Center in the Big Apple."
+  },
+  {
+   "start": 725.93,
+   "end": 729.93,
+   "text": "Prior to that break, doctor, I was asking about heat and cold"
+  },
+  {
+   "start": 729.93,
+   "end": 731.93,
+   "text": "as it relates to back pain."
+  },
+  {
+   "start": 731.93,
+   "end": 735.93,
+   "text": "Is it similar to muscle pain that you sort of alternate them?"
+  },
+  {
+   "start": 735.93,
+   "end": 738.93,
+   "text": "Is one better for the other? Both of them work."
+  },
+  {
+   "start": 738.93,
+   "end": 740.93,
+   "text": "Both of them don't work. What's the answer?"
+  },
+  {
+   "start": 740.93,
+   "end": 743.93,
+   "text": "Well, it all depends on what's actually causing the pain itself."
+  },
+  {
+   "start": 743.93,
+   "end": 746.93,
+   "text": "If it's the kind of pain that you get after lifting your air conditioner"
+  },
+  {
+   "start": 746.93,
+   "end": 749.93,
+   "text": "in the window, that's usually going to be a self-limited condition."
+  },
+  {
+   "start": 749.93,
+   "end": 753.93,
+   "text": "And I found that patients, some patients respond to heat,"
+  },
+  {
+   "start": 753.93,
+   "end": 754.93,
+   "text": "and others respond to cold."
+  },
+  {
+   "start": 754.93,
+   "end": 757.93,
+   "text": "I've had patients tell me that they try cold and then apply heat."
+  },
+  {
+   "start": 757.93,
+   "end": 761.93,
+   "text": "And my advice to most patients is try it and see if it works."
+  },
+  {
+   "start": 761.93,
+   "end": 764.93,
+   "text": "And if it works, do it. You're not going to hurt yourself with it."
+  },
+  {
+   "start": 764.93,
+   "end": 767.93,
+   "text": "The only caution I advise is, especially with heat,"
+  },
+  {
+   "start": 767.93,
+   "end": 770.93,
+   "text": "is not to leave a hot pack on the back for too long"
+  },
+  {
+   "start": 770.93,
+   "end": 773.93,
+   "text": "because I've actually had patients come in with actually burnt skin."
+  },
+  {
+   "start": 773.93,
+   "end": 774.93,
+   "text": "And the same applies to cold."
+  },
+  {
+   "start": 774.93,
+   "end": 776.93,
+   "text": "You don't want to apply ice directly to the back."
+  },
+  {
+   "start": 776.93,
+   "end": 779.93,
+   "text": "You can get a burn from the actual cold applied."
+  },
+  {
+   "start": 779.93,
+   "end": 783.93,
+   "text": "Now, in going over your book last night, I did not see anything on this subject."
+  },
+  {
+   "start": 783.93,
+   "end": 785.93,
+   "text": "But then again, I didn't read it from page to page."
+  },
+  {
+   "start": 785.93,
+   "end": 786.93,
+   "text": "I simply didn't have the time."
+  },
+  {
+   "start": 786.93,
+   "end": 790.93,
+   "text": "But I'm very thorough in, you know, my prep for the guests, obviously."
+  },
+  {
+   "start": 790.93,
+   "end": 792.93,
+   "text": "And I don't know if you cover it or not, but here it goes."
+  },
+  {
+   "start": 792.93,
+   "end": 797.93,
+   "text": "It would seem to me as a civilian that when it comes to back pain and the spine,"
+  },
+  {
+   "start": 797.93,
+   "end": 801.93,
+   "text": "the type of shoes you wear would have some connection, if you will,"
+  },
+  {
+   "start": 801.93,
+   "end": 804.93,
+   "text": "to how your spine and back basically feel."
+  },
+  {
+   "start": 804.93,
+   "end": 806.93,
+   "text": "A bad shoe can do damage. It would seem."
+  },
+  {
+   "start": 806.93,
+   "end": 808.93,
+   "text": "Well, I think you're right."
+  },
+  {
+   "start": 808.93,
+   "end": 812.93,
+   "text": "And I think that although I don't cover it in the book itself,"
+  },
+  {
+   "start": 812.93,
+   "end": 815.93,
+   "text": "I think a well-fitting and a comfortable shoe is important."
+  },
+  {
+   "start": 815.93,
+   "end": 818.93,
+   "text": "I actually recommend most of my patients, if they can, to wear sneakers,"
+  },
+  {
+   "start": 818.93,
+   "end": 821.93,
+   "text": "if they have any shoe issues and or back pain,"
+  },
+  {
+   "start": 821.93,
+   "end": 828.93,
+   "text": "because I think just a sneaker that you can buy in a shoe store is a great shoe."
+  },
+  {
+   "start": 828.93,
+   "end": 830.93,
+   "text": "And if it fits well, it'll be just fine."
+  },
+  {
+   "start": 830.93,
+   "end": 835.93,
+   "text": "Now, let's talk about some of the types of surgery and non-surgical alternatives out there."
+  },
+  {
+   "start": 835.93,
+   "end": 838.93,
+   "text": "What are some of the things that may not be known by our audience,"
+  },
+  {
+   "start": 838.93,
+   "end": 840.93,
+   "text": "but if they're experiencing back pain right now,"
+  },
+  {
+   "start": 840.93,
+   "end": 845.93,
+   "text": "they may have been told the traditional way is, what are some of the alternatives?"
+  },
+  {
+   "start": 845.93,
+   "end": 849.93,
+   "text": "Well, a good place to start is with a herniated disc."
+  },
+  {
+   "start": 849.93,
+   "end": 853.93,
+   "text": "And the interesting thing about a herniated disc,"
+  },
+  {
+   "start": 853.93,
+   "end": 858.93,
+   "text": "and it's really an amazing fact, is that few people are aware that 20 percent"
+  },
+  {
+   "start": 858.93,
+   "end": 863.93,
+   "text": "of the people under the age of 60 have one and don't even know it,"
+  },
+  {
+   "start": 863.93,
+   "end": 867.93,
+   "text": "which means that one in five people have no problems with their back,"
+  },
+  {
+   "start": 867.93,
+   "end": 870.93,
+   "text": "and yet if we looked at them with an MRI scan or a special study,"
+  },
+  {
+   "start": 870.93,
+   "end": 872.93,
+   "text": "we'd actually find a herniated disc."
+  },
+  {
+   "start": 872.93,
+   "end": 876.93,
+   "text": "And why some of these people develop pain and problems related to their disc"
+  },
+  {
+   "start": 876.93,
+   "end": 879.93,
+   "text": "is still one of the enigmas about back problems."
+  },
+  {
+   "start": 879.93,
+   "end": 882.93,
+   "text": "And yet, if you do have a herniated disc and you do have the right symptoms,"
+  },
+  {
+   "start": 882.93,
+   "end": 885.93,
+   "text": "which is sciatica, which we talked about a few minutes ago,"
+  },
+  {
+   "start": 885.93,
+   "end": 888.93,
+   "text": "then there's a series of steps that you can go through to get rid of your pain,"
+  },
+  {
+   "start": 888.93,
+   "end": 892.93,
+   "text": "and if it doesn't work, then I think it's time to start considering surgery."
+  },
+  {
+   "start": 892.93,
+   "end": 895.93,
+   "text": "But I don't think surgery ought to be the first option at all,"
+  },
+  {
+   "start": 895.93,
+   "end": 897.93,
+   "text": "since most of these people do get better."
+  },
+  {
+   "start": 897.93,
+   "end": 899.93,
+   "text": "Let me ask you a question that came from one of our listeners"
+  },
+  {
+   "start": 899.93,
+   "end": 902.93,
+   "text": "when I was checking the email during the last commercial break."
+  },
+  {
+   "start": 902.93,
+   "end": 905.93,
+   "text": "What about slant boards for back pain?"
+  },
+  {
+   "start": 905.93,
+   "end": 908.93,
+   "text": "I think slant boards are a symptomatic reliever,"
+  },
+  {
+   "start": 908.93,
+   "end": 910.93,
+   "text": "but there's been no scientific evidence to support"
+  },
+  {
+   "start": 910.93,
+   "end": 914.93,
+   "text": "that they actually work in a randomized control study."
+  },
+  {
+   "start": 914.93,
+   "end": 915.93,
+   "text": "What about nutrition?"
+  },
+  {
+   "start": 915.93,
+   "end": 918.93,
+   "text": "If you've got pain, if you want to remain healthy, for example,"
+  },
+  {
+   "start": 918.93,
+   "end": 920.93,
+   "text": "there are things you can do for your brain,"
+  },
+  {
+   "start": 920.93,
+   "end": 923.93,
+   "text": "there's things you can do for your cholesterol, so on and so forth."
+  },
+  {
+   "start": 923.93,
+   "end": 925.93,
+   "text": "Maybe this is a naive question on my part."
+  },
+  {
+   "start": 925.93,
+   "end": 929.93,
+   "text": "Is there anything nutritionally that relates to the spine and the back"
+  },
+  {
+   "start": 929.93,
+   "end": 933.93,
+   "text": "that basically increases the odds of having a healthy spine,"
+  },
+  {
+   "start": 933.93,
+   "end": 935.93,
+   "text": "for lack of a better phrase?"
+  },
+  {
+   "start": 935.93,
+   "end": 936.93,
+   "text": "I couldn't agree with you more."
+  },
+  {
+   "start": 936.93,
+   "end": 939.93,
+   "text": "I think a well-balanced, healthy and nutritious diet is important."
+  },
+  {
+   "start": 939.93,
+   "end": 943.93,
+   "text": "There are no specific dietary supplements that are recommended,"
+  },
+  {
+   "start": 943.93,
+   "end": 947.93,
+   "text": "but I think keeping a well-balanced diet is the most important thing."
+  },
+  {
+   "start": 947.93,
+   "end": 950.93,
+   "text": "Now, as it relates to the surgeries you do perform"
+  },
+  {
+   "start": 950.93,
+   "end": 954.93,
+   "text": "and do believe are necessary, most of the time,"
+  },
+  {
+   "start": 954.93,
+   "end": 956.93,
+   "text": "what are these surgeries, specifically?"
+  },
+  {
+   "start": 956.93,
+   "end": 958.93,
+   "text": "Well, yeah, it's a good question,"
+  },
+  {
+   "start": 958.93,
+   "end": 960.93,
+   "text": "and it's really at the heart of the book,"
+  },
+  {
+   "start": 960.93,
+   "end": 963.93,
+   "text": "and it comes down to what is causing a patient's problem,"
+  },
+  {
+   "start": 963.93,
+   "end": 966.93,
+   "text": "and there are so many different conditions"
+  },
+  {
+   "start": 966.93,
+   "end": 968.93,
+   "text": "that can affect any particular patient."
+  },
+  {
+   "start": 968.93,
+   "end": 970.93,
+   "text": "They have to almost be taken individually."
+  },
+  {
+   "start": 970.93,
+   "end": 973.93,
+   "text": "So we talked about a herniated disc and sciatica,"
+  },
+  {
+   "start": 973.93,
+   "end": 975.93,
+   "text": "but if we take it one step further,"
+  },
+  {
+   "start": 975.93,
+   "end": 977.93,
+   "text": "a lot of people have herniated discs"
+  },
+  {
+   "start": 977.93,
+   "end": 982.93,
+   "text": "and come to see me or their doctor with just back pain,"
+  },
+  {
+   "start": 982.93,
+   "end": 984.93,
+   "text": "and this is a very different scenario."
+  },
+  {
+   "start": 984.93,
+   "end": 986.93,
+   "text": "Trying to cure back pain,"
+  },
+  {
+   "start": 986.93,
+   "end": 988.93,
+   "text": "and I'm really using that phrase quite specifically"
+  },
+  {
+   "start": 988.93,
+   "end": 992.93,
+   "text": "to separate it from the sciatica pain that we just talked about,"
+  },
+  {
+   "start": 992.93,
+   "end": 997.93,
+   "text": "with surgery is nowhere near as reliable"
+  },
+  {
+   "start": 997.93,
+   "end": 1001.93,
+   "text": "and in fact is fraught with all sorts of complications."
+  },
+  {
+   "start": 1001.93,
+   "end": 1006.93,
+   "text": "In terms of, I don't know if anyone else has asked you this or not,"
+  },
+  {
+   "start": 1006.93,
+   "end": 1007.93,
+   "text": "but here it goes."
+  },
+  {
+   "start": 1007.93,
+   "end": 1010.93,
+   "text": "It would seem to me that with what you do,"
+  },
+  {
+   "start": 1010.93,
+   "end": 1012.93,
+   "text": "and correct me if I'm wrong,"
+  },
+  {
+   "start": 1012.93,
+   "end": 1016.93,
+   "text": "but is it safe to say that the spine is, in a sense,"
+  },
+  {
+   "start": 1016.93,
+   "end": 1019.93,
+   "text": "we know it's physically connected to the brain,"
+  },
+  {
+   "start": 1019.93,
+   "end": 1022.93,
+   "text": "but would you say it's more realistically actually"
+  },
+  {
+   "start": 1022.93,
+   "end": 1025.93,
+   "text": "an extension of the brain, so we have to be careful"
+  },
+  {
+   "start": 1025.93,
+   "end": 1027.93,
+   "text": "because whatever jiggles the spine"
+  },
+  {
+   "start": 1027.93,
+   "end": 1030.93,
+   "text": "may have something to do with what we have between our ears?"
+  },
+  {
+   "start": 1030.93,
+   "end": 1033.93,
+   "text": "Absolutely, and I think Dr. John Sarno,"
+  },
+  {
+   "start": 1033.93,
+   "end": 1036.93,
+   "text": "about 15 years ago, started to write a series of books"
+  },
+  {
+   "start": 1036.93,
+   "end": 1038.93,
+   "text": "about tension myositis,"
+  },
+  {
+   "start": 1038.93,
+   "end": 1041.93,
+   "text": "and I think that they are an excellent source for people"
+  },
+  {
+   "start": 1041.93,
+   "end": 1044.93,
+   "text": "who want to look into that a little bit further"
+  },
+  {
+   "start": 1044.93,
+   "end": 1048.93,
+   "text": "and understand about the connection between the pain and the brain,"
+  },
+  {
+   "start": 1048.93,
+   "end": 1052.93,
+   "text": "and I think he's done an excellent job educating the consumer about that."
+  },
+  {
+   "start": 1052.93,
+   "end": 1055.93,
+   "text": "What my book does is it takes off where his book leaves you,"
+  },
+  {
+   "start": 1055.93,
+   "end": 1058.93,
+   "text": "which is if you do have a back problem, what do you do now?"
+  },
+  {
+   "start": 1058.93,
+   "end": 1062.93,
+   "text": "But I think that the connection there is so complicated"
+  },
+  {
+   "start": 1062.93,
+   "end": 1064.93,
+   "text": "and we know so little about it that it's really an area"
+  },
+  {
+   "start": 1064.93,
+   "end": 1066.93,
+   "text": "that we need to spend a lot more time,"
+  },
+  {
+   "start": 1066.93,
+   "end": 1068.93,
+   "text": "at least in terms of medical research, understanding better."
+  },
+  {
+   "start": 1068.93,
+   "end": 1071.93,
+   "text": "We are speaking with Dr. Nathaniel Tyndall."
+  },
+  {
+   "start": 1071.93,
+   "end": 1073.93,
+   "text": "He happens to be the Chief of Spinal Surgery"
+  },
+  {
+   "start": 1073.93,
+   "end": 1076.93,
+   "text": "at Jacobi Medical Center in New York City,"
+  },
+  {
+   "start": 1076.93,
+   "end": 1078.93,
+   "text": "the book being I've Got Your Back,"
+  },
+  {
+   "start": 1078.93,
+   "end": 1082.93,
+   "text": "subtitled The Truth About Spine Surgery Straight From a Surgeon."
+  },
+  {
+   "start": 1082.93,
+   "end": 1083.93,
+   "text": "Nathaniel, thank you for coming aboard."
+  },
+  {
+   "start": 1083.93,
+   "end": 1085.93,
+   "text": "We've got about a minute left."
+  },
+  {
+   "start": 1085.93,
+   "end": 1088.93,
+   "text": "I don't pretend to come up with every brilliant question or observation."
+  },
+  {
+   "start": 1088.93,
+   "end": 1090.93,
+   "text": "Is there any parting shot from you?"
+  },
+  {
+   "start": 1090.93,
+   "end": 1094.93,
+   "text": "Well, I would tell you that anybody who has a serious back problem"
+  },
+  {
+   "start": 1094.93,
+   "end": 1097.93,
+   "text": "or anybody who's thinking about having any type of procedure of their back,"
+  },
+  {
+   "start": 1097.93,
+   "end": 1101.93,
+   "text": "whether it's an injection or surgery, get my book and read it."
+  },
+  {
+   "start": 1101.93,
+   "end": 1106.93,
+   "text": "It's literally a three-hour consultation with your very own private surgeon,"
+  },
+  {
+   "start": 1106.93,
+   "end": 1111.93,
+   "text": "and it's certainly well worth the book."
+  },
+  {
+   "start": 1111.93,
+   "end": 1113.93,
+   "text": "I think it's selling for $14."
+  },
+  {
+   "start": 1113.93,
+   "end": 1115.93,
+   "text": "It's probably less than most patients copay,"
+  },
+  {
+   "start": 1115.93,
+   "end": 1117.93,
+   "text": "and I think you'll get a lot out of it."
+  },
+  {
+   "start": 1117.93,
+   "end": 1119.93,
+   "text": "Well, I did. It really is excellent."
+  },
+  {
+   "start": 1119.93,
+   "end": 1121.93,
+   "text": "I don't say this all the time,"
+  },
+  {
+   "start": 1121.93,
+   "end": 1123.93,
+   "text": "but I do a pretty good job of weeding the good from the bad books."
+  },
+  {
+   "start": 1123.93,
+   "end": 1125.93,
+   "text": "The bad books tend not to get on our show,"
+  },
+  {
+   "start": 1125.93,
+   "end": 1129.93,
+   "text": "and I am something of a health nut, as regular listeners know."
+  },
+  {
+   "start": 1129.93,
+   "end": 1131.93,
+   "text": "Dr. Tyndall, this book is highly recommended by me."
+  },
+  {
+   "start": 1131.93,
+   "end": 1132.93,
+   "text": "I think you've done it."
+  },
+  {
+   "start": 1132.93,
+   "end": 1135.93,
+   "text": "You've done right by the consumer, if you will, the medical consumer."
+  },
+  {
+   "start": 1135.93,
+   "end": 1136.93,
+   "text": "Thank you."
+  }
+ ]
+}

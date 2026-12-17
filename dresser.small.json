@@ -1,0 +1,2018 @@
+{
+ "name": "dresser",
+ "model": "small.en",
+ "audio_seconds": 1043.4,
+ "processing_seconds": 363.1,
+ "segments": [
+  {
+   "start": 0.37,
+   "end": 6.17,
+   "text": "Our guest Dr. Nathaniel Tindall, MD, is a board certified orthopedic surgeon who practices"
+  },
+  {
+   "start": 6.17,
+   "end": 8.37,
+   "text": "in New York City and Long Island."
+  },
+  {
+   "start": 8.37,
+   "end": 12.41,
+   "text": "He's affiliated with Lennox Hospital and is assistant professor of orthopedic surgery"
+  },
+  {
+   "start": 12.41,
+   "end": 14.69,
+   "text": "at the Albert Einstein College of Medicine."
+  },
+  {
+   "start": 14.69,
+   "end": 18.37,
+   "text": "He's the director of the New York Center for Spinal Disorders and let's say Nathaniel"
+  },
+  {
+   "start": 18.37,
+   "end": 19.73,
+   "text": "High, welcome to the show."
+  },
+  {
+   "start": 19.73,
+   "end": 20.73,
+   "text": "Thank you for having me."
+  },
+  {
+   "start": 20.73,
+   "end": 23.81,
+   "text": "By the way, we interviewed what, about two years ago?"
+  },
+  {
+   "start": 23.81,
+   "end": 24.81,
+   "text": "Perhaps."
+  },
+  {
+   "start": 24.81,
+   "end": 30.05,
+   "text": "Now, I think that you've been, I remember that we talked about this a long time ago."
+  },
+  {
+   "start": 30.13,
+   "end": 34.45,
+   "text": "The book is I've Got Your Back, the truth about spine surgery straight from a surgeon"
+  },
+  {
+   "start": 34.45,
+   "end": 38.85,
+   "text": "and there is 19 out of 20 cases that there is an alternative to back surgery."
+  },
+  {
+   "start": 38.85,
+   "end": 45.41,
+   "text": "So what we're saying is that when the doctor diagnoses and says back surgery, that isn't"
+  },
+  {
+   "start": 45.41,
+   "end": 46.41,
+   "text": "always the case."
+  },
+  {
+   "start": 46.41,
+   "end": 48.41,
+   "text": "You bet."
+  },
+  {
+   "start": 48.41,
+   "end": 52.17,
+   "text": "So when we're looking at a back, now, what do we see when we talk about tremendous amount"
+  },
+  {
+   "start": 52.17,
+   "end": 54.17,
+   "text": "of back pains, et cetera?"
+  },
+  {
+   "start": 54.17,
+   "end": 58.69,
+   "text": "What is the, if there's an overreaching theme, a common denominator that you have found"
+  },
+  {
+   "start": 58.73,
+   "end": 60.61,
+   "text": "that causes back problem?"
+  },
+  {
+   "start": 60.61,
+   "end": 65.09,
+   "text": "Well, I think one of the problems is that when it comes to back pain, which is so pervasive"
+  },
+  {
+   "start": 65.09,
+   "end": 69.97,
+   "text": "in our society, in other words, so many people have back pain, they think that there's a quick"
+  },
+  {
+   "start": 69.97,
+   "end": 74.33,
+   "text": "fix, that they can go to the doctor, to the surgeon in a white coat and they're going"
+  },
+  {
+   "start": 74.33,
+   "end": 77.41,
+   "text": "to do a procedure and their pain is going to be gone."
+  },
+  {
+   "start": 77.41,
+   "end": 80.85,
+   "text": "And what I found over the many years that I've been in practice is that's simply not"
+  },
+  {
+   "start": 80.85,
+   "end": 85.73,
+   "text": "the case, that a lot of people opt for having a procedure or surgery and sometimes end up"
+  },
+  {
+   "start": 85.73,
+   "end": 88.37,
+   "text": "worse off than they were to start with."
+  },
+  {
+   "start": 88.37,
+   "end": 92.21,
+   "text": "And now, one of the things, and it's obviously one of the bullet points on the front of the"
+  },
+  {
+   "start": 92.21,
+   "end": 96.21,
+   "text": "book, which is really key, is the key to successful pain management."
+  },
+  {
+   "start": 96.21,
+   "end": 99.94,
+   "text": "That's really about 90% of it, isn't it?"
+  },
+  {
+   "start": 99.94,
+   "end": 105.18,
+   "text": "Almost everybody that comes to my office ends up doing well without surgery."
+  },
+  {
+   "start": 105.18,
+   "end": 108.1,
+   "text": "And that's my primary goal, is to get them better without surgery."
+  },
+  {
+   "start": 108.1,
+   "end": 111.34,
+   "text": "Even though I'm a surgeon and I do a lot of surgery, I would tell you more than 9"
+  },
+  {
+   "start": 111.34,
+   "end": 112.86,
+   "text": "out of 10 get better without surgery."
+  },
+  {
+   "start": 112.86,
+   "end": 113.86,
+   "text": "Okay."
+  },
+  {
+   "start": 113.86,
+   "end": 119.06,
+   "text": "Are there some very, when I say not necessarily quick fixes, but are there some proactive"
+  },
+  {
+   "start": 119.06,
+   "end": 124.34,
+   "text": "things that we can do to make sure or at least address a problem before it happens?"
+  },
+  {
+   "start": 124.34,
+   "end": 125.34,
+   "text": "Sure."
+  },
+  {
+   "start": 125.34,
+   "end": 131.14,
+   "text": "I think the old feeling that when your back hurts, you should stay in bed or stay at home"
+  },
+  {
+   "start": 131.14,
+   "end": 133.98,
+   "text": "and be sedentary, that just doesn't work anymore."
+  },
+  {
+   "start": 133.98,
+   "end": 137.54,
+   "text": "We know a lot more now about the back and actually, the more active you are and the"
+  },
+  {
+   "start": 137.54,
+   "end": 140.26,
+   "text": "more you move it, the better off you'll be."
+  },
+  {
+   "start": 140.26,
+   "end": 145.86,
+   "text": "So first of all, we try and get people over the fear that they're going to hurt themselves."
+  },
+  {
+   "start": 145.86,
+   "end": 151.46,
+   "text": "It might be uncomfortable when they first start mobilizing and getting involved in some"
+  },
+  {
+   "start": 151.46,
+   "end": 153.46,
+   "text": "activity, but once they're doing it, they're going to feel better."
+  },
+  {
+   "start": 153.46,
+   "end": 158.5,
+   "text": "And if we can get them over that initial fear, we find that patients do much, much better."
+  },
+  {
+   "start": 158.5,
+   "end": 160.66,
+   "text": "What usually causes a low back to go out?"
+  },
+  {
+   "start": 160.66,
+   "end": 168.06,
+   "text": "Are we looking at the, and I'm sure there's a difference between the muscles or the spinal"
+  },
+  {
+   "start": 168.06,
+   "end": 169.06,
+   "text": "cord itself?"
+  },
+  {
+   "start": 169.06,
+   "end": 175.38,
+   "text": "Hundreds of causes of back pain, anything from muscle strains to ligamentous injuries"
+  },
+  {
+   "start": 175.38,
+   "end": 179.74,
+   "text": "to slipped bones, herniated discs, ruptured discs."
+  },
+  {
+   "start": 179.74,
+   "end": 182.82,
+   "text": "But the fact is, and according to an England Journal of Medicine article that came out"
+  },
+  {
+   "start": 182.82,
+   "end": 188.78,
+   "text": "recently, 85% of the time we don't understand what causes an individual's back pain."
+  },
+  {
+   "start": 188.78,
+   "end": 192.86,
+   "text": "Even if we made it our life's work, we would still not know what actually causes that"
+  },
+  {
+   "start": 192.86,
+   "end": 193.86,
+   "text": "pain."
+  },
+  {
+   "start": 193.86,
+   "end": 197.06,
+   "text": "Now, obviously, the older you get, the more fragile you get."
+  },
+  {
+   "start": 197.06,
+   "end": 201.14,
+   "text": "I don't want to say that, but I'll tell you what, don't tell anybody I said that."
+  },
+  {
+   "start": 201.14,
+   "end": 203.22,
+   "text": "The older you get, the more fragile you get."
+  },
+  {
+   "start": 203.22,
+   "end": 208.58,
+   "text": "So what is it that we can do once you pass 50 or 60 years old, what is it that you can"
+  },
+  {
+   "start": 208.58,
+   "end": 210.98,
+   "text": "do to keep that back strong?"
+  },
+  {
+   "start": 210.98,
+   "end": 217.74,
+   "text": "Well, a topic right now that patients and the public is becoming aware of is fragility"
+  },
+  {
+   "start": 217.74,
+   "end": 220.54,
+   "text": "or what we call osteoporosis, which means soft bones."
+  },
+  {
+   "start": 220.54,
+   "end": 226.3,
+   "text": "And in the last five years or so, there have been some very, very innovative research"
+  },
+  {
+   "start": 226.3,
+   "end": 230.22,
+   "text": "and procedures now that we can do minimally invasive, and they do work well."
+  },
+  {
+   "start": 230.22,
+   "end": 235.14,
+   "text": "So if somebody does have, say, a broken bone due to osteoporosis, we can actually make"
+  },
+  {
+   "start": 235.14,
+   "end": 238.34,
+   "text": "them feel much better quickly, but that doesn't mean that they need to have it done."
+  },
+  {
+   "start": 238.34,
+   "end": 243.38,
+   "text": "And I would tell you again, nine out of 10 people I see with broken bones from osteoporosis"
+  },
+  {
+   "start": 243.38,
+   "end": 247.82,
+   "text": "do very well without having to do anything near even close to surgery."
+  },
+  {
+   "start": 247.82,
+   "end": 248.82,
+   "text": "Okay."
+  },
+  {
+   "start": 248.82,
+   "end": 249.82,
+   "text": "Now, what about exercise?"
+  },
+  {
+   "start": 249.82,
+   "end": 252.46,
+   "text": "You know, and I've heard from time and again over the years, and the interviews"
+  },
+  {
+   "start": 252.46,
+   "end": 256.7,
+   "text": "that I've done there, a tremendous amount of women obviously get osteoporosis."
+  },
+  {
+   "start": 256.7,
+   "end": 259.46,
+   "text": "Men are also susceptible, obviously."
+  },
+  {
+   "start": 259.46,
+   "end": 264.94,
+   "text": "But for the most part, we would relate osteoporosis with women, and they've been diagnosed"
+  },
+  {
+   "start": 264.94,
+   "end": 267.42,
+   "text": "and they've been recommended to go do weightlifting."
+  },
+  {
+   "start": 267.42,
+   "end": 270.3,
+   "text": "I'm not so sure weightlifting is the best exercise."
+  },
+  {
+   "start": 270.3,
+   "end": 277.9,
+   "text": "When it comes to osteoporosis among appropriate, well-balanced diet and if necessary, some supplements"
+  },
+  {
+   "start": 277.9,
+   "end": 282.82,
+   "text": "to help support the bone, make the bone stronger, what we talk about is weight-bearing"
+  },
+  {
+   "start": 282.82,
+   "end": 283.82,
+   "text": "exercise."
+  },
+  {
+   "start": 283.82,
+   "end": 286.46,
+   "text": "In other words, bone is a very interesting structure."
+  },
+  {
+   "start": 286.46,
+   "end": 289.42,
+   "text": "Bone actually likes stress."
+  },
+  {
+   "start": 289.42,
+   "end": 293.18,
+   "text": "When a bone sees stress, it actually gets stronger."
+  },
+  {
+   "start": 293.18,
+   "end": 297.98,
+   "text": "So what we like to tell people to do is do weight-bearing exercise, whether that's walking"
+  },
+  {
+   "start": 297.98,
+   "end": 300.7,
+   "text": "or playing tennis, that's the kind of exercise."
+  },
+  {
+   "start": 300.7,
+   "end": 304.1,
+   "text": "Actually swimming is not great for osteoporosis."
+  },
+  {
+   "start": 304.1,
+   "end": 306.9,
+   "text": "And I'm not so sure that weightlifting is the ideal exercise either."
+  },
+  {
+   "start": 306.9,
+   "end": 307.9,
+   "text": "Okay."
+  },
+  {
+   "start": 307.9,
+   "end": 308.9,
+   "text": "So it's important then to keep moving."
+  },
+  {
+   "start": 308.9,
+   "end": 309.9,
+   "text": "That's right."
+  },
+  {
+   "start": 309.9,
+   "end": 310.9,
+   "text": "Okay."
+  },
+  {
+   "start": 310.9,
+   "end": 314.22,
+   "text": "And most of us are so sedentary today with the advent of the computer, there are people"
+  },
+  {
+   "start": 314.22,
+   "end": 315.86,
+   "text": "who just don't get out of the chair."
+  },
+  {
+   "start": 315.86,
+   "end": 317.54,
+   "text": "You don't have to do anything."
+  },
+  {
+   "start": 317.54,
+   "end": 318.54,
+   "text": "Okay."
+  },
+  {
+   "start": 318.54,
+   "end": 321.74,
+   "text": "Now, the reduction of stress, you know, and you've said these are your words, back pain"
+  },
+  {
+   "start": 321.74,
+   "end": 324.3,
+   "text": "isn't just about your back, it's also about your head."
+  },
+  {
+   "start": 324.3,
+   "end": 325.3,
+   "text": "That's right."
+  },
+  {
+   "start": 325.3,
+   "end": 327.1,
+   "text": "And a lot of back pain is in our head."
+  },
+  {
+   "start": 327.1,
+   "end": 332.26,
+   "text": "And I'm not saying that people are imagining it as real, but if we can conquer the fear"
+  },
+  {
+   "start": 332.26,
+   "end": 335.74,
+   "text": "and conquer the idea that we're going to hurt ourselves, we can get over that hurdle"
+  },
+  {
+   "start": 335.74,
+   "end": 338.26,
+   "text": "and we can move on and address the problem at hand."
+  },
+  {
+   "start": 338.26,
+   "end": 339.26,
+   "text": "Okay."
+  },
+  {
+   "start": 339.26,
+   "end": 342.82,
+   "text": "So effectively, we reduce some stress, it will eliminate some of the back pain."
+  },
+  {
+   "start": 342.82,
+   "end": 347.3,
+   "text": "And also too, I keep hearing this over and over and over again, and it has to do with"
+  },
+  {
+   "start": 347.3,
+   "end": 352.94,
+   "text": "a myriad of different physical discomforts, and it's about getting enough sleep."
+  },
+  {
+   "start": 352.94,
+   "end": 359.38,
+   "text": "I can't stress that more importantly than sleep is also making sure you get good sleep."
+  },
+  {
+   "start": 359.38,
+   "end": 362.94,
+   "text": "In other words, not just enough sleep, but sleep that makes you feel well rested."
+  },
+  {
+   "start": 362.94,
+   "end": 366.98,
+   "text": "And that is something that I find is pervasive in people who have back problems, is that"
+  },
+  {
+   "start": 366.98,
+   "end": 369.82,
+   "text": "I often find that one of the core issues is that they're not sleeping well."
+  },
+  {
+   "start": 369.82,
+   "end": 373.34,
+   "text": "And if you can wake up in the morning and feel refreshed and feel like you've gotten"
+  },
+  {
+   "start": 373.34,
+   "end": 377.98,
+   "text": "a good night's sleep, dealing with back pain is a lot easier."
+  },
+  {
+   "start": 377.98,
+   "end": 381.18,
+   "text": "There is something that you're saying here, and I've heard again, and I think we've got"
+  },
+  {
+   "start": 381.18,
+   "end": 383.46,
+   "text": "an internal time clock with this."
+  },
+  {
+   "start": 383.46,
+   "end": 389.66,
+   "text": "It's a standard sleep routine, including some sleep time and evening rituals."
+  },
+  {
+   "start": 389.66,
+   "end": 393.7,
+   "text": "People have to work all night, and it makes it more difficult for them to get good sleep"
+  },
+  {
+   "start": 393.7,
+   "end": 394.7,
+   "text": "habits."
+  },
+  {
+   "start": 394.7,
+   "end": 399.36,
+   "text": "But other people do have difficulty getting sleep, and sometimes just even tackling that"
+  },
+  {
+   "start": 399.36,
+   "end": 401.68,
+   "text": "issue can actually make other problems better."
+  },
+  {
+   "start": 401.68,
+   "end": 406.36,
+   "text": "So when we talk about ritual, are we talking about, let's say, I'll just pick a time."
+  },
+  {
+   "start": 406.36,
+   "end": 409.64,
+   "text": "Ten o'clock at night is the time that I go to sleep every night, and eight o'clock in"
+  },
+  {
+   "start": 409.64,
+   "end": 414.46,
+   "text": "the morning is when I get up in the morning, whatever amount of time that you sleep between."
+  },
+  {
+   "start": 414.46,
+   "end": 418.56,
+   "text": "And if that kind of a ritual, then my body gets used to it, and it creates the time"
+  },
+  {
+   "start": 418.56,
+   "end": 422.16,
+   "text": "clock, and if I do that in and of itself, that could help tremendously."
+  },
+  {
+   "start": 422.16,
+   "end": 423.96,
+   "text": "I think so, and it's even more than that."
+  },
+  {
+   "start": 423.96,
+   "end": 425.84,
+   "text": "It's not just at eight o'clock I'm going to go to sleep."
+  },
+  {
+   "start": 425.84,
+   "end": 430.08,
+   "text": "I think if eight o'clock as you go to bedtime, then it's seven o'clock you need"
+  },
+  {
+   "start": 430.08,
+   "end": 431.56,
+   "text": "to start unwinding."
+  },
+  {
+   "start": 431.56,
+   "end": 435.32,
+   "text": "I don't think watching a horror film between six and eight o'clock just before you go"
+  },
+  {
+   "start": 435.32,
+   "end": 436.62,
+   "text": "to bed is a good idea."
+  },
+  {
+   "start": 436.62,
+   "end": 440.68,
+   "text": "You start just going through a process where you sort of relax, whatever it is, you"
+  },
+  {
+   "start": 440.68,
+   "end": 444.64,
+   "text": "choose your activity, and it's a slow process over maybe an hour or so where you"
+  },
+  {
+   "start": 444.64,
+   "end": 447.76,
+   "text": "get to that point so that when you do go to sleep, you're calm and relaxed, and"
+  },
+  {
+   "start": 447.76,
+   "end": 449.36,
+   "text": "you can get to sleep quickly and easily."
+  },
+  {
+   "start": 449.36,
+   "end": 454.8,
+   "text": "Now, one of the things that is so obvious with people that when we approach this"
+  },
+  {
+   "start": 454.8,
+   "end": 459.44,
+   "text": "in the moment, that people, they hear it, they know what the problems are, they know"
+  },
+  {
+   "start": 459.44,
+   "end": 463.04,
+   "text": "what the end result is, they know what the ramifications are, but it's all about"
+  },
+  {
+   "start": 463.04,
+   "end": 465.36,
+   "text": "losing weight, and people just won't do it."
+  },
+  {
+   "start": 465.36,
+   "end": 472.43,
+   "text": "Well, that issue of getting out there, doing some exercise, obviously weight has a"
+  },
+  {
+   "start": 472.43,
+   "end": 478.83,
+   "text": "lot more ramifications, and certainly if you imagine carrying around a brick in"
+  },
+  {
+   "start": 478.83,
+   "end": 481.55,
+   "text": "your shirt all day long, you'd think that by the end of the day you might"
+  },
+  {
+   "start": 481.55,
+   "end": 485.87,
+   "text": "have some back pain, and so we presume that patients who are carrying a little"
+  },
+  {
+   "start": 485.95,
+   "end": 490.19,
+   "text": "extra weight are probably putting some more stress on their back, but the fact is"
+  },
+  {
+   "start": 490.19,
+   "end": 493.47,
+   "text": "we don't have any really hard data to make that statement."
+  },
+  {
+   "start": 493.47,
+   "end": 497.71,
+   "text": "We don't know for sure that somebody who's heavier than somebody else will"
+  },
+  {
+   "start": 497.71,
+   "end": 502.19,
+   "text": "necessarily have a higher chance of having a back pain at the soda issue."
+  },
+  {
+   "start": 502.19,
+   "end": 505.31,
+   "text": "That doesn't mean that it's not good for you, and we certainly like our"
+  },
+  {
+   "start": 505.31,
+   "end": 507.07,
+   "text": "patients to be slimmer than heavier."
+  },
+  {
+   "start": 507.07,
+   "end": 510.11,
+   "text": "You know, and I see this constantly, and I'm one of those people that will fall"
+  },
+  {
+   "start": 510.11,
+   "end": 514.51,
+   "text": "in this particular category, that if my back starts to go out, one of my legs"
+  },
+  {
+   "start": 514.51,
+   "end": 518.03,
+   "text": "shrinks a little bit, and I get one foot that's longer than the other."
+  },
+  {
+   "start": 518.03,
+   "end": 522.91,
+   "text": "Well, believe it or not, most of us have one leg that's longer or shorter than"
+  },
+  {
+   "start": 522.91,
+   "end": 526.27,
+   "text": "the other, and for most people it's not an issue."
+  },
+  {
+   "start": 526.27,
+   "end": 531.15,
+   "text": "When it gets more than an inch or so in discrepancy, that's when we become more"
+  },
+  {
+   "start": 531.15,
+   "end": 534.75,
+   "text": "concerned about it, but if you see a podiatrist or your local orthopedic"
+  },
+  {
+   "start": 534.75,
+   "end": 537.87,
+   "text": "surgeon or even your primary care physician, they can test you for it."
+  },
+  {
+   "start": 537.87,
+   "end": 540.35,
+   "text": "It takes about two minutes, and they can give you a little shoe lift if"
+  },
+  {
+   "start": 540.35,
+   "end": 545.07,
+   "text": "that's necessary, or even less invasive or more easy to use, it's just"
+  },
+  {
+   "start": 545.07,
+   "end": 549.07,
+   "text": "something inside the shoe like a little felt pad that can raise your heel up."
+  },
+  {
+   "start": 549.07,
+   "end": 551.87,
+   "text": "Effectively, you can buy those at most markets, can't you?"
+  },
+  {
+   "start": 551.87,
+   "end": 552.43,
+   "text": "That's right."
+  },
+  {
+   "start": 552.43,
+   "end": 552.91,
+   "text": "Okay."
+  },
+  {
+   "start": 552.91,
+   "end": 555.07,
+   "text": "Now, here comes the big one for a lot of people."
+  },
+  {
+   "start": 555.07,
+   "end": 556.67,
+   "text": "It's called stop smoking."
+  },
+  {
+   "start": 556.67,
+   "end": 559.39,
+   "text": "There are people, you know, they're not getting the message."
+  },
+  {
+   "start": 559.39,
+   "end": 562.27,
+   "text": "No matter what you do, no matter what kind of belongings you show them,"
+  },
+  {
+   "start": 562.27,
+   "end": 563.87,
+   "text": "they're still smoking."
+  },
+  {
+   "start": 564.51,
+   "end": 566.91,
+   "text": "The price of cigarettes is skyrocketed."
+  },
+  {
+   "start": 566.91,
+   "end": 570.59,
+   "text": "They're limited to where you can go smoke, but they're still doing it."
+  },
+  {
+   "start": 570.59,
+   "end": 573.87,
+   "text": "You bet, and this is something that I talk about a lot in the book, and most people"
+  },
+  {
+   "start": 573.87,
+   "end": 578.11,
+   "text": "don't realize that among all the other things that smoking has an effect on,"
+  },
+  {
+   "start": 578.11,
+   "end": 582.75,
+   "text": "whether it's the skin, the lungs, your general health, your immune system,"
+  },
+  {
+   "start": 582.75,
+   "end": 586.99,
+   "text": "but believe it or not, it also affects the discs in your back, and specifically"
+  },
+  {
+   "start": 586.99,
+   "end": 590.35,
+   "text": "the lumbar discs, and it has been shown that smoking causes not only"
+  },
+  {
+   "start": 590.35,
+   "end": 594.67,
+   "text": "premature disc degeneration, but people who smoke have higher chance of"
+  },
+  {
+   "start": 594.67,
+   "end": 596.67,
+   "text": "having back problems and back pain."
+  },
+  {
+   "start": 596.67,
+   "end": 599.23,
+   "text": "So one of the things we like to work on is smoking cessation,"
+  },
+  {
+   "start": 599.23,
+   "end": 600.75,
+   "text": "which is really, really important."
+  },
+  {
+   "start": 600.75,
+   "end": 605.23,
+   "text": "Well, I think that the patches now, you know, the 100 years when I quit smoking,"
+  },
+  {
+   "start": 605.23,
+   "end": 609.71,
+   "text": "the patches worked for me, and it was one of those areas where what it did,"
+  },
+  {
+   "start": 609.71,
+   "end": 615.39,
+   "text": "it took away that desire, that need to have a cigarette right now,"
+  },
+  {
+   "start": 615.39,
+   "end": 619.31,
+   "text": "and as the time went by, it was fine, and then it was completely off of them."
+  },
+  {
+   "start": 619.31,
+   "end": 622.11,
+   "text": "But, you know, to this day, and it's been since 19,"
+  },
+  {
+   "start": 622.11,
+   "end": 626.51,
+   "text": "probably what, 1991 when I quit smoking, I can still feel one in my hand."
+  },
+  {
+   "start": 626.51,
+   "end": 629.07,
+   "text": "Well, congratulations that you stopped smoking. I think it's great,"
+  },
+  {
+   "start": 629.07,
+   "end": 631.95,
+   "text": "and I tell my patients it's never too late to stop,"
+  },
+  {
+   "start": 631.95,
+   "end": 636.35,
+   "text": "and I think it's great that you did, and I hope that people get the message"
+  },
+  {
+   "start": 636.35,
+   "end": 639.47,
+   "text": "that smoking isn't very good for them."
+  },
+  {
+   "start": 639.47,
+   "end": 642.35,
+   "text": "And by the way, by the way, you know, you can stop smoking,"
+  },
+  {
+   "start": 642.35,
+   "end": 644.59,
+   "text": "and you can still get cancer, too."
+  },
+  {
+   "start": 644.59,
+   "end": 645.71,
+   "text": "That's right."
+  },
+  {
+   "start": 645.71,
+   "end": 648.27,
+   "text": "So there's that period of time afterwards, you know,"
+  },
+  {
+   "start": 648.27,
+   "end": 651.55,
+   "text": "and that's what I have to sit back and look at,"
+  },
+  {
+   "start": 651.55,
+   "end": 655.95,
+   "text": "and I was one of those people at the same time that did not, you know,"
+  },
+  {
+   "start": 655.95,
+   "end": 659.07,
+   "text": "there's nothing you could have said to me at the time I smoked for 35 years"
+  },
+  {
+   "start": 659.07,
+   "end": 663.07,
+   "text": "to quit smoking until the one day I decided that's what I wanted to do."
+  },
+  {
+   "start": 663.07,
+   "end": 665.71,
+   "text": "But you can see, again, you can see what it does to your lungs,"
+  },
+  {
+   "start": 665.71,
+   "end": 668.51,
+   "text": "you can see the statistic, you can see people dying of cancer,"
+  },
+  {
+   "start": 668.51,
+   "end": 671.63,
+   "text": "but if you get somebody, and it's such a horrible addiction,"
+  },
+  {
+   "start": 671.63,
+   "end": 674.83,
+   "text": "and we're talking addiction, it's very hard to quit."
+  },
+  {
+   "start": 674.83,
+   "end": 677.55,
+   "text": "You bet, and also the other issue is secondhand smoke."
+  },
+  {
+   "start": 677.55,
+   "end": 679.31,
+   "text": "If you have somebody else in the house who's smoking,"
+  },
+  {
+   "start": 679.31,
+   "end": 682.35,
+   "text": "or someone else who you're breathing and smoking from,"
+  },
+  {
+   "start": 682.35,
+   "end": 685.31,
+   "text": "it's as bad, if not worse, than smoking yourself."
+  },
+  {
+   "start": 685.31,
+   "end": 688.19,
+   "text": "Okay, now you also mentioned a couple of other options,"
+  },
+  {
+   "start": 688.19,
+   "end": 691.63,
+   "text": "which would be hypnosis or maybe some acupuncture."
+  },
+  {
+   "start": 691.63,
+   "end": 693.55,
+   "text": "I think that there's plenty of options."
+  },
+  {
+   "start": 693.55,
+   "end": 694.43,
+   "text": "Those are just a few."
+  },
+  {
+   "start": 694.43,
+   "end": 696.35,
+   "text": "I think anything that gets you moving,"
+  },
+  {
+   "start": 696.35,
+   "end": 698.83,
+   "text": "gets you mobilized, gets you stretched out,"
+  },
+  {
+   "start": 698.83,
+   "end": 701.71,
+   "text": "gets you feeling stronger and more secure and more confident about,"
+  },
+  {
+   "start": 701.71,
+   "end": 706.75,
+   "text": "whether it's aqua therapy or yoga, seeing a chiropractor."
+  },
+  {
+   "start": 706.75,
+   "end": 708.27,
+   "text": "I'm one orthopedic spinal surgeon"
+  },
+  {
+   "start": 708.27,
+   "end": 710.03,
+   "text": "who thinks chiropractors are great."
+  },
+  {
+   "start": 710.91,
+   "end": 713.15,
+   "text": "Anything that can get you out there and get you going"
+  },
+  {
+   "start": 713.15,
+   "end": 715.31,
+   "text": "is what I recommend, and there's so many options"
+  },
+  {
+   "start": 715.31,
+   "end": 717.95,
+   "text": "that I rarely have patients who end up"
+  },
+  {
+   "start": 717.95,
+   "end": 718.91,
+   "text": "going through all the options."
+  },
+  {
+   "start": 718.91,
+   "end": 720.91,
+   "text": "They try a couple, and they're already feeling better,"
+  },
+  {
+   "start": 720.91,
+   "end": 722.83,
+   "text": "and I go through them in detail in the book,"
+  },
+  {
+   "start": 722.83,
+   "end": 725.15,
+   "text": "and I think that there's so many options out there"
+  },
+  {
+   "start": 725.15,
+   "end": 726.75,
+   "text": "that somebody would be hard-pressed"
+  },
+  {
+   "start": 726.75,
+   "end": 728.67,
+   "text": "not to be able to try a couple and not feel better."
+  },
+  {
+   "start": 728.67,
+   "end": 730.03,
+   "text": "Wonderful. Nathaniel, we're going to go to break."
+  },
+  {
+   "start": 730.03,
+   "end": 731.63,
+   "text": "We'll be right back, so please stay with us."
+  },
+  {
+   "start": 731.63,
+   "end": 733.23,
+   "text": "Our guest, Dr. Nathaniel Tyndall."
+  },
+  {
+   "start": 733.23,
+   "end": 735.07,
+   "text": "His book is, I've Got Your Back."
+  },
+  {
+   "start": 735.15,
+   "end": 738.59,
+   "text": "The Truth About Spine Surgery Straight From a Surgeon,"
+  },
+  {
+   "start": 738.59,
+   "end": 739.63,
+   "text": "and I'm Michael Dresser."
+  },
+  {
+   "start": 739.63,
+   "end": 742.59,
+   "text": "You are listening to the Lifestyle Talk radio network."
+  },
+  {
+   "start": 742.59,
+   "end": 746.91,
+   "text": "We'll be back right after this."
+  },
+  {
+   "start": 748.43,
+   "end": 749.55,
+   "text": "The book is, I've Got Your Back."
+  },
+  {
+   "start": 749.55,
+   "end": 751.15,
+   "text": "The Truth About Spine Surgery"
+  },
+  {
+   "start": 751.15,
+   "end": 752.19,
+   "text": "Straight From a Surgeon."
+  },
+  {
+   "start": 752.19,
+   "end": 754.35,
+   "text": "Our guest, Dr. Nathan Tyndall."
+  },
+  {
+   "start": 754.35,
+   "end": 756.27,
+   "text": "Nathan, Nathaniel, Nathaniel, Nathaniel,"
+  },
+  {
+   "start": 756.27,
+   "end": 757.39,
+   "text": "let me ask you this question."
+  },
+  {
+   "start": 757.39,
+   "end": 759.63,
+   "text": "Do you have a website we can find you at?"
+  },
+  {
+   "start": 759.63,
+   "end": 764.17,
+   "text": "Yes, centerforspinaldisorders.com."
+  },
+  {
+   "start": 764.17,
+   "end": 768.41,
+   "text": "Okay, it's the New York Center for SpinalDisorders.com."
+  },
+  {
+   "start": 768.41,
+   "end": 771.05,
+   "text": "Or NY Center for SpinalDisorders.com, either one."
+  },
+  {
+   "start": 771.05,
+   "end": 772.01,
+   "text": "Great."
+  },
+  {
+   "start": 772.01,
+   "end": 773.45,
+   "text": "Let me ask you this question."
+  },
+  {
+   "start": 773.45,
+   "end": 775.45,
+   "text": "What was it that finally triggered you to say,"
+  },
+  {
+   "start": 775.45,
+   "end": 777.53,
+   "text": "I've got to put this information to pen"
+  },
+  {
+   "start": 777.53,
+   "end": 779.53,
+   "text": "and people need to know this information?"
+  },
+  {
+   "start": 779.53,
+   "end": 783.58,
+   "text": "Great question."
+  },
+  {
+   "start": 783.58,
+   "end": 784.7,
+   "text": "As the director of spinal surgery"
+  },
+  {
+   "start": 784.7,
+   "end": 786.3,
+   "text": "at Montefiore Medical Center,"
+  },
+  {
+   "start": 786.3,
+   "end": 787.58,
+   "text": "which is a huge medical center,"
+  },
+  {
+   "start": 788.14,
+   "end": 789.82,
+   "text": "and it's during that time that I became known"
+  },
+  {
+   "start": 789.82,
+   "end": 792.22,
+   "text": "in the New York City area for problem backs."
+  },
+  {
+   "start": 792.22,
+   "end": 794.06,
+   "text": "In other words, backs that had surgery"
+  },
+  {
+   "start": 794.06,
+   "end": 796.62,
+   "text": "or patients with back problems that had surgery"
+  },
+  {
+   "start": 796.62,
+   "end": 798.22,
+   "text": "that didn't go as planned."
+  },
+  {
+   "start": 798.22,
+   "end": 801.9,
+   "text": "And what astounded me was the number of patients"
+  },
+  {
+   "start": 801.9,
+   "end": 805.1,
+   "text": "who had surgery who were doing so poorly."
+  },
+  {
+   "start": 805.1,
+   "end": 808.14,
+   "text": "And I started to analyze these patients"
+  },
+  {
+   "start": 808.14,
+   "end": 809.34,
+   "text": "and look at them clearly."
+  },
+  {
+   "start": 809.34,
+   "end": 814.22,
+   "text": "And what I saw was that there were a clear pattern"
+  },
+  {
+   "start": 814.22,
+   "end": 816.86,
+   "text": "of not only patients but problems"
+  },
+  {
+   "start": 816.86,
+   "end": 819.74,
+   "text": "that went down this road of making the mistake"
+  },
+  {
+   "start": 819.74,
+   "end": 822.62,
+   "text": "of having surgery for reasons"
+  },
+  {
+   "start": 822.62,
+   "end": 825.26,
+   "text": "that we're not so sure can get better with surgery."
+  },
+  {
+   "start": 825.26,
+   "end": 826.54,
+   "text": "And that's why I put the book together"
+  },
+  {
+   "start": 826.54,
+   "end": 828.06,
+   "text": "for patients who are suffering,"
+  },
+  {
+   "start": 828.06,
+   "end": 828.7,
+   "text": "who are wondering,"
+  },
+  {
+   "start": 828.7,
+   "end": 830.62,
+   "text": "hey, is that quick fix for me?"
+  },
+  {
+   "start": 830.62,
+   "end": 833.1,
+   "text": "Should I have my surgery and will it make me better?"
+  },
+  {
+   "start": 833.1,
+   "end": 835.5,
+   "text": "And I would tell anybody who has back pain"
+  },
+  {
+   "start": 835.5,
+   "end": 837.58,
+   "text": "or anybody who's suffering with back problems,"
+  },
+  {
+   "start": 837.58,
+   "end": 840.06,
+   "text": "who's even remotely thinking of doing something about it"
+  },
+  {
+   "start": 840.06,
+   "end": 841.02,
+   "text": "to read this book."
+  },
+  {
+   "start": 841.02,
+   "end": 843.02,
+   "text": "It's a three hour consultation"
+  },
+  {
+   "start": 843.02,
+   "end": 846.14,
+   "text": "with your very own spine surgeon."
+  },
+  {
+   "start": 846.14,
+   "end": 847.5,
+   "text": "I don't think any spine surgeon"
+  },
+  {
+   "start": 847.5,
+   "end": 848.62,
+   "text": "is going to give you three hours"
+  },
+  {
+   "start": 848.62,
+   "end": 850.06,
+   "text": "no matter how much you pay them."
+  },
+  {
+   "start": 850.06,
+   "end": 852.22,
+   "text": "And you read this book cover to cover"
+  },
+  {
+   "start": 852.22,
+   "end": 854.46,
+   "text": "and you will know everything there is about back problems,"
+  },
+  {
+   "start": 854.46,
+   "end": 855.74,
+   "text": "back treatments, back options,"
+  },
+  {
+   "start": 856.3,
+   "end": 857.5,
+   "text": "what works and what doesn't work."
+  },
+  {
+   "start": 857.5,
+   "end": 859.1,
+   "text": "And you will walk away with a good understanding"
+  },
+  {
+   "start": 859.1,
+   "end": 860.86,
+   "text": "of whether your particular problem"
+  },
+  {
+   "start": 860.86,
+   "end": 862.06,
+   "text": "may or may not respond"
+  },
+  {
+   "start": 862.06,
+   "end": 864.62,
+   "text": "to which kind of solution you're looking for."
+  },
+  {
+   "start": 864.62,
+   "end": 866.06,
+   "text": "I've got the book in my hand"
+  },
+  {
+   "start": 866.06,
+   "end": 869.02,
+   "text": "and what you're saying is what I'm seeing in the book."
+  },
+  {
+   "start": 869.02,
+   "end": 869.9,
+   "text": "Let me ask you this."
+  },
+  {
+   "start": 871.74,
+   "end": 873.02,
+   "text": "I've got one of those backs"
+  },
+  {
+   "start": 873.02,
+   "end": 874.54,
+   "text": "that if I'm not very careful,"
+  },
+  {
+   "start": 874.54,
+   "end": 875.58,
+   "text": "it'll go out on me."
+  },
+  {
+   "start": 875.58,
+   "end": 877.5,
+   "text": "And I'm constantly moving."
+  },
+  {
+   "start": 877.5,
+   "end": 878.86,
+   "text": "I walk a lot."
+  },
+  {
+   "start": 878.86,
+   "end": 879.98,
+   "text": "I exercise a lot."
+  },
+  {
+   "start": 879.98,
+   "end": 881.66,
+   "text": "I'm a body builder and yada yada,"
+  },
+  {
+   "start": 881.66,
+   "end": 882.7,
+   "text": "the list goes on."
+  },
+  {
+   "start": 882.7,
+   "end": 884.38,
+   "text": "And I'm in my middle 60s."
+  },
+  {
+   "start": 884.38,
+   "end": 886.46,
+   "text": "Now, one of the things that I have found"
+  },
+  {
+   "start": 886.46,
+   "end": 887.66,
+   "text": "that works for me,"
+  },
+  {
+   "start": 887.66,
+   "end": 888.62,
+   "text": "and let me know if you think"
+  },
+  {
+   "start": 888.62,
+   "end": 889.98,
+   "text": "that this will work or not,"
+  },
+  {
+   "start": 889.98,
+   "end": 892.78,
+   "text": "is that when my back starts to tighten up,"
+  },
+  {
+   "start": 892.78,
+   "end": 895.1,
+   "text": "I have one of those genie massagers,"
+  },
+  {
+   "start": 895.1,
+   "end": 897.42,
+   "text": "you know, those two hand massagers."
+  },
+  {
+   "start": 897.42,
+   "end": 898.38,
+   "text": "And I use that"
+  },
+  {
+   "start": 898.38,
+   "end": 899.98,
+   "text": "and it seems to loosen the muscles up"
+  },
+  {
+   "start": 899.98,
+   "end": 901.66,
+   "text": "and it works and put a little ice on it"
+  },
+  {
+   "start": 901.66,
+   "end": 902.7,
+   "text": "and I'm ready to rock."
+  },
+  {
+   "start": 903.26,
+   "end": 907.87,
+   "text": "Everybody is different."
+  },
+  {
+   "start": 907.87,
+   "end": 910.51,
+   "text": "Everybody has a unique solution to their problem."
+  },
+  {
+   "start": 910.51,
+   "end": 911.39,
+   "text": "And the good news is"
+  },
+  {
+   "start": 911.39,
+   "end": 913.79,
+   "text": "you found your solution to your problem."
+  },
+  {
+   "start": 913.79,
+   "end": 915.95,
+   "text": "And that's part of what I feel my job is"
+  },
+  {
+   "start": 916.03,
+   "end": 918.19,
+   "text": "as a physician with my patients"
+  },
+  {
+   "start": 918.19,
+   "end": 919.79,
+   "text": "is to find out what works for them."
+  },
+  {
+   "start": 919.79,
+   "end": 921.39,
+   "text": "What works for one person"
+  },
+  {
+   "start": 921.39,
+   "end": 923.15,
+   "text": "is not always what works for somebody else."
+  },
+  {
+   "start": 923.15,
+   "end": 925.39,
+   "text": "And finding that match is the crucial,"
+  },
+  {
+   "start": 926.59,
+   "end": 929.55,
+   "text": "you know, that's the most important thing"
+  },
+  {
+   "start": 929.55,
+   "end": 930.83,
+   "text": "for me to do for a patient."
+  },
+  {
+   "start": 930.83,
+   "end": 932.35,
+   "text": "How critical is ice?"
+  },
+  {
+   "start": 932.35,
+   "end": 933.15,
+   "text": "You know, I keep hearing"
+  },
+  {
+   "start": 933.15,
+   "end": 934.19,
+   "text": "ice, ice, ice, ice, ice."
+  },
+  {
+   "start": 934.19,
+   "end": 935.79,
+   "text": "And if you get your back too hot,"
+  },
+  {
+   "start": 935.79,
+   "end": 937.47,
+   "text": "people have gotten into hot showers"
+  },
+  {
+   "start": 937.47,
+   "end": 939.31,
+   "text": "and it's just made it disastrous."
+  },
+  {
+   "start": 939.31,
+   "end": 940.19,
+   "text": "Well, I think, you know,"
+  },
+  {
+   "start": 940.19,
+   "end": 941.71,
+   "text": "people try ice and they try heat."
+  },
+  {
+   "start": 941.71,
+   "end": 942.99,
+   "text": "And sometimes the combination"
+  },
+  {
+   "start": 942.99,
+   "end": 943.95,
+   "text": "of the two works well."
+  },
+  {
+   "start": 943.95,
+   "end": 944.91,
+   "text": "And I would say,"
+  },
+  {
+   "start": 944.91,
+   "end": 946.59,
+   "text": "try both of them, but avoid the extremes."
+  },
+  {
+   "start": 946.59,
+   "end": 948.03,
+   "text": "I've seen patients who have fallen asleep"
+  },
+  {
+   "start": 948.03,
+   "end": 949.31,
+   "text": "with hot packs on their back"
+  },
+  {
+   "start": 949.31,
+   "end": 950.99,
+   "text": "and ended up with skin problems"
+  },
+  {
+   "start": 950.99,
+   "end": 951.79,
+   "text": "because of burning."
+  },
+  {
+   "start": 951.79,
+   "end": 953.15,
+   "text": "So you got to be cautious."
+  },
+  {
+   "start": 953.15,
+   "end": 954.11,
+   "text": "Ice can also burn."
+  },
+  {
+   "start": 954.11,
+   "end": 956.59,
+   "text": "So but there's no harm in trying it"
+  },
+  {
+   "start": 956.59,
+   "end": 958.35,
+   "text": "and certainly see if it helps."
+  },
+  {
+   "start": 958.35,
+   "end": 959.55,
+   "text": "And I think you've come on"
+  },
+  {
+   "start": 959.55,
+   "end": 960.91,
+   "text": "to something that works well for you."
+  },
+  {
+   "start": 960.91,
+   "end": 962.11,
+   "text": "Nathaniel, I think it would be"
+  },
+  {
+   "start": 962.11,
+   "end": 963.23,
+   "text": "an absolutely great idea"
+  },
+  {
+   "start": 963.23,
+   "end": 963.79,
+   "text": "if you can get this"
+  },
+  {
+   "start": 963.79,
+   "end": 965.79,
+   "text": "into the pediatric section"
+  },
+  {
+   "start": 965.79,
+   "end": 967.55,
+   "text": "of every hospital and everybody"
+  },
+  {
+   "start": 967.55,
+   "end": 968.51,
+   "text": "doing pediatrics."
+  },
+  {
+   "start": 968.51,
+   "end": 970.03,
+   "text": "Because if you start young"
+  },
+  {
+   "start": 970.03,
+   "end": 971.39,
+   "text": "and if you follow the process,"
+  },
+  {
+   "start": 971.39,
+   "end": 972.99,
+   "text": "the roadmap that you put out here,"
+  },
+  {
+   "start": 973.79,
+   "end": 975.31,
+   "text": "it could avoid a tremendous amount"
+  },
+  {
+   "start": 975.31,
+   "end": 976.43,
+   "text": "of trouble be proactive"
+  },
+  {
+   "start": 976.43,
+   "end": 977.71,
+   "text": "instead of reactive."
+  },
+  {
+   "start": 977.71,
+   "end": 978.75,
+   "text": "That's a great idea."
+  },
+  {
+   "start": 978.75,
+   "end": 980.99,
+   "text": "Yeah, it's time to do so again."
+  },
+  {
+   "start": 980.99,
+   "end": 982.91,
+   "text": "Again, please your website."
+  },
+  {
+   "start": 982.91,
+   "end": 986.75,
+   "text": "It's www.nycenterforspinaldisorders"
+  },
+  {
+   "start": 986.75,
+   "end": 988.27,
+   "text": "or New York Center for Spinal Disorders."
+  },
+  {
+   "start": 988.27,
+   "end": 991.23,
+   "text": "www.nycenterforspinaldisorders.com"
+  },
+  {
+   "start": 991.23,
+   "end": 992.99,
+   "text": "Okay, we've got about a minute to go."
+  },
+  {
+   "start": 992.99,
+   "end": 993.71,
+   "text": "Let me ask you this."
+  },
+  {
+   "start": 993.71,
+   "end": 995.07,
+   "text": "Is there a question I didn't ask you"
+  },
+  {
+   "start": 995.07,
+   "end": 995.55,
+   "text": "that I should have"
+  },
+  {
+   "start": 995.55,
+   "end": 996.99,
+   "text": "that would have brought information up"
+  },
+  {
+   "start": 996.99,
+   "end": 997.87,
+   "text": "that we need to hear?"
+  },
+  {
+   "start": 997.87,
+   "end": 999.79,
+   "text": "I want to make sure we cover our bases"
+  },
+  {
+   "start": 999.79,
+   "end": 1001.63,
+   "text": "and we've covered everything."
+  },
+  {
+   "start": 1001.63,
+   "end": 1002.91,
+   "text": "Is there a question I forgot to ask?"
+  },
+  {
+   "start": 1003.47,
+   "end": 1004.67,
+   "text": "No, I think we've really covered"
+  },
+  {
+   "start": 1004.67,
+   "end": 1006.11,
+   "text": "a lot of stuff."
+  },
+  {
+   "start": 1006.11,
+   "end": 1007.87,
+   "text": "One of the reasons I wrote the book"
+  },
+  {
+   "start": 1007.87,
+   "end": 1010.51,
+   "text": "was to have patients"
+  },
+  {
+   "start": 1010.51,
+   "end": 1011.87,
+   "text": "really approach their doctor"
+  },
+  {
+   "start": 1011.87,
+   "end": 1012.59,
+   "text": "not as somebody"
+  },
+  {
+   "start": 1012.59,
+   "end": 1014.27,
+   "text": "who's going to provide that quick fix"
+  },
+  {
+   "start": 1014.27,
+   "end": 1015.31,
+   "text": "but somebody who's going to provide"
+  },
+  {
+   "start": 1015.31,
+   "end": 1015.95,
+   "text": "a partnership"
+  },
+  {
+   "start": 1015.95,
+   "end": 1017.31,
+   "text": "and that's the kind of doctor"
+  },
+  {
+   "start": 1017.31,
+   "end": 1018.27,
+   "text": "that you want to look for"
+  },
+  {
+   "start": 1018.27,
+   "end": 1019.39,
+   "text": "if you've got a serious back problem."
+  },
+  {
+   "start": 1019.39,
+   "end": 1020.43,
+   "text": "You want somebody who's going to work"
+  },
+  {
+   "start": 1020.43,
+   "end": 1021.15,
+   "text": "with you"
+  },
+  {
+   "start": 1021.15,
+   "end": 1022.27,
+   "text": "and not just is going to provide"
+  },
+  {
+   "start": 1022.27,
+   "end": 1023.07,
+   "text": "that quick solution"
+  },
+  {
+   "start": 1023.07,
+   "end": 1023.79,
+   "text": "because oftentimes"
+  },
+  {
+   "start": 1023.79,
+   "end": 1025.07,
+   "text": "it doesn't work out that way."
+  },
+  {
+   "start": 1025.07,
+   "end": 1026.51,
+   "text": "And where can we buy the book at?"
+  },
+  {
+   "start": 1026.51,
+   "end": 1027.39,
+   "text": "You can buy it online"
+  },
+  {
+   "start": 1027.39,
+   "end": 1029.31,
+   "text": "at amazon.com, Walmart."
+  },
+  {
+   "start": 1029.31,
+   "end": 1030.83,
+   "text": "You can get it in your favorite bookstore."
+  },
+  {
+   "start": 1030.83,
+   "end": 1031.55,
+   "text": "They can order it."
+  },
+  {
+   "start": 1031.55,
+   "end": 1032.75,
+   "text": "It's available everywhere."
+  },
+  {
+   "start": 1032.75,
+   "end": 1033.15,
+   "text": "Wonderful."
+  },
+  {
+   "start": 1033.15,
+   "end": 1034.35,
+   "text": "Hey, Nathaniel, thank you so much"
+  },
+  {
+   "start": 1034.35,
+   "end": 1034.91,
+   "text": "for joining us."
+  },
+  {
+   "start": 1034.91,
+   "end": 1035.79,
+   "text": "I've appreciated it"
+  },
+  {
+   "start": 1035.79,
+   "end": 1037.31,
+   "text": "and I'm going to go ice up"
+  },
+  {
+   "start": 1037.31,
+   "end": 1038.59,
+   "text": "as soon as the show's over."
+  },
+  {
+   "start": 1038.59,
+   "end": 1039.63,
+   "text": "Thank you very much."
+  },
+  {
+   "start": 1039.63,
+   "end": 1040.51,
+   "text": "Thank you."
+  },
+  {
+   "start": 1040.51,
+   "end": 1041.31,
+   "text": "I'm Michael Dresser."
+  },
+  {
+   "start": 1041.31,
+   "end": 1043.31,
+   "text": "You're listening to the Lifestyle Talk."
+  }
+ ]
+}

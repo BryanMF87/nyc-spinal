@@ -1,10 +1,3 @@
-Traceback (most recent call last):
-  File "/home/runner/work/nyc-spinal/nyc-spinal/transcription/transcribe.py", line 8, in <module>
-    from faster_whisper import WhisperModel
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/faster_whisper/__init__.py", line 2, in <module>
-    from faster_whisper.transcribe import BatchedInferencePipeline, WhisperModel
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/faster_whisper/transcribe.py", line 22, in <module>
-    from faster_whisper.utils import download_model, format_timestamp, get_end, get_logger
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/faster_whisper/utils.py", line 8, in <module>
-    import requests
-ModuleNotFoundError: No module named 'requests'
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-17 12:33:55.590443596 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+owners-manual medium.en: 14.9 min of audio in 8.0 min, 218 segments
