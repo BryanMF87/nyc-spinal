@@ -32,6 +32,12 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 
 ## P2: Code health and maintainability
 
+- [ ] **Storyblok content model audit and clean-up.** Plan and findings in docs/STORYBLOK_CONTENT_AUDIT.md:
+  - replace the general Section block (`section_wrapper`, 27 uses on 19 pages) with purpose-built section blocks that look identical, then retire it
+  - delete the 32 unused components (and their dead React code)
+  - put every block in a folder that scopes where editors can add it
+  - 5 questions to settle first
+
 - [x] **Images served at full upload size.** Done in the Next.js migration (Phase 3): `src/lib/sb-image.js` resizes Storyblok images through Storyblok's image service, with `srcset`/`sizes` and lazy loading. Home went from 9.2 MB of images to 586 KB, About from 4.9 MB to 531 KB. It also fixed `../images/` paths that broke on the new trailing-slash URLs (condition pages and All Procedures).
 - [ ] **`@storyblok/react` 5.4.4 → 5.4.23: tried and rolled back (2026-12-16).** It fixes no audit finding (the 3 remaining all come from the `postcss` copy inside Next 15), and its newer `@storyblok/js` adds a moderate `css-what` chain through `@storyblok/richtext`, which this site doesn't use. Revisit with the SDK v8 / Next 16 upgrade.
 
