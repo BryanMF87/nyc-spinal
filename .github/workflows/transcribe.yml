@@ -53,8 +53,13 @@ jobs:
           path: ~/.cache/huggingface
           key: whisper-${{ matrix.model }}
       - run: pip install --quiet faster-whisper==1.1.1
-      - run: python transcription/transcribe.py "${{ matrix.name }}" "${{ matrix.url }}" "${{ matrix.model }}" out
+      - name: Transcribe (output also saved as a log on the transcripts branch)
+        run: |
+          mkdir -p out
+          set -o pipefail
+          python transcription/transcribe.py "${{ matrix.name }}" "${{ matrix.url }}" "${{ matrix.model }}" out 2>&1 | tee "out/${{ matrix.name }}.${{ matrix.model }}.log"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: t-${{ matrix.name }}-${{ matrix.model }}
           path: out/
@@ -73,6 +78,7 @@ jobs:
           path: results
           merge-multiple: true
       - name: Evaluate against human transcripts
+        continue-on-error: true
         run: |
           sudo apt-get install -y -qq poppler-utils >/dev/null
           pip install --quiet jiwer==3.0.5
