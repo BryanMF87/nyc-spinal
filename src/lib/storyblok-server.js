@@ -54,6 +54,13 @@ export function isValidEditorRequest(searchParams = {}) {
   );
 }
 
+// Static-export builds add one cache version per build to published requests.
+// Without it the request URL never changes, so Next.js can answer it from its
+// data cache (.next/cache) and a build ships content from an earlier build.
+// Storyblok redirects a newer-than-current cv to the latest published version.
+// Server mode doesn't use it: a long-running server would keep one cv forever.
+const EXPORT_CV = isExport ? Date.now() : undefined;
+
 /** Returns the story, or null when Storyblok answers 404. Other errors are thrown. */
 export const getStory = cache(async (slug, draft = false) => {
   const api = client(draft ? previewToken : publicToken);
@@ -61,7 +68,7 @@ export const getStory = cache(async (slug, draft = false) => {
     const { data } = await api.get(`cdn/stories/${slug}`, {
       version: draft ? "draft" : "published",
       resolve_relations: RELATIONS.join(","),
-      ...(draft && { cv: Date.now() }),
+      ...(draft ? { cv: Date.now() } : EXPORT_CV && { cv: EXPORT_CV }),
     });
     return data.story;
   } catch (error) {
@@ -76,6 +83,7 @@ export const getAllPages = cache(async () => {
   const links = await client(publicToken).getAll("cdn/links", {
     version: "published",
     include_dates: 1,
+    ...(EXPORT_CV && { cv: EXPORT_CV }),
   });
   return links
     .filter((link) => !link.is_folder && link.slug !== "global-settings")

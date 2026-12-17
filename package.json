@@ -17,6 +17,7 @@
     "dev": "next dev -p 3010 --experimental-https --experimental-https-key .certs/localhost-key.pem --experimental-https-cert .certs/localhost.pem",
     "build": "next build",
     "start": "next start",
+    "prebuild:export": "node scripts/clear-fetch-cache.mjs",
     "build:export": "cross-env BUILD_MODE=export next build",
     "test:export": "node scripts/smoke-test.mjs",
     "htaccess": "node scripts/generate-htaccess.mjs",
