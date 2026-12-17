@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from 'lucide-react';
 import { storyblokEditable, StoryblokComponent } from '@storyblok/react';
 import { PageTitleContext } from "./Heading";
+import { firstHeadingUid } from "@/lib/heading-level";
 
 const Hero = ({blok}) => {
 
@@ -76,7 +77,7 @@ const Hero = ({blok}) => {
       <div className="relative max-w-6xl mx-auto pt-12 px-4 pb-14 h-fit flex items-center">
         <div className="w-full md:w-2/3 space-y-6 md:space-y-8 py-8 md:py-0">
           <div className="theme-dark relative">
-            <PageTitleContext.Provider value={true}>
+            <PageTitleContext.Provider value={firstHeadingUid(blok.body)}>
               {blok.body?.map((nestedBlok) => (
                 <StoryblokComponent blok={nestedBlok} key={nestedBlok._uid} />
               ))}

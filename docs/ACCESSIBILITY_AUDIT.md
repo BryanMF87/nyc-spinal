@@ -31,6 +31,7 @@ Automated tools catch roughly a third of accessibility problems. This audit comb
   - Section titles (the Heading blok, plus the section-style headings of SectionCard, CTABanner and SubSection) sit at the section's level.
   - Card and accordion-item headings sit one level below their section's title, or at the same level when the section has none.
   - Content under a component's own heading (SubSection, AccordionCard) starts one level below it.
+- **Page title:** the first Heading blok in the hero (`hero`/`hero_banner`) is the page's `<h1>`, whatever its variant; any further heading in the hero is `<h2>`. **Variants only change how a heading looks, never its level.** (A render test covered every variant in every position.)
 - **Rich text:** the highest heading in each rich-text block lands at the current level, the rest keep their spacing, and none can become a second `<h1>`. An `rt-hN` class keeps the editor's chosen size.
 - **Checks:**
   - The smoke test fails unless every page has exactly one `<h1>` and no skipped levels.

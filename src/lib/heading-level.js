@@ -44,6 +44,22 @@ export function ContentBelow({ level, bloks, children }) {
   return <HeadingLevelContext.Provider value={levelsFor(level + 1, bloks)}>{children}</HeadingLevelContext.Provider>;
 }
 
+// _uid of the first Heading blok in a list of bloks (depth-first, in page
+// order), or null. The hero uses it to pick its page title.
+export function firstHeadingUid(bloks) {
+  let found = null;
+  const walk = (x) => {
+    if (found) return;
+    if (Array.isArray(x)) return x.forEach(walk);
+    if (x && typeof x === "object") {
+      if (x.component === "heading") { found = x._uid; return; }
+      Object.values(x).forEach(walk);
+    }
+  };
+  walk(bloks ?? []);
+  return found;
+}
+
 // True if a list of bloks contains a Heading blok anywhere (e.g. directly, or
 // inside a heading_section or a column layout).
 export function containsHeading(bloks) {

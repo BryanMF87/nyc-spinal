@@ -124,7 +124,7 @@ Documentation: https://www.storyblok.com/docs/guide/introduction
 4. Until it's registered, the editor shows a "No React component for …" notice in its place.
 
 ## Heading levels
-Never hard-code `<h2>`–`<h6>` in a blok. Levels are automatic (`src/lib/heading-level.js`), so pages always have one `<h1>` (the hero's title) and no skipped levels:
+Never hard-code `<h2>`–`<h6>` in a blok. Levels are automatic (`src/lib/heading-level.js`), so pages always have one `<h1>` and no skipped levels. The `<h1>` is the first Heading blok in the hero, whatever its variant; the Heading blok's variant only sets its size and style, never its level.
 - **A card or list item's heading:** `const H = useHeadingTag("item")`, then `<H className="…">`. With the Heading component: `<Heading … kind="item" />`.
 - **A section-style title:** `kind="title"`.
 - **A blok that draws a heading and then renders nested bloks:** wrap the nested bloks in `<ContentBelow level={…} bloks={body}>` (see `SubSection.jsx`).
