@@ -36,7 +36,7 @@ const CardTreatment = ({blok}) => {
                 </div>
 
                 <div
-                  className={`absolute inset-0 bg-gradient-to-br from-sky-600 to-[#003666] opacity-75 group-hover:opacity-85 transition-opacity duration-500`}
+                  className={`absolute inset-0 bg-gradient-to-br from-sky-600 to-[#003666] opacity-85 group-hover:opacity-90 transition-opacity duration-500`}
                 />
 
                 <div className="relative h-full z-20 p-6 flex flex-col justify-between">
