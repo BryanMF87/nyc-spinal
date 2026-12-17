@@ -1,4 +1,6 @@
+import { useEffect, useState } from "react";
 import Heading from "./Heading";
+import TranscriptToggle, { hasRichText } from "@/components/TranscriptToggle";
 import LinkBlok from "./LinkBlok";
 import { sbImage } from "@/lib/sb-image";
 
@@ -6,6 +8,16 @@ const MediaCard = ({ blok }) => {
   const { asset, heading, text, link } = blok;
 
   const isVideo = (filename = "") => /\.(mp4|webm|ogg)$/i.test(filename);
+
+  // Captions: WebVTT text from the `captions` field, served to the player as a
+  // same-origin blob URL (no extra file to upload or host).
+  const [captionsUrl, setCaptionsUrl] = useState(null);
+  useEffect(() => {
+    if (!blok.captions?.trim().startsWith("WEBVTT")) return;
+    const url = URL.createObjectURL(new Blob([blok.captions], { type: "text/vtt" }));
+    setCaptionsUrl(url);
+    return () => URL.revokeObjectURL(url);
+  }, [blok.captions]);
 
   const roundTop = asset?.filename ? "rounded-t-none" : "rounded-t-xl";
 
@@ -21,6 +33,7 @@ const MediaCard = ({ blok }) => {
               poster={asset.poster?.filename || undefined}
             >
               <source src={asset.filename} type="video/mp4" />
+              {captionsUrl && <track kind="captions" srcLang="en" label="English" src={captionsUrl} />}
               Your browser does not support video playback.
             </video>
           ) : (
@@ -45,6 +58,8 @@ const MediaCard = ({ blok }) => {
         )}
 
         {text && <p>{text}</p>}
+
+        {hasRichText(blok.transcript) && <TranscriptToggle doc={blok.transcript} />}
 
         {link?.[0] && <LinkBlok blok={link[0]} />}
       </div>

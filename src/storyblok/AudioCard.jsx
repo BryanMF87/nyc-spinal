@@ -1,6 +1,7 @@
 import { storyblokEditable } from "@storyblok/react";
 import { Icon } from "@iconify/react/dist/iconify.js";
 import { useHeadingTag } from "@/lib/heading-level";
+import TranscriptToggle, { hasRichText } from "@/components/TranscriptToggle";
 
 const AudioCard = ({ blok }) => {
   const H = useHeadingTag("item"); // level follows the page structure
@@ -36,7 +37,10 @@ const AudioCard = ({ blok }) => {
             </audio>
           )}
 
-          {blok.link && (
+          {/* Transcript text on the page when there is one; otherwise the original link */}
+          {hasRichText(blok.transcript) ? (
+            <TranscriptToggle doc={blok.transcript} pdfHref={transcriptHref || undefined} />
+          ) : blok.link && (
             <a
               href={transcriptHref}
               target={blok.link?.target || "_blank"}
