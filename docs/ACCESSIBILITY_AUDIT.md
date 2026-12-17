@@ -46,11 +46,15 @@ Automated tools catch roughly a third of accessibility problems. This audit comb
 ## Colour policy
 Contrast fixes may adjust **neutral greys** only. If a fix would touch a brand colour (`primary` `#003666`, `secondary` `#0062B1`, or the brand utilities in `globals.css`), stop and bring the options to Bryan first: a stronger overlay, larger or bolder text, or a different background.
 
-## Phase B: manual checks (open)
-- [ ] Keyboard-only walkthrough: tab order, visible focus, menus, accordions, skip link.
-- [ ] Zoom 200% and reflow at 320 px width (1.4.4, 1.4.10).
-- [ ] Screen-reader spot-check with NVDA (free, Windows) on home, a doctor page and Contact.
-- [ ] Text over images: 315 elements axe couldn't judge (white text on hero and banner photos). Measure only; any fix needs approval under the colour policy.
+## Phase B: manual checks (done 2026-12-17)
+- [x] **Keyboard** (8 key pages, desktop and phone, scripted Tab walkthrough):
+  - the skip link is the first stop
+  - no hidden element takes focus, and there are no keyboard traps
+  - every element shows a focus indicator. The Google Maps embeds take 8–9 Tabs (Google's own controls) before focus moves on. **Fixed:** the map frame now shows a ring (`focus-within`, brand blue `#0062B1`) while focus is inside it.
+- [x] **Zoom 200%** (683 px, all 86 pages): no sideways scrolling.
+- [x] **Reflow at 320 px** (1.4.10): 19 condition and procedure pages scrolled sideways by up to 59 px, because the fixed `text-5xl` title couldn't fit long words. **Fixed:** `text-3xl sm:text-4xl md:text-5xl` (30 px on phones, the same as the site's other hero titles) with hyphenation. Now 0 of 172 page views scroll.
+- [x] **Screen reader:** Bryan's NVDA spot-check passed.
+- [ ] **Text over photos:** 238 light-text elements measured on 13 pages. The real problem is the home page's condition and treatment cards (white text over images under a 75% brand overlay): 3 of 24 texts fall below 4.5:1 at the background's middle tone (4 on phones), and 15 at the lightest spots. The flagged "Call Now" and "Email Us" buttons were measurement false alarms (white on solid blue). Options are under review: A text shadow, B overlay 85%, C both.
 
 ## Phase C: content (open; Storyblok, not code)
 

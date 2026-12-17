@@ -21,7 +21,7 @@ const ProcedureTemplate = ({blok}) => {
         </div>
         <div className="relative h-full max-w-6xl mx-auto px-4 flex items-center">
           <div>
-            <h1 className="text-5xl font-bold text-white mb-4">{blok.title}</h1>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 break-words hyphens-auto">{blok.title}</h1>
             <p className="text-2xl text-blue-100">{blok.hero_description}</p>
           </div>
         </div>
