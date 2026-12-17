@@ -1,0 +1,11 @@
+{
+  "_comment": "Recordings to transcribe. 'reference' = an existing human transcript (PDF) used to measure accuracy. Editing this file on the preview branch runs .github/workflows/transcribe.yml; results land on the 'transcripts' branch.",
+  "models": ["small.en", "medium.en"],
+  "jobs": [
+    { "name": "the-right-balance", "url": "https://a.storyblok.com/f/296154492299094/83e9f711ac/the-right-balance.mp3", "reference": "https://a.storyblok.com/f/296154492299094/8c46a8f8bc/right-balance-transcript.pdf" },
+    { "name": "dresser", "url": "https://a.storyblok.com/f/296154492299094/8670c1c9bd/mike-dresser-lifestyle-talk-radio-network.mp3", "reference": "https://a.storyblok.com/f/296154492299094/9bdd7e3047/dresser-transcript.pdf" },
+    { "name": "touch-of-grey", "url": "https://a.storyblok.com/f/296154492299094/c2f7f810cd/touch-of-grey.mp3", "reference": "https://a.storyblok.com/f/296154492299094/3cdc946743/touch-of-grey-transcript.pdf" },
+    { "name": "drexel-video", "url": "https://a.storyblok.com/f/296154492299094/7d374ea41d/interview4.mp4", "reference": "https://a.storyblok.com/f/296154492299094/8c7f38c97a/drexel-transcript.pdf" },
+    { "name": "owners-manual", "url": "https://a.storyblok.com/f/296154492299094/c8bcb77755/you-the-owners-manual.mp3" }
+  ]
+}
