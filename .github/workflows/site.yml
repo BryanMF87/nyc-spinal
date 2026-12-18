@@ -36,6 +36,8 @@ jobs:
       - run: npm ci
       - name: Check .htaccess and vercel.json match their sources (REDIRECT_MAP.md, security-headers.mjs)
         run: npm run htaccess && git diff --exit-code public/.htaccess vercel.json
+      - name: Check the code against the Storyblok schema (storyblok/schema)
+        run: npm run schema:check
       - name: Build static export
         run: npm run build:export
       - name: Smoke test

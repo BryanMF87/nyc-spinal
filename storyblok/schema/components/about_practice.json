@@ -1,0 +1,64 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "about_practice",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "features": {
+      "component_whitelist": [
+        "feature"
+      ],
+      "id": "NgsKhF5BQhG_Kxv0dh_03Q",
+      "pos": 2,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "headline": {
+      "id": "aLdcvG8DQbSBq3aGrCv7iw",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "highlights": {
+      "component_whitelist": [],
+      "id": "jq7dtbt7QSii_yCn862x8w",
+      "pos": 5,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "paragraph": {
+      "id": "5-EIccM3SQmNqky2C7vZFA",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "subheadline": {
+      "id": "ayrOGtrRSIOQE4az0gvc_g",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "subparagraph": {
+      "id": "7Zct1pinSnKj1d-e5KU6Kw",
+      "pos": 4,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

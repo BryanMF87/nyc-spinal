@@ -1,0 +1,9 @@
+{
+  "default_language": "English",
+  "languages": [
+    {
+      "code": "es",
+      "name": "Spanish"
+    }
+  ]
+}

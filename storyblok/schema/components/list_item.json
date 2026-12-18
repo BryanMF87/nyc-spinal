@@ -1,0 +1,54 @@
+{
+  "color": null,
+  "description": "a simple text item that helps create a list of texts",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "list_item",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "icon": {
+      "datasource_slug": "text-colors",
+      "description": "Optional icon selector",
+      "field_type": "Iconify-plugin",
+      "id": "5TY92UkbTH2mImxKKINdDg",
+      "options": [],
+      "pos": 0,
+      "tooltip": true,
+      "type": "custom"
+    },
+    "icon_color": {
+      "datasource_slug": "subheading-colors",
+      "default_value": "text-accent",
+      "exclude_empty_option": false,
+      "id": "CI46qNw-SqSJiQaa5oDEKA",
+      "pos": 2,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    },
+    "label": {
+      "description": "",
+      "display_name": "Label",
+      "id": "sLMr9t0UQRulH8Wr8P1y2w",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "text_color": {
+      "datasource_slug": "subheading-colors",
+      "default_value": "text-primary",
+      "id": "HpdD51T4Qv2akluOWRYfGA",
+      "pos": 3,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}

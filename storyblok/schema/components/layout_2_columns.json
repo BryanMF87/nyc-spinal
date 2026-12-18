@@ -1,0 +1,176 @@
+{
+  "color": "var(--sb-color-accent-background-pink-lace)",
+  "description": "A 2 column layout",
+  "display_name": null,
+  "folder": "LayoutBlocks",
+  "icon": "layout-panel-top",
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "layout_2_columns",
+  "preview_field": null,
+  "preview_image": "//a.storyblok.com/f/286588373298994/x/03c5941fb7/2-column-layout.png",
+  "preview_tmpl": null,
+  "schema": {
+    "gap": {
+      "default_value": "md",
+      "id": "yqpfy6YCSwuY_OwrBLs2ZQ",
+      "options": [
+        {
+          "_uid": "153b239f-9458-4b30-91de-00bd593bea67",
+          "name": "none",
+          "value": "none"
+        },
+        {
+          "_uid": "4411ddc1-24df-4bfc-92e6-70b99283f8b5",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "eb8a38c6-d023-4b43-ac3b-4e0885dd0025",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "b22811e2-c1fd-486a-8c9e-fadb068cdb81",
+          "name": "lg",
+          "value": "lg"
+        }
+      ],
+      "pos": 1,
+      "type": "option",
+      "use_uuid": true
+    },
+    "left_column": {
+      "component_group_denylist": [],
+      "component_group_whitelist": [
+        "28e61d71-7742-4ac5-a3b5-6336797a7acc",
+        "9425d90e-1760-4e41-8e19-2347e9ba2889"
+      ],
+      "component_tag_denylist": [],
+      "component_tag_whitelist": [],
+      "id": "qlqU1IiCTlS5tu-ob1VUZg",
+      "pos": 5,
+      "restrict_components": true,
+      "restrict_type": "groups",
+      "type": "bloks"
+    },
+    "left_column_spacing": {
+      "default_value": "md",
+      "id": "qwirWHOPTR2y0SQxK1CAdw",
+      "options": [
+        {
+          "_uid": "4c963dcf-5918-480a-84b1-e5d7a2a3af30",
+          "name": "none",
+          "value": "none"
+        },
+        {
+          "_uid": "05d7b8e2-025c-41df-b5de-b9ffa8abb9ad",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "a7c75cf6-1f30-47b7-8a74-b1a26f2d2e34",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "b4807997-ce87-469e-ae6b-96c1c530a2eb",
+          "name": "lg",
+          "value": "lg"
+        }
+      ],
+      "pos": 2,
+      "type": "option",
+      "use_uuid": true
+    },
+    "ratio": {
+      "default_value": "50/50",
+      "description": "adjust column ratios",
+      "id": "uDt7NZe-Tq6lLhzMuzWHyA",
+      "options": [
+        {
+          "_uid": "0b65e5a9-fc61-40a4-8795-794a8cf05373",
+          "name": "50/50",
+          "value": "50/50"
+        },
+        {
+          "_uid": "58348e3c-e08b-47f6-83d0-90e44075219a",
+          "name": "60/40",
+          "value": "60/40"
+        },
+        {
+          "_uid": "fac9cbb5-8d1b-4974-b120-9563b71793c4",
+          "name": "70/30",
+          "value": "70/30"
+        }
+      ],
+      "pos": 0,
+      "type": "option",
+      "use_uuid": true
+    },
+    "reverse_column": {
+      "description": "Reverse column order when elements stack on small screens",
+      "id": "wOYcSajgR-6sommvC9eLTg",
+      "pos": 4,
+      "type": "boolean",
+      "use_uuid": true
+    },
+    "right_column": {
+      "component_group_denylist": [],
+      "component_group_whitelist": [
+        "28e61d71-7742-4ac5-a3b5-6336797a7acc",
+        "9425d90e-1760-4e41-8e19-2347e9ba2889"
+      ],
+      "component_tag_denylist": [],
+      "component_tag_whitelist": [],
+      "id": "rH5ehNrmSh-jsG6R6gN0iw",
+      "pos": 7,
+      "restrict_components": true,
+      "restrict_type": "groups",
+      "type": "bloks"
+    },
+    "right_column_spacing": {
+      "default_value": "md",
+      "id": "ruHKxBqdQMicJHmYKKwOLw",
+      "options": [
+        {
+          "_uid": "6b98a2c0-a964-4953-bd88-74f8b10c60de",
+          "name": "none",
+          "value": "none"
+        },
+        {
+          "_uid": "9faf0894-e75e-4b07-a5d0-8924b17dce72",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "7bbb37ca-49bc-4897-b9a0-20f160ed58ff",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "3051a5cf-3ed2-4ccb-a9d3-fdd924282102",
+          "name": "lg",
+          "value": "lg"
+        }
+      ],
+      "pos": 3,
+      "type": "option",
+      "use_uuid": true
+    },
+    "tab-1cd1dd2a-22a3-4fbf-8aa9-b43d72f6fab0": {
+      "display_name": "Styling",
+      "id": "HNHdKiKjT7-KqbQ9cvb6sA",
+      "keys": [
+        "ratio",
+        "gap",
+        "left_column_spacing",
+        "reverse_column",
+        "right_column_spacing"
+      ],
+      "pos": 6,
+      "type": "tab"
+    }
+  }
+}

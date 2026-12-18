@@ -1,0 +1,41 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "privacy_policy_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "hero_headline": {
+      "id": "iBPR5x-1SEKx5xkUC0HyQw",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_subheadline": {
+      "id": "T5xPaW5eRSCr88E-JrwjXA",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "sections": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "vH6gvqyiROmHzUVYV4PXuA",
+      "pos": 2,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    }
+  }
+}

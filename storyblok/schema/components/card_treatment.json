@@ -1,0 +1,44 @@
+{
+  "color": null,
+  "description": "A card detailing a condition or service",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "card_treatment",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "image": {
+      "id": "LMs6wh9gRXqjpVHYf0z8oA",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "link": {
+      "id": "7KC3aU-8T4KILxc94gRBkg",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "text": {
+      "id": "iHjwdi6UQ3KxLDIpqV3jeQ",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "title": {
+      "id": "VApkhuoQSL-bAaLBCXlJsQ",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

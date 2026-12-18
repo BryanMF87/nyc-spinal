@@ -1,0 +1,115 @@
+{
+  "color": null,
+  "description": "Where you put metadata for SEO purposes",
+  "display_name": null,
+  "folder": "GlobalBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "seo",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "author": {
+      "id": "o42ToF_LQkqGo4tCqX9R7g",
+      "pos": 4,
+      "translatable": true,
+      "type": "text"
+    },
+    "core_SEO": {
+      "id": "wOn4Kq9_SIS4RC6W7bs77A",
+      "keys": [
+        "title",
+        "description",
+        "keywords",
+        "noindex",
+        "author"
+      ],
+      "pos": 0,
+      "type": "section"
+    },
+    "description": {
+      "id": "aR4KBiM2Qc2QP-c3lT6NZQ",
+      "pos": 2,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "keywords": {
+      "id": "BksUBHV1Qz2ycaGkutWmmg",
+      "pos": 3,
+      "translatable": true,
+      "type": "text"
+    },
+    "noindex": {
+      "default_value": false,
+      "description": "noindex tells search engines NOT to include this page in search results. Useful for content that should be public but not searchable.",
+      "id": "szT6o1QqSZ2W8BeckrtIFQ",
+      "pos": 5,
+      "type": "boolean"
+    },
+    "og_description": {
+      "id": "ld9TZz-ORy2WKEi3Ai8s4Q",
+      "pos": 9,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "og_image": {
+      "id": "Ga8sXf_kS0GZ0h1xrGd4iQ",
+      "pos": 10,
+      "translatable": true,
+      "type": "asset"
+    },
+    "og_title": {
+      "id": "qTij-SFKQ8OwDa4eQeGFrQ",
+      "pos": 8,
+      "translatable": true,
+      "type": "text"
+    },
+    "open_graph": {
+      "id": "-3QrJnZlSu6CLwjcn4_JWA",
+      "keys": [
+        "og_title",
+        "og_description",
+        "og_image"
+      ],
+      "pos": 7,
+      "type": "section"
+    },
+    "title": {
+      "id": "Az2qzZMBS1yrsScew6KnZg",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    },
+    "twitter": {
+      "id": "6nyqtXPJTo-8ti0wlKEgKw",
+      "keys": [
+        "twitter_title",
+        "twitter_description",
+        "twitter_image"
+      ],
+      "pos": 11,
+      "type": "section"
+    },
+    "twitter_description": {
+      "id": "9554zCO-ScKkl4WbfWa1KA",
+      "pos": 13,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "twitter_image": {
+      "id": "ZYEvjDHFRBCcdUXEOklPGw",
+      "pos": 14,
+      "translatable": true,
+      "type": "asset"
+    },
+    "twitter_title": {
+      "id": "gVBXLsNhQpSWpaDEHiUSQg",
+      "pos": 12,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "location",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "address": {
+      "id": "FAMwBJXNQeaPx7GxnJzi0Q",
+      "pos": 3,
+      "translatable": true,
+      "type": "text"
+    },
+    "city_state_zip": {
+      "id": "kAhvZEl6SiS_uFsfxGTFbw",
+      "pos": 4,
+      "translatable": true,
+      "type": "text"
+    },
+    "google_maps_link": {
+      "id": "o0BebhGQTsWd_wBACAM7vw",
+      "pos": 2,
+      "translatable": true,
+      "type": "text"
+    },
+    "headline": {
+      "id": "rbRnG6mFQxGlw6ge5ytJeQ",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hours_of_operation": {
+      "id": "4ceVNycFTTWhQCwIy58Kzw",
+      "pos": 7,
+      "translatable": true,
+      "type": "text"
+    },
+    "iframe": {
+      "description": "1. Go to Google Maps\n2. Find the location\n3. Click Share → Embed a map → Copy HTML.\n4. Paste only the src value into this Storyblok field.",
+      "id": "V6S8bwmBTq6ZraaeTBhzew",
+      "pos": 5,
+      "tooltip": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "paragraph": {
+      "id": "LuFPdehOQp65SkXMb74pSQ",
+      "pos": 1,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

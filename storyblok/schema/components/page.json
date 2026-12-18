@@ -1,0 +1,48 @@
+{
+  "color": "var(--sb-color-accent-background-pale-lavender)",
+  "description": null,
+  "display_name": null,
+  "folder": null,
+  "icon": "layout-panel-top",
+  "internal_tags": [],
+  "is_nestable": false,
+  "is_root": true,
+  "name": "page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "body": {
+      "component_denylist": [],
+      "component_group_denylist": [],
+      "component_group_whitelist": [],
+      "component_tag_denylist": [],
+      "component_tag_whitelist": [],
+      "component_whitelist": [
+        "hero",
+        "hero_banner",
+        "section_wrapper",
+        "mega_cta_banner"
+      ],
+      "id": "5ulUJSgxT3SlYdeBmYnFBg",
+      "pos": 1,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "seo": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "seo"
+      ],
+      "description": "",
+      "id": "30S-hykpQaOis1eslLvSCQ",
+      "maximum": 1,
+      "pos": 0,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    }
+  }
+}

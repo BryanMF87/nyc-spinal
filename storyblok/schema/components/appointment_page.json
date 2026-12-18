@@ -1,0 +1,94 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "appointment_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "attention_headline": {
+      "id": "2XqC4IJdS0-daBRsWv-8rw",
+      "pos": 10,
+      "translatable": true,
+      "type": "text"
+    },
+    "attention_paragraph": {
+      "id": "cGuL8OehSaSSCNKjN69EJg",
+      "pos": 11,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "condition_label": {
+      "id": "pbxCoKq5QOCmUOSK2gegMA",
+      "pos": 7,
+      "translatable": true,
+      "type": "text"
+    },
+    "email_label": {
+      "id": "dRw_r1C0R-yDD8HNcsm8Xw",
+      "pos": 6,
+      "translatable": true,
+      "type": "text"
+    },
+    "form": {
+      "id": "UiVMJmnfS52DEZeziCYs7Q",
+      "keys": [
+        "form_paragraph",
+        "name_label",
+        "phone_label",
+        "email_label",
+        "condition_label"
+      ],
+      "pos": 2,
+      "type": "section"
+    },
+    "form_paragraph": {
+      "id": "QYv81ZVwS6-Nb8V7RGny0g",
+      "pos": 3,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "headline": {
+      "id": "RnRmHJysSKuXgF17wi0mbw",
+      "pos": 0,
+      "translatable": true,
+      "type": "text"
+    },
+    "headline_paragraph": {
+      "id": "2d-ODIOATWGt6OY2ImembQ",
+      "pos": 1,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "name_label": {
+      "id": "vXABvftMSY-3PkLLfoIZDA",
+      "pos": 4,
+      "translatable": true,
+      "type": "text"
+    },
+    "next_steps_headline": {
+      "id": "6Kbv3xj1TiqnivkrEKPSUQ",
+      "pos": 8,
+      "translatable": true,
+      "type": "text"
+    },
+    "next_steps_paragraph": {
+      "id": "pB3QR_ljTlWtn4nZWspqMQ",
+      "pos": 9,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "phone_label": {
+      "id": "qgNuSPupQFqZRKU_FthbIA",
+      "pos": 5,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

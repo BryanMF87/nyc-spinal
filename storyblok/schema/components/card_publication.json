@@ -1,0 +1,28 @@
+{
+  "color": "var(--sb-color-accent-background-lavender)",
+  "description": "Used for displaying physician publications",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": "gallery-vertical",
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "card_publication",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "text": {
+      "id": "tUZD-WNiT62wNrp3zm8V0A",
+      "pos": 1,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "title": {
+      "id": "TK6MXkV_TFmIjEGIQAVOyQ",
+      "pos": 0,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

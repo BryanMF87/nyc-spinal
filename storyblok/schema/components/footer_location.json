@@ -1,0 +1,51 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "GlobalBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "footer_location",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "address": {
+      "description": "Street address",
+      "id": "VQoTM57DRH2paRmXpR9z0w",
+      "pos": 2,
+      "translatable": true,
+      "type": "text"
+    },
+    "address_2": {
+      "description": "City and State",
+      "id": "mw4iAcAISOK3HSVVtOYhBQ",
+      "pos": 3,
+      "translatable": true,
+      "type": "text"
+    },
+    "google_map_link": {
+      "id": "h3VMGIEZT8Kr4w6kTmwsCQ",
+      "pos": 4,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "icon": {
+      "field_type": "Iconify-plugin",
+      "id": "oRAyOdYtQ6ukpJQ6uJrxdw",
+      "options": [],
+      "pos": 0,
+      "required": true,
+      "type": "custom"
+    },
+    "title": {
+      "id": "tK4BAQDGSSWqmkTTql7J2Q",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

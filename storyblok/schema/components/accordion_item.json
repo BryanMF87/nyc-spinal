@@ -1,0 +1,95 @@
+{
+  "color": null,
+  "description": "The basic building blok for all accordian group bloks",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "accordion_item",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "content": {
+      "component_group_denylist": [],
+      "component_group_whitelist": [
+        "9425d90e-1760-4e41-8e19-2347e9ba2889"
+      ],
+      "component_tag_denylist": [],
+      "component_tag_whitelist": [],
+      "description": "Add the content for this item here",
+      "id": "YdMcAqKwSfKL1wuvjGs9tQ",
+      "pos": 2,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "groups",
+      "type": "bloks"
+    },
+    "icon": {
+      "field_type": "Iconify-plugin",
+      "id": "bdYD4OpZREyzmVXJbZRBdw",
+      "options": [],
+      "pos": 0,
+      "type": "custom"
+    },
+    "spacing": {
+      "default_value": "gap--8",
+      "description": "Vertical spacing between components",
+      "id": "OJ-A8Tw1SJ2KKhMubm-J2g",
+      "options": [
+        {
+          "_uid": "723abd12-8092-4c02-8ae8-fdd118fd25a9",
+          "name": "none",
+          "value": "none"
+        },
+        {
+          "_uid": "e026d1f2-52b4-40bf-be2a-86425aea82c1",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "a91843ce-52a7-41e1-aa8c-856654cb1e50",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "5d56d7ad-ed76-48cf-af67-d3e2c3872421",
+          "name": "default",
+          "value": "default"
+        },
+        {
+          "_uid": "6ad4a8c7-98f6-4797-8d99-b9d97206aa16",
+          "name": "lg",
+          "value": "lg"
+        },
+        {
+          "_uid": "c2f97b57-c354-4ae6-bcbe-80fd1e7172bc",
+          "name": "xl",
+          "value": "xl"
+        }
+      ],
+      "pos": 4,
+      "type": "option",
+      "use_uuid": true
+    },
+    "tab-6e77ece2-af5d-4fe4-aa15-dd6ce868bf49": {
+      "display_name": "Styling",
+      "id": "bnfs4q9dT-SqFd1s6Gi_SQ",
+      "keys": [
+        "spacing"
+      ],
+      "pos": 0,
+      "type": "tab"
+    },
+    "title": {
+      "description": "What is the title of this accordion item",
+      "id": "N675n1azTCaC5mOB6bRzXg",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

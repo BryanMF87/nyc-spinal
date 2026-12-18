@@ -1,0 +1,54 @@
+{
+  "color": null,
+  "description": "Display doctor information in a card",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "simple_doctor_card",
+  "preview_field": "name",
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "image": {
+      "id": "Wm8_XVEmSbeInLcN3fFVZw",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "name": {
+      "id": "dqVbxGqdRJuHFtKQ9rpPqQ",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "socials": {
+      "component_denylist": [],
+      "component_group_denylist": [],
+      "component_group_whitelist": [],
+      "component_tag_denylist": [],
+      "component_tag_whitelist": [],
+      "component_whitelist": [
+        "social_icon"
+      ],
+      "id": "uqx_vLyoQ-2pymif1AkG4g",
+      "maximum": 3,
+      "minimum": 0,
+      "pos": 3,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "title": {
+      "id": "i7825095SluHbaW8jpFN4g",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

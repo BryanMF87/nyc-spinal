@@ -1,0 +1,79 @@
+{
+  "color": null,
+  "description": "A call to action banner",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "cta_banner",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "background": {
+      "datasource_slug": "background-colors",
+      "default_value": "white",
+      "id": "kd6iK7kdTBCsdN-w_cyFxg",
+      "pos": 0,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    },
+    "buttons": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "button"
+      ],
+      "id": "dCg2g6xTSmSFolpJ5wZ8Ag",
+      "maximum": 2,
+      "minimum": 0,
+      "pos": 3,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "heading": {
+      "id": "er12lJKmSCupe0goDlQ7Pg",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    },
+    "layout": {
+      "default_value": "default",
+      "id": "GF1q3cp3SXSdXdeDkKlg8g",
+      "options": [
+        {
+          "_uid": "6398eeee-6a68-421f-8cdb-345634cccab3",
+          "name": "default",
+          "value": "default"
+        },
+        {
+          "_uid": "6fe4254f-d42e-4320-b7dc-9e0a5eadcf9e",
+          "name": "centered",
+          "value": "centered"
+        }
+      ],
+      "pos": 4,
+      "type": "option",
+      "use_uuid": true
+    },
+    "tab-390cb4ac-d93d-438e-9e06-dd64cda7437d": {
+      "display_name": "Style",
+      "id": "OQy0rNk9Q46eBt1kzadDfQ",
+      "keys": [
+        "variant",
+        "background"
+      ],
+      "pos": 5,
+      "type": "tab"
+    },
+    "text": {
+      "id": "3uPeJBnaRquSzIlyA--YHg",
+      "pos": 2,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "color": null,
+  "description": "A banner section showcasing pros of our business",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "feature_banner",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "features": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "icon_text"
+      ],
+      "id": "o2OspdUmS4GbAoPmVC5Jsw",
+      "maximum": 3,
+      "pos": 3,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "headings": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "heading_section",
+        "heading",
+        "subheading"
+      ],
+      "id": "5S14J8MIT0yBU_BO3GxzbQ",
+      "pos": 0,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    }
+  }
+}

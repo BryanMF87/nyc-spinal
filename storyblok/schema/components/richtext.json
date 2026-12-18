@@ -1,0 +1,93 @@
+{
+  "color": null,
+  "description": "A blok of stylized text",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "richtext",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "max_width": {
+      "default_value": "max-w-none",
+      "id": "L5pVVuSmRuOMRjYc5rYlTA",
+      "options": [
+        {
+          "_uid": "4304f844-93e6-4b46-9565-edb416939fee",
+          "name": "none",
+          "value": "none"
+        },
+        {
+          "_uid": "b24b4248-4632-4102-9f4b-2061bf21a7e5",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "437c79fc-9079-469a-8493-4e2316b18fce",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "49f30cd2-a9f6-430b-b46b-b3e7dadacdde",
+          "name": "lg",
+          "value": "lg"
+        }
+      ],
+      "pos": 0,
+      "type": "option",
+      "use_uuid": true
+    },
+    "tab-8dea1a6c-4b24-4b75-abd3-f4bdc5a603cd": {
+      "display_name": "Styling",
+      "id": "jeoabEskS3Wr0_S9xaYDzQ",
+      "keys": [
+        "text_align",
+        "max_width"
+      ],
+      "pos": 2,
+      "type": "tab"
+    },
+    "text": {
+      "id": "AmpTpAaqTDuVjknjwKa_cQ",
+      "pos": 1,
+      "required": true,
+      "style_options": [
+        {
+          "_uid": "9668efec-9103-4e7c-8065-783e87aa200b",
+          "name": "Large Text",
+          "value": "text-2xl"
+        }
+      ],
+      "translatable": true,
+      "type": "richtext"
+    },
+    "text_align": {
+      "default_value": "text-left",
+      "id": "4vMvq9hIR-ShZ_1cpjgy3w",
+      "options": [
+        {
+          "_uid": "a44398f3-e495-454b-8249-ce445ac199c1",
+          "name": "left",
+          "value": "text-left"
+        },
+        {
+          "_uid": "3dc82290-9154-4297-9c14-2142f937de3e",
+          "name": "center",
+          "value": "text-center"
+        },
+        {
+          "_uid": "328613e7-7d24-49ca-9a75-c6b501665af8",
+          "name": "right",
+          "value": "text-right"
+        }
+      ],
+      "pos": 3,
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}

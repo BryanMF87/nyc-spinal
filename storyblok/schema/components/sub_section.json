@@ -1,0 +1,27 @@
+{
+  "color": null,
+  "description": "Groups of content inside of a section component",
+  "display_name": null,
+  "folder": "LayoutBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "sub_section",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "body": {
+      "id": "TJhxbujwSveVKN-fH3cSqQ",
+      "pos": 1,
+      "type": "bloks"
+    },
+    "heading": {
+      "id": "ERP9veUvQRq_DknkxwM9HQ",
+      "pos": 0,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

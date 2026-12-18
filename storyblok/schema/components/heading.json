@@ -1,0 +1,68 @@
+{
+  "color": "var(--sb-color-accent-background-light-red)",
+  "description": "Use this for h1-h6 heading texts",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": "align-left",
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "heading",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "color": {
+      "datasource_slug": "headling-colors",
+      "default_value": "text-primary",
+      "id": "GGf-2Y3gQrKnaP2dlNpunA",
+      "pos": 2,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    },
+    "title": {
+      "description": "",
+      "id": "3Yo6PtImQ_WDdfg9GZY0kg",
+      "pos": 0,
+      "required": true,
+      "tooltip": false,
+      "translatable": true,
+      "type": "text"
+    },
+    "variant": {
+      "default_value": "section",
+      "id": "QRd2TjZPS5u6FQt-locxTg",
+      "options": [
+        {
+          "_uid": "4ba79ffa-9fa8-4a20-8a55-b1ddf9d0a54b",
+          "name": "Page hero",
+          "value": "page-hero"
+        },
+        {
+          "_uid": "4786fa31-1a38-4ddf-8af2-46bbc95b7b29",
+          "name": "Section hero",
+          "value": "section-hero"
+        },
+        {
+          "_uid": "dd255955-5329-478d-9569-3d2a0b95d68d",
+          "name": "Section",
+          "value": "section"
+        },
+        {
+          "_uid": "8f7a8f2f-1571-4e27-83a1-ecba294d265f",
+          "name": "Card",
+          "value": "card"
+        },
+        {
+          "_uid": "a57eae68-515e-4afc-b092-e39a2d3b4a46",
+          "name": "Label",
+          "value": "label"
+        }
+      ],
+      "pos": 3,
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}

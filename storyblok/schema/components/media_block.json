@@ -1,0 +1,85 @@
+{
+  "color": null,
+  "description": "A full width image or video",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "media_block",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "caption": {
+      "description": "Shown under the image or video; also its accessible name for videos.",
+      "display_name": "Caption",
+      "id": "lm4PrzHnQs-_M4zb7Zx2xQ",
+      "pos": 4,
+      "type": "text"
+    },
+    "height": {
+      "default_value": "default",
+      "description": "Adjust the height or leave as default",
+      "id": "0VpuCtDASRKyTggDbZhJQA",
+      "options": [
+        {
+          "_uid": "57f1989b-62ff-4351-8fca-af6a4d86ffee",
+          "name": "default",
+          "value": "default"
+        },
+        {
+          "_uid": "f8143347-022a-4fef-8d4e-7f399df81e1c",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "b657251c-bf8d-4455-a5a5-23cd18ba948f",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "6f380ae1-86a6-4bff-a738-d08af3ee8931",
+          "name": "lg",
+          "value": "lg"
+        },
+        {
+          "_uid": "2fb81730-8a0b-486e-9992-08ec5632815f",
+          "name": "Extra large (400px)",
+          "value": "xl"
+        }
+      ],
+      "pos": 2,
+      "type": "option",
+      "use_uuid": true
+    },
+    "image": {
+      "asset_folder_id": 142842380369041,
+      "description": "",
+      "filetypes": [
+        "images"
+      ],
+      "id": "tT8PKCOSQeK8fIVKU1wQQg",
+      "pos": 0,
+      "translatable": true,
+      "type": "asset"
+    },
+    "rounded": {
+      "default_value": true,
+      "id": "lsOie2GtTIKATp4-si3k3A",
+      "pos": 3,
+      "type": "boolean"
+    },
+    "video": {
+      "asset_folder_id": 129473262249354,
+      "filetypes": [
+        "videos"
+      ],
+      "id": "9-K3v3WsSEOv9U1vTgLZZw",
+      "pos": 1,
+      "translatable": true,
+      "type": "asset"
+    }
+  }
+}

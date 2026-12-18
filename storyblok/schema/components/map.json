@@ -1,0 +1,67 @@
+{
+  "color": null,
+  "description": "A google map blok",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": "building-2",
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "map",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "embed_url": {
+      "description": "Enter the google maps embed url code here",
+      "id": "Lq3IGKlzSQqxpNOlTl-7EA",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    },
+    "height": {
+      "default_value": "lg",
+      "id": "PEF7a_VzRFCtqryQfHJuRQ",
+      "options": [
+        {
+          "_uid": "7399e5a4-ef28-4659-801b-867bcb2999ac",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "192daee5-9496-4a71-aa90-d12880f6be4e",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "ed1f54c2-556d-457c-9c31-67dda7b70658",
+          "name": "lg",
+          "value": "lg"
+        },
+        {
+          "_uid": "8893d675-a33d-4318-bf30-ed0a895fe199",
+          "name": "xl",
+          "value": "xl"
+        }
+      ],
+      "pos": 2,
+      "type": "option",
+      "use_uuid": true
+    },
+    "padding": {
+      "default_value": true,
+      "description": "Add a white padded border to the map",
+      "id": "daVpSNWNT4631IpOyxG9jw",
+      "pos": 3,
+      "tooltip": true,
+      "type": "boolean"
+    },
+    "title": {
+      "description": "describe this location",
+      "id": "EheZGYkEQEuI4QS8u-7yEQ",
+      "pos": 0,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

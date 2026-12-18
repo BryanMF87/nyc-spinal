@@ -1,0 +1,108 @@
+{
+  "color": "var(--sb-color-accent-background-pink-lace)",
+  "description": "Create up to 4 columns of content that wrap",
+  "display_name": null,
+  "folder": "LayoutBlocks",
+  "icon": "layout-panel-top",
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "grid",
+  "preview_field": null,
+  "preview_image": "//a.storyblok.com/f/286588373298994/x/9593317277/grid-thumbnail.png",
+  "preview_tmpl": null,
+  "schema": {
+    "columns_desktop": {
+      "default_value": "4",
+      "description": "Choose how many columns you will have on full-sized screens",
+      "id": "aR2jhTlpQzGhbDrFNCLXdw",
+      "max_value": 4,
+      "min_value": 1,
+      "pos": 4,
+      "steps": 1,
+      "type": "number"
+    },
+    "columns_mobile": {
+      "default_value": "2",
+      "description": "Choose how many columns you have on small, mobile screens",
+      "id": "a-SblOnPTq-HXGOqID6MMg",
+      "max_value": 4,
+      "min_value": 1,
+      "pos": 2,
+      "steps": 1,
+      "type": "number",
+      "use_uuid": true
+    },
+    "columns_tablet": {
+      "default_value": "2",
+      "description": "Choose how many columns you will have on medium sized screens",
+      "id": "Fu_XhK5bSPyptBMZRqq6AQ",
+      "max_value": 4,
+      "min_value": 1,
+      "pos": 3,
+      "steps": 1,
+      "type": "number"
+    },
+    "gap": {
+      "default_value": "gap-6",
+      "id": "XjL1HWD7SFySAUADPKNMow",
+      "options": [
+        {
+          "_uid": "c4e64c0a-a45c-44f7-a1f9-e9c972404bd8",
+          "name": "none",
+          "value": "gap-0"
+        },
+        {
+          "_uid": "8dc8c9c1-bd00-45eb-a657-bd4802e56911",
+          "name": "sm",
+          "value": "gap-2"
+        },
+        {
+          "_uid": "aabc2b81-1773-4afe-aa23-777d0b20c723",
+          "name": "md",
+          "value": "gap-4"
+        },
+        {
+          "_uid": "e196eb2d-44d4-4478-bb35-82eb34181648",
+          "name": "lg",
+          "value": "gap-6"
+        },
+        {
+          "_uid": "190fd0bc-a663-470a-8cba-eb7464534c0b",
+          "name": "xl",
+          "value": "gap-8"
+        },
+        {
+          "_uid": "d0ac15d1-e041-4a7a-8257-5ea8798d469d",
+          "name": "xxl",
+          "value": "gap-12"
+        }
+      ],
+      "pos": 0,
+      "type": "option",
+      "use_uuid": true
+    },
+    "items": {
+      "component_group_whitelist": [
+        "9425d90e-1760-4e41-8e19-2347e9ba2889"
+      ],
+      "id": "3N-b0Ep7RM2GQDgWTpyW4Q",
+      "pos": 1,
+      "restrict_components": true,
+      "restrict_type": "groups",
+      "type": "bloks"
+    },
+    "tab-6caed836-980a-46c8-855f-e6da3e51452f": {
+      "display_name": "Styling",
+      "id": "bK7YNpgKRsiFX-baPlFFLw",
+      "keys": [
+        "columns_mobile",
+        "columns_tablet",
+        "columns_desktop",
+        "gap"
+      ],
+      "pos": 5,
+      "type": "tab"
+    }
+  }
+}

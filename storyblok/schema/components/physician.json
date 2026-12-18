@@ -1,0 +1,51 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": true,
+  "name": "physician",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "button": {
+      "id": "cy5ZN-6uSA2nTGckHtLjng",
+      "pos": 4,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "image": {
+      "id": "U-GvUm6VRX-_K7rLZhnhqQ",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "name": {
+      "id": "e88JjmHxRbOcjnyyQuH6bg",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "specialty": {
+      "id": "SbV5Flw1RBSgg7fk90lTWQ",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "title": {
+      "id": "ZjuXPTHFTyCJJHM3LelJiQ",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

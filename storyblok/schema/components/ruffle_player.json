@@ -1,0 +1,36 @@
+{
+  "color": null,
+  "description": "Play older flash-based .swf files",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "ruffle_player",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "caption": {
+      "id": "kV_1MH2-QdqXB1jGWFwmLQ",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    },
+    "height": {
+      "decimals": 0,
+      "default_value": "400",
+      "id": "DHo4diIRT7u_PicBeY1IUQ",
+      "pos": 2,
+      "steps": 25,
+      "type": "number"
+    },
+    "video": {
+      "id": "iTZmHqxMSVWWpBeQ9k1C6A",
+      "pos": 0,
+      "translatable": true,
+      "type": "asset"
+    }
+  }
+}

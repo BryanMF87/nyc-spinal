@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "name": "transparent",
+      "value": "bg-tranparent"
+    },
+    {
+      "name": "white",
+      "value": "bg-white"
+    },
+    {
+      "name": "light-gray",
+      "value": "bg-light-gray"
+    },
+    {
+      "name": "light-blue",
+      "value": "bg-light-blue"
+    },
+    {
+      "name": "gradient",
+      "value": "bg-gradient"
+    },
+    {
+      "name": "error",
+      "value": "bg-error"
+    }
+  ],
+  "name": "Background Colors",
+  "slug": "background-colors"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "depreciated",
+    "parent": null,
+    "uuid": "ba20f905-4786-4bc7-90ff-f69bb699cf23"
+  },
+  {
+    "name": "GlobalBlocks",
+    "parent": null,
+    "uuid": "7e13f5d0-f8e6-41e9-aa09-71035cf571d5"
+  },
+  {
+    "name": "LayoutBlocks",
+    "parent": null,
+    "uuid": "28e61d71-7742-4ac5-a3b5-6336797a7acc"
+  },
+  {
+    "name": "NestableBlocks",
+    "parent": null,
+    "uuid": "9425d90e-1760-4e41-8e19-2347e9ba2889"
+  },
+  {
+    "name": "PageTemplateBlocks",
+    "parent": null,
+    "uuid": "bfd626e3-e616-4fa2-8817-00b84a09af27"
+  }
+]

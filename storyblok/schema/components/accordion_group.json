@@ -1,0 +1,28 @@
+{
+  "color": null,
+  "description": "Multiple accordion tabs but only one content body shown",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "accordion_group",
+  "preview_field": null,
+  "preview_image": "//a.storyblok.com/f/286588373298994/x/ba9c19a86d/accordion-group.png",
+  "preview_tmpl": null,
+  "schema": {
+    "body": {
+      "component_whitelist": [
+        "accordion_item"
+      ],
+      "id": "Rx6pkUFLRom2Gzg1zWRs_A",
+      "minimum": 1,
+      "pos": 0,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    }
+  }
+}

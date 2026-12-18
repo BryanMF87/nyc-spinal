@@ -1,0 +1,30 @@
+{
+  "color": null,
+  "description": "for the submenu of the main header navigation",
+  "display_name": "Submenu Item",
+  "folder": "GlobalBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "sub_menu_item",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "link": {
+      "id": "CNNh5nQwTxmihqElnUqPUw",
+      "pos": 1,
+      "required": false,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "title": {
+      "id": "ecHGuiJERC6CETBYwYz-Zg",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

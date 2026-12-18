@@ -1,0 +1,43 @@
+{
+  "color": "var(--sb-color-accent-background-lavender)",
+  "description": "Used to display presentations given by our physicians",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": "gallery-vertical",
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "card_presentation",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "icon": {
+      "description": "",
+      "field_type": "Iconify-plugin",
+      "id": "xbfg-ihDQOeLOe9G5Ro-Ng",
+      "options": [],
+      "pos": 0,
+      "required": true,
+      "type": "custom"
+    },
+    "link": {
+      "id": "N3zwtiXkRD6b4H3JYQBnbQ",
+      "pos": 3,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "text": {
+      "id": "JxyPngztRtG3C-1AQ-pqaA",
+      "pos": 2,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "title": {
+      "id": "rrZN9LtpQb-BdpJaOGWaZA",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "name": "Primary",
+      "value": "text-primary"
+    },
+    {
+      "name": "White",
+      "value": "text-white"
+    }
+  ],
+  "name": "Heading Colors",
+  "slug": "headling-colors"
+}

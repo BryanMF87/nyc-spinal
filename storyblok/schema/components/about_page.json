@@ -1,0 +1,251 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "about_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "achievements": {
+      "component_whitelist": [],
+      "id": "Jn1TBVK3RoafFWgjx7nexg",
+      "pos": 20,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "achievements_headline": {
+      "id": "X2p9vyZHSQ-ho-MbjjmqdQ",
+      "pos": 19,
+      "translatable": true,
+      "type": "text"
+    },
+    "call_to_action": {
+      "id": "k0kXxxccSY20-CnzPJGPog",
+      "keys": [
+        "call_to_action_button",
+        "call_to_action_paragraph",
+        "call_to_action_headline"
+      ],
+      "pos": 24,
+      "type": "section"
+    },
+    "call_to_action_button": {
+      "id": "Ud8lPcd0R6ys10T23R9L0Q",
+      "pos": 27,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "call_to_action_headline": {
+      "id": "MUDQT1ZBREGndjqIS11N0Q",
+      "pos": 25,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "call_to_action_paragraph": {
+      "id": "TjwukTc9TIWDKA179Y6tEA",
+      "pos": 26,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "condition_procedures": {
+      "id": "Sa6zHU5gSBexvsHmViFJmg",
+      "keys": [
+        "conditions_and_procedures_headline",
+        "conditions_and_procedures"
+      ],
+      "pos": 15,
+      "type": "section"
+    },
+    "conditions_and_procedures": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "us5gyxkBR2K4jDRFTkgWfA",
+      "pos": 17,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "conditions_and_procedures_headline": {
+      "id": "LXa6WPhBTrWXApupoRRVdw",
+      "pos": 16,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "facility_image": {
+      "id": "pZCRncO2S7yoXBHoiPJ9JQ",
+      "pos": 7,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "hero_headline": {
+      "id": "XODZ7rMxQwiDqfK8wFdCRQ",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_image": {
+      "id": "tw9L4fyMS2GfN39PHAYpGg",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "hero_section": {
+      "id": "mKsRWlkvRNSntnOXDgyFsA",
+      "keys": [
+        "hero_headline",
+        "hero_subheadline",
+        "hero_image"
+      ],
+      "pos": 0,
+      "type": "section"
+    },
+    "hero_subheadline": {
+      "id": "ZkWhaZ5OR8ai_95K-o4DTA",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "highlights": {
+      "component_whitelist": [],
+      "id": "iU7RU17sSoyY-4lH1H8jXw",
+      "pos": 14,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "location_headline": {
+      "id": "KYI7E9u4R3q4q1TC9GFPFQ",
+      "pos": 5,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "location_list": {
+      "component_whitelist": [
+        "location"
+      ],
+      "id": "lckUjsitRQmpJcUhFdrHgA",
+      "pos": 6,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "locations": {
+      "id": "tPD-mBNlS1usWs4VGIRAEw",
+      "keys": [
+        "location_headline",
+        "facility_image",
+        "location_list"
+      ],
+      "pos": 4,
+      "type": "section"
+    },
+    "our_achievements": {
+      "id": "ZmIlvoAEQWKUo_c7RC-MGg",
+      "keys": [
+        "achievements_headline",
+        "achievements"
+      ],
+      "pos": 18,
+      "type": "section"
+    },
+    "our_approach": {
+      "id": "TCmgSTdJTSqEy4aBEw3PXQ",
+      "keys": [
+        "our_approach_headline",
+        "our_approach_paragraph",
+        "highlights"
+      ],
+      "pos": 11,
+      "type": "section"
+    },
+    "our_approach_headline": {
+      "id": "naR64E5nTLWoasZGWr3DRQ",
+      "pos": 12,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "our_approach_paragraph": {
+      "id": "GVYDqv-TSeWoFf0VqDCemg",
+      "pos": 13,
+      "required": true,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "resources": {
+      "id": "t6V-GRq7Q0OF0QrpFYC7gg",
+      "keys": [
+        "resources_headline",
+        "resources_list"
+      ],
+      "pos": 21,
+      "type": "section"
+    },
+    "resources_headline": {
+      "id": "Tpw2RSYyQKy0eMWcLr0ZmA",
+      "pos": 22,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "resources_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "2wU_jyI8TfeTJlIW5aMiZA",
+      "pos": 23,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "who_we_are": {
+      "id": "XwSUl8l0SDG-Rp_ARZEmyg",
+      "keys": [
+        "who_we_are_headline",
+        "who_we_are_paragraph"
+      ],
+      "pos": 8,
+      "type": "section"
+    },
+    "who_we_are_headline": {
+      "id": "4BSooE1ATnWKALFx-U8XGg",
+      "pos": 9,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "who_we_are_paragraph": {
+      "id": "pn7_6HxjSDiCfQli2J78Zg",
+      "pos": 10,
+      "required": true,
+      "translatable": true,
+      "type": "richtext"
+    }
+  }
+}

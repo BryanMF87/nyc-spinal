@@ -1,0 +1,188 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "our_doctors",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "bottom_paragraph": {
+      "id": "c6qqUJkrTtK4ZRhFKq6igw",
+      "pos": 21,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "bottom_paragraph_headline": {
+      "id": "S6y_tvwfSzmBRbUQFXg5Hg",
+      "pos": 20,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero": {
+      "id": "1dd45_6LSAi6bpAl2i48iQ",
+      "keys": [
+        "hero_image",
+        "hero_headline",
+        "hero_subheadline"
+      ],
+      "pos": 0,
+      "type": "section"
+    },
+    "hero_headline": {
+      "id": "9HwXeMWnQNK6zfmune0dYg",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_image": {
+      "id": "VKesW57lS96sslle36ZFGg",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "hero_subheadline": {
+      "id": "5omDqQHkQWaBxV2hmxxdAw",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "page_text": {
+      "id": "IGswy_rsTzyvn2Sebw3dpQ",
+      "keys": [
+        "top_paragraph",
+        "bottom_paragraph_headline",
+        "bottom_paragraph"
+      ],
+      "pos": 18,
+      "type": "section"
+    },
+    "shah": {
+      "id": "wfrCyiZbQimlndHRBap-uw",
+      "keys": [
+        "shah_link",
+        "shah_link_text",
+        "shah_paragraph",
+        "shah_title",
+        "shah_headline",
+        "shah_image"
+      ],
+      "pos": 11,
+      "type": "section"
+    },
+    "shah_headline": {
+      "id": "ZFApdL_JTgqdgbx8ovAJyQ",
+      "pos": 13,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "shah_image": {
+      "id": "QVUT4yowT_m4RJr_Dyz8hA",
+      "pos": 12,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "shah_link": {
+      "id": "InTcWFIlQ9CYqHPuDur6KQ",
+      "pos": 17,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "shah_link_text": {
+      "id": "8oTxcI2dSr2v0sKqbYEECw",
+      "pos": 16,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "shah_paragraph": {
+      "id": "efm7hNSHQ52CUO9m7OVnnQ",
+      "pos": 15,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "shah_title": {
+      "id": "-oIixdz4RPmHpZCoQYpiGA",
+      "pos": 14,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "tindel": {
+      "id": "0FfXAY0qSsqUhXlGBj7z4g",
+      "keys": [
+        "tindel_headline",
+        "tindel_title",
+        "tindel_paragraph",
+        "tindel_link",
+        "tindel_link_text",
+        "tindel_image"
+      ],
+      "pos": 4,
+      "type": "section"
+    },
+    "tindel_headline": {
+      "id": "ztehYrOzQwKdyhi1G8axMg",
+      "pos": 6,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "tindel_image": {
+      "id": "I9YuyP3VSXuLwLUF9K-ASg",
+      "pos": 5,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "tindel_link": {
+      "id": "8YRY7_02TBOagQ0JG0SCAQ",
+      "pos": 10,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "tindel_link_text": {
+      "id": "VcgpoAtLT3KOaH6FBbIHBw",
+      "pos": 9,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "tindel_paragraph": {
+      "id": "WdAA_IHVTc21N3RGULMDcA",
+      "pos": 8,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "tindel_title": {
+      "id": "sZIlKprnSN6ervU-rYgsIA",
+      "pos": 7,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "top_paragraph": {
+      "id": "SMo0gYfdSnWtvfZQv6xZkw",
+      "pos": 19,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

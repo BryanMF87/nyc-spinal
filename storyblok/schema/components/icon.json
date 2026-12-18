@@ -1,0 +1,60 @@
+{
+  "color": null,
+  "description": "Your basic icon component",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "icon",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "box": {
+      "id": "qCLm1V4QRQivFIv9GPs23Q",
+      "pos": 3,
+      "type": "boolean"
+    },
+    "box_color": {
+      "datasource_slug": "background-colors",
+      "default_value": "bg-white",
+      "id": "AopukBqEQrun_smkgKF21w",
+      "pos": 4,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    },
+    "icon": {
+      "field_type": "Iconify-plugin",
+      "id": "kENunnjyTLKcXcgZLzjoLg",
+      "options": [],
+      "pos": 1,
+      "required": true,
+      "type": "custom"
+    },
+    "tab-7e7b0629-f0e2-4a65-acf2-e3c5ef41eecb": {
+      "display_name": "Styling",
+      "id": "fnsGKfDiSmWs8uPF70Huyw",
+      "keys": [
+        "color",
+        "box",
+        "box_color",
+        "text_color"
+      ],
+      "pos": 2,
+      "type": "tab"
+    },
+    "text_color": {
+      "datasource_slug": "text-colors",
+      "default_value": "text-secondary",
+      "display_name": "Text color",
+      "id": "ydEvvhlcQNmkkKyWN1EO5A",
+      "pos": 0,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}

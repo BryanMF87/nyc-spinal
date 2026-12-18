@@ -1,0 +1,30 @@
+{
+  "color": null,
+  "description": "Goes inside faq section",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "faq_item",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "answer": {
+      "id": "RJmymbYfQUuj8DuRVBZIuQ",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "question": {
+      "id": "TuaTR9xaRR-o-zIUojA99w",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

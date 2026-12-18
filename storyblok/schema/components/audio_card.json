@@ -1,0 +1,59 @@
+{
+  "color": null,
+  "description": "A card to display an audio file",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "audio_card",
+  "preview_field": null,
+  "preview_image": "//a.storyblok.com/f/286588373298994/x/e5c17ee20d/audio-card.png",
+  "preview_tmpl": null,
+  "schema": {
+    "audio_file": {
+      "filetypes": [
+        "audios"
+      ],
+      "id": "bcVisctWRUSAlxLjg6PJIQ",
+      "pos": 2,
+      "translatable": true,
+      "type": "asset"
+    },
+    "heading": {
+      "id": "Q9xYDcQeSGydK3PKxXEl9g",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    },
+    "icon": {
+      "field_type": "Iconify-plugin",
+      "id": "cdprqK77SP6rUtj-UgeHLQ",
+      "options": [],
+      "pos": 0,
+      "type": "custom"
+    },
+    "link": {
+      "allow_target_blank": true,
+      "asset_link_type": true,
+      "id": "MNpI7PvYQoStZdkA9R5trw",
+      "pos": 3,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "link_label": {
+      "id": "Xthfx4nhRYCQM-Xm6LUBww",
+      "pos": 4,
+      "translatable": true,
+      "type": "text"
+    },
+    "transcript": {
+      "description": "Full transcript shown under the player in a \"Read transcript\" section. Leave empty to show only the link.",
+      "display_name": "Transcript",
+      "id": "919agbhYR2atzbLUkP4nsg",
+      "pos": 5,
+      "type": "richtext"
+    }
+  }
+}

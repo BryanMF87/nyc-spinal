@@ -1,0 +1,50 @@
+{
+  "color": null,
+  "description": "A huge call to action banner",
+  "display_name": "Mega CTA Banner",
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "mega_cta_banner",
+  "preview_field": null,
+  "preview_image": "//a.storyblok.com/f/286588373298994/x/f539e11a27/screenshot-2026-02-26-145605.png",
+  "preview_tmpl": null,
+  "schema": {
+    "buttons": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "button"
+      ],
+      "id": "dCg2g6xTSmSFolpJ5wZ8Ag",
+      "maximum": 1,
+      "minimum": 0,
+      "pos": 3,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "heading": {
+      "id": "er12lJKmSCupe0goDlQ7Pg",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    },
+    "tab-390cb4ac-d93d-438e-9e06-dd64cda7437d": {
+      "display_name": "Style",
+      "id": "OQy0rNk9Q46eBt1kzadDfQ",
+      "keys": [
+        "variant"
+      ],
+      "pos": 5,
+      "type": "tab"
+    },
+    "text": {
+      "id": "3uPeJBnaRquSzIlyA--YHg",
+      "pos": 2,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

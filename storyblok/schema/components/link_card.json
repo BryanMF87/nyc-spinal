@@ -1,0 +1,34 @@
+{
+  "color": null,
+  "description": "A card that acts as a clickable link",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "link_card",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "heading": {
+      "id": "hdEoBzSpRlCvqFvVQrenoQ",
+      "pos": 0,
+      "translatable": true,
+      "type": "text"
+    },
+    "link": {
+      "id": "te_UwY2USH2pOpvtYd3Pag",
+      "pos": 2,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "text": {
+      "id": "rftzx4XdTC2k5FSHNysE6w",
+      "pos": 1,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

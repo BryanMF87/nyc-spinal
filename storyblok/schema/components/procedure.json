@@ -1,0 +1,119 @@
+{
+  "color": null,
+  "description": "A template for all procedures",
+  "display_name": null,
+  "folder": null,
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": false,
+  "is_root": true,
+  "name": "procedure",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "faqs": {
+      "component_whitelist": [
+        "faq_item"
+      ],
+      "id": "4K61vU2eT8uBBe5WSiMt9g",
+      "pos": 8,
+      "required": false,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "for_who": {
+      "id": "aV84RX70S2-A65RWWLxS9Q",
+      "pos": 6,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "hero_description": {
+      "id": "9dIfhu_kSAWp2zDADEaing",
+      "pos": 5,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "kind_of_treatment": {
+      "id": "VRu6GjVISdegBDhtczJZTQ",
+      "options": [
+        {
+          "_uid": "ca49e379-dd8d-45a0-b8a4-9b03c6e17ab7",
+          "name": "Surgical",
+          "value": "surgical"
+        },
+        {
+          "_uid": "1d0a7720-fd4b-43c3-a555-2de09eb28df4",
+          "name": "Non-Surgical",
+          "value": "non-surgical"
+        }
+      ],
+      "pos": 2,
+      "required": true,
+      "type": "option",
+      "use_uuid": true
+    },
+    "meta_description": {
+      "id": "xS0iK6t4Q3CqQ5k2uRYLow",
+      "pos": 3,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "meta_keywords": {
+      "id": "YTizVnmqSYWjsHX14bEVNg",
+      "pos": 4,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "non_surgical_options": {
+      "description": "This is old data from the previous website, currently not displayed",
+      "id": "qEqYD1X-RrOMxTLdxaQUAw",
+      "pos": 11,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "postOpCare": {
+      "description": "This is old data from the previous website, currently not displayed",
+      "id": "5fKfYihsQ3W4qKznVqpchw",
+      "pos": 10,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "procedure_info": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "o7_-vpZ0QC2VB4OSTbZB7w",
+      "pos": 7,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "recovery": {
+      "description": "This is old data from the previous website, currently not displayed",
+      "id": "6-FIrbb6QzekFoqGlK1V9w",
+      "pos": 9,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "seo": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "seo"
+      ],
+      "id": "MjmoPJGXS7SY5sbVs0h21g",
+      "maximum": 1,
+      "pos": 0,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "title": {
+      "id": "l_clkOXHQtass9ub3lL-sg",
+      "pos": 1,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

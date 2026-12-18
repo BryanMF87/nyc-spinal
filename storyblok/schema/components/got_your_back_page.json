@@ -1,0 +1,262 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "got_your_back_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "amazon_button_link": {
+      "id": "2qNDgOpXQhaPiL5nIqY1Ng",
+      "pos": 12,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "amazon_button_text": {
+      "id": "0uahTQC8RSm49oG39_Prcg",
+      "pos": 11,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "author": {
+      "id": "gOQq09EcQmuy274fYn813Q",
+      "keys": [
+        "author_link",
+        "author_link_text",
+        "author_paragraph",
+        "author_image",
+        "author_headline"
+      ],
+      "pos": 17,
+      "type": "section"
+    },
+    "author_headline": {
+      "id": "oQgpB-QVRqGHUUP60gu1wg",
+      "pos": 18,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "author_image": {
+      "id": "EyfzBSY7TvmTqo-3j23LTQ",
+      "pos": 19,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "author_link": {
+      "id": "jSgm7CjUTCiNqKdaEBooYg",
+      "pos": 22,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "author_link_text": {
+      "id": "CqfgY6LmTniHx3PWgCsDWQ",
+      "pos": 21,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "author_paragraph": {
+      "id": "yavuYKNuRCKQpVDEH0q-2Q",
+      "pos": 20,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "cta": {
+      "id": "pSLst4t6Q6aVlg-qIxTc9A",
+      "keys": [
+        "cta_headline",
+        "cta_paragraph",
+        "cta_button",
+        "cta_link"
+      ],
+      "pos": 26,
+      "type": "section"
+    },
+    "cta_button": {
+      "id": "bs_VuoCNTZyh4pgHcTjFMQ",
+      "pos": 29,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "cta_headline": {
+      "id": "uMUUxylsT5q3HUWZDbfS2g",
+      "pos": 27,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "cta_link": {
+      "id": "AU0ytyQ9ReOYGgJAkGnhzg",
+      "pos": 30,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "cta_paragraph": {
+      "id": "1EJCsldqTm61f8T-upcWGA",
+      "pos": 28,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "excerpt_button_link": {
+      "id": "_JgIWPCnTgGNtM-gC4v8pg",
+      "pos": 10,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "excerpt_button_text": {
+      "id": "8SfEFz0jSOWt2EG_Uwv4Dg",
+      "pos": 9,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero": {
+      "id": "Y0A8T1jNRNObqYdjGyEkIg",
+      "keys": [
+        "hero_image",
+        "hero_subheadline_top",
+        "hero_headline",
+        "hero_subheadline_middle",
+        "hero_subheadline_bottom"
+      ],
+      "pos": 0,
+      "type": "section"
+    },
+    "hero_headline": {
+      "id": "vWAJMFPFSwil4HCRcK548A",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_image": {
+      "id": "fGFVtjEqTb6oQJlvdmhq9Q",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "hero_subheadline_bottom": {
+      "id": "tF5WOlkMTxSh9m531bwStg",
+      "pos": 5,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_subheadline_middle": {
+      "id": "h5C37mPfQs2rFNNl76SlNA",
+      "pos": 4,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_subheadline_top": {
+      "id": "UYwBGNGeRs6jeBmkvtIqVw",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "inside_the_book": {
+      "id": "YG2XN6MgT4ShwwBLK35kBg",
+      "keys": [
+        "inside_the_book_icon",
+        "inside_the_book_headline",
+        "inside_the_book_list"
+      ],
+      "pos": 13,
+      "type": "section"
+    },
+    "inside_the_book_headline": {
+      "id": "UqHv9O_qRyWGl6nGn-C6Iw",
+      "pos": 15,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "inside_the_book_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "ojz6vv0jTM63pamTJ9fZfQ",
+      "options": [],
+      "pos": 14,
+      "required": true,
+      "type": "custom"
+    },
+    "inside_the_book_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "6g6wFYEST--LKtfY8tYrpA",
+      "pos": 16,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "quote": {
+      "id": "fg5PZKpuSy2XdTJF1naOZg",
+      "keys": [
+        "quote_headline",
+        "quote_paragraph"
+      ],
+      "pos": 23,
+      "type": "section"
+    },
+    "quote_headline": {
+      "id": "LaSqToSKRGaoqhcZXv26Sw",
+      "pos": 24,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "quote_paragraph": {
+      "id": "yQNZVc-dRPG_WAFcAMRaYg",
+      "pos": 25,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "the_book": {
+      "id": "cR8G1DcST8SOYsivrYE5gw",
+      "keys": [
+        "excerpt_button_link",
+        "excerpt_button_text",
+        "the_book_quote",
+        "the_book_image",
+        "amazon_button_text",
+        "amazon_button_link"
+      ],
+      "pos": 6,
+      "type": "section"
+    },
+    "the_book_image": {
+      "id": "PhKhwWJcRqiJG1GRTw8bfQ",
+      "pos": 7,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "the_book_quote": {
+      "id": "z5hBCzZCQFK3PHJDp52HGw",
+      "pos": 8,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "color": null,
+  "description": "A card list component that displays an icon with text",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "icon_text",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "heading": {
+      "id": "8bdDr8N2RLag9SOATYhFQA",
+      "pos": 1,
+      "required": false,
+      "translatable": true,
+      "type": "text"
+    },
+    "icon": {
+      "field_type": "Iconify-plugin",
+      "id": "sShEiOIJQDWKeDM7ewDg9w",
+      "options": [],
+      "pos": 0,
+      "required": true,
+      "type": "custom"
+    },
+    "text": {
+      "id": "FrthRvQ8Sz6QIwm_ysuPuQ",
+      "pos": 2,
+      "required": false,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "variant": {
+      "default_value": "large",
+      "id": "KDVLMuKMQRGoZx6L8hh8Fg",
+      "options": [
+        {
+          "_uid": "56ec8e9e-74da-4a17-9fbd-ad2c357682de",
+          "name": "small",
+          "value": "small"
+        },
+        {
+          "_uid": "ae237765-8ce3-406b-97f2-83a2c87ac5cc",
+          "name": "large",
+          "value": "large"
+        },
+        {
+          "_uid": "4e466558-6746-4480-8897-2d4bcc94165d",
+          "name": "featured",
+          "value": "featured"
+        }
+      ],
+      "pos": 3,
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "GlobalBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "footer_link",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "label": {
+      "id": "E90autJ_Q6ePMgM-au53Hw",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "link": {
+      "allow_target_blank": true,
+      "asset_link_type": true,
+      "id": "z4rfr5EQTDuBabibuSRO5A",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    }
+  }
+}

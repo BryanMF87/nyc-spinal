@@ -35,6 +35,8 @@ Key files:
 | `npm run build:export` | Static export to `out/` (what Vercel runs for `main`, and what goes to GoDaddy) |
 | `npm run test:export` | Smoke-test `out/`: every published page exported, sitemap, robots, `.htaccess`, no tokens |
 | `npm run test:a11y` | Accessibility scan of `out/` (axe-core, WCAG 2.1 A/AA, every page at desktop and phone widths, every accordion and menu opened). Add `-- --base <url>` to scan a live site. See [docs/ACCESSIBILITY_AUDIT.md](docs/ACCESSIBILITY_AUDIT.md). |
+| `npm run schema:pull` | Save the Storyblok content model (components, folders, colour datasources, languages) to `storyblok/schema/`. Needs `STORYBLOK_MANAGEMENT_TOKEN`. Run it after changing anything in Storyblok's block library, then commit. |
+| `npm run schema:check` | Check the code against `storyblok/schema/`: every mapped component exists, every usable component has React code, allowed blocks exist, and fields read in code exist (warnings). Runs in CI. |
 | `npm run htaccess` | Regenerate `public/.htaccess` (from `docs/REDIRECT_MAP.md` and `security-headers.mjs`) and the security headers in `vercel.json` |
 
 ## Local development
@@ -124,6 +126,11 @@ Documentation: https://www.storyblok.com/docs/guide/introduction
 - **Condition / Procedure template:** the foundation for reusable condition and procedure pages. These don't use Page.
 - **Section:** used directly on content types to start a new section of content. It holds all other bloks.
 - **Layout:** bloks such as `layout_2_col` and `grid` organise smaller bloks, and are used directly inside Section bloks.
+
+## The content model in git
+`storyblok/schema/` holds the block library as JSON: one file per component, plus the folders, the colour datasources (`datasources/`) and the languages. It's the record of the content model and its history.
+
+**After changing anything in Storyblok's block library** (a field, an option, a folder, a datasource), run `npm run schema:pull`, check `git diff storyblok/schema` shows what you expect, and commit it, with the code change if there is one. CI runs `npm run schema:check`, so code and schema can't silently drift apart. Intentional exceptions, such as React-only components, are listed with reasons at the top of `scripts/check-schema.mjs`.
 
 ## Adding a blok
 1. Create the component in Storyblok.

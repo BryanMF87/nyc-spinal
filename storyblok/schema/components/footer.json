@@ -1,0 +1,60 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "GlobalBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": true,
+  "name": "footer",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "copyright_text": {
+      "id": "dWZ6wiIbSSePQ4fS6K9Z0w",
+      "pos": 2,
+      "translatable": true,
+      "type": "text"
+    },
+    "locations": {
+      "component_whitelist": [
+        "footer_location"
+      ],
+      "id": "EuFzc5wAQGiLNcTnXY24HA",
+      "minimum": 1,
+      "pos": 3,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "logo": {
+      "id": "XSElgCAbSjmmysGaVKcaLg",
+      "pos": 0,
+      "translatable": true,
+      "type": "asset"
+    },
+    "navigation_links": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "footer_link",
+        "link"
+      ],
+      "id": "HUokrpkgQ16-kqIbU9ZwgQ",
+      "minimum": 1,
+      "pos": 4,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "phone_number": {
+      "id": "EFHtGIS5RzaBpv2Ww8kgqA",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

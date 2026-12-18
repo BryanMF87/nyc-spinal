@@ -1,0 +1,37 @@
+{
+  "color": null,
+  "description": "A thumbnail image with a title underneath",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "thumbnail_card",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "card_background": {
+      "id": "jFHNXQGuSoCcdNfAwZAlMw",
+      "pos": 2,
+      "type": "boolean"
+    },
+    "image": {
+      "filetypes": [
+        "images"
+      ],
+      "id": "p1LWiaZvR029OOz9g02WUQ",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "title": {
+      "id": "EofPPvqkQ6G7oiPeL_oi4Q",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

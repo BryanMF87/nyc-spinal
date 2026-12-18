@@ -1,0 +1,39 @@
+{
+  "color": null,
+  "description": "Used in the Grid component to add columns of content",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "column",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "content": {
+      "id": "PqBI3opaS52s_1Y4yv9tFg",
+      "pos": 1,
+      "type": "bloks"
+    },
+    "tab-3b784627-4dbc-43b4-be3c-4dbefb515956": {
+      "display_name": "Styling",
+      "id": "O3hGJ028Q7S-PE2--1FZVg",
+      "keys": [
+        "width"
+      ],
+      "pos": 0,
+      "type": "tab"
+    },
+    "width": {
+      "description": "",
+      "id": "JpC9PMkgROqhs2v58m3k4g",
+      "max_value": 12,
+      "min_value": 1,
+      "pos": 2,
+      "type": "number",
+      "use_uuid": true
+    }
+  }
+}

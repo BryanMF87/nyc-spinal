@@ -1,0 +1,234 @@
+{
+  "color": null,
+  "description": "Pre visitation page",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "before_your_visit",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "appointment": {
+      "id": "tuydCq4NSkGxJqLA4wNKVg",
+      "keys": [
+        "appointment_icon",
+        "appointment_headline",
+        "appointment_subheadline",
+        "appointment_button",
+        "link",
+        "appointment_link"
+      ],
+      "pos": 12,
+      "type": "section"
+    },
+    "appointment_button": {
+      "id": "CjboCLX4T82C2f0BK4Bcaw",
+      "pos": 16,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "appointment_headline": {
+      "id": "ezKaNiO_SkaqVJkICg5t3w",
+      "pos": 14,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "appointment_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "hRTB0ZWiSS6IxeCqET90rw",
+      "options": [],
+      "pos": 13,
+      "type": "custom"
+    },
+    "appointment_link": {
+      "display_name": "appointment_link",
+      "id": "MHfrGWeTRAusphR67DXnTg",
+      "pos": 17,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "appointment_subheadline": {
+      "id": "jJVDfbR4Tv2uXjLr9gvtFA",
+      "pos": 15,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero": {
+      "id": "2hP7HaeeSNGWhWjttaptWA",
+      "keys": [
+        "hero_headline",
+        "hero_subheadline",
+        "hero_image"
+      ],
+      "pos": 0,
+      "type": "section"
+    },
+    "hero_headline": {
+      "id": "hNDs3u-PRSuBup3HaLhMhQ",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_image": {
+      "id": "dBqYV7PdTJ2T281ubqoW_A",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "hero_subheadline": {
+      "id": "YhdtvY3_RpGv95hox0jppg",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "locations": {
+      "id": "g5O1Qt0LQIq_SHUoGtcRug",
+      "keys": [
+        "locations_headline",
+        "locations_text",
+        "locations_button",
+        "locations_link"
+      ],
+      "pos": 21,
+      "type": "section"
+    },
+    "locations_button": {
+      "id": "07w9HL7uQKOZnNphV6TptA",
+      "pos": 24,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "locations_headline": {
+      "id": "II7fJElWQh6NAja8FbrhNw",
+      "pos": 22,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "locations_link": {
+      "id": "u2nkcWHJRBOUAwpGwWYijA",
+      "pos": 25,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "locations_text": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "npF2XCUcTsuAt_ERQDRDzw",
+      "pos": 23,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "note": {
+      "id": "2zUaMCH6Q3Kws4LnuzdmWQ",
+      "keys": [
+        "note_icon",
+        "note_headline",
+        "note_paragraph"
+      ],
+      "pos": 8,
+      "type": "section"
+    },
+    "note_headline": {
+      "id": "eXhHf0avRdCs-nqIrPceIA",
+      "pos": 10,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "note_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "P2KwI3HoRCG_NgwPfB1yMg",
+      "options": [],
+      "pos": 9,
+      "required": true,
+      "type": "custom"
+    },
+    "note_paragraph": {
+      "id": "DRMGGxguRGuJfZNs_FlrIQ",
+      "pos": 11,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "records": {
+      "id": "s1rSzkBSRI6TsvhoEuPfJA",
+      "keys": [
+        "records_headline",
+        "records_subheadline",
+        "records_list"
+      ],
+      "pos": 4,
+      "type": "section"
+    },
+    "records_headline": {
+      "id": "gAGYuBsnReG6gF3wVlLvtQ",
+      "pos": 5,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "records_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "RJKoGUF3T9O2bHLCAZErEw",
+      "pos": 7,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "records_subheadline": {
+      "id": "ulfuIHOIScaRXHz00XMEwQ",
+      "pos": 6,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "tips": {
+      "id": "atqUfrx1SJmZ9VuYuJfd7w",
+      "keys": [
+        "tips_headline",
+        "tips_text"
+      ],
+      "pos": 18,
+      "type": "section"
+    },
+    "tips_headline": {
+      "id": "aiBsS-dFRGalWKqeA50SIA",
+      "pos": 19,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "tips_text": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "8A3lKye5SlCq2suMFgVDHg",
+      "pos": 20,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    }
+  }
+}

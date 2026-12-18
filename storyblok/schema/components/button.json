@@ -1,0 +1,165 @@
+{
+  "color": null,
+  "description": null,
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "button",
+  "preview_field": null,
+  "preview_image": "//a.storyblok.com/f/286588373298994/x/8d0f61ea4d/screenshot-2026-02-26-145443.png",
+  "preview_tmpl": null,
+  "schema": {
+    "arrow_icon": {
+      "id": "78H0yOwfTkaQ1Iah1b5z9Q",
+      "pos": 9,
+      "type": "boolean"
+    },
+    "borderRadius": {
+      "default_value": "large",
+      "description": "How rounded do you want your button edges?",
+      "id": "AasnzymMQuSgxxXpydU7TA",
+      "options": [
+        {
+          "_uid": "615d5f46-4acd-4a09-926b-7add3ebb423f",
+          "name": "none",
+          "value": "none"
+        },
+        {
+          "_uid": "f5354e64-0cd4-4abf-80c2-4f6efdbc9ce1",
+          "name": "small",
+          "value": "small"
+        },
+        {
+          "_uid": "c2b81c49-2730-449a-b527-34ba63eb7236",
+          "name": "medium",
+          "value": "medium"
+        },
+        {
+          "_uid": "6612a58e-013d-4789-aba0-569bc5f8c133",
+          "name": "large",
+          "value": "large"
+        },
+        {
+          "_uid": "892f7940-11c5-421e-925d-730e37e385c5",
+          "name": "xlarge",
+          "value": "xlarge"
+        },
+        {
+          "_uid": "7c8b3b76-246b-44bf-a394-dca52e42e49c",
+          "name": "full",
+          "value": "full"
+        }
+      ],
+      "pos": 3,
+      "type": "option",
+      "use_uuid": true
+    },
+    "center": {
+      "default_value": false,
+      "description": "Center the button in the middle",
+      "id": "ftEbmD1ATeer1BiIdjX18Q",
+      "pos": 4,
+      "type": "boolean"
+    },
+    "fullWidth": {
+      "id": "Z1exlTh1SquwB3Rar1HgfA",
+      "pos": 5,
+      "type": "boolean"
+    },
+    "link": {
+      "allow_target_blank": true,
+      "asset_link_type": true,
+      "email_link_type": true,
+      "id": "Wf77CzMaQQukklqpBw7WEA",
+      "link_scope": "",
+      "pos": 7,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "size": {
+      "default_value": "large",
+      "id": "VYqzfVQ-RVmUiaHtrpvpyg",
+      "options": [
+        {
+          "_uid": "fdb87f0a-a117-4c2d-8075-189dc86093b3",
+          "name": "small",
+          "value": "small"
+        },
+        {
+          "_uid": "b867516d-e4b8-4f6c-ba81-4101377b324a",
+          "name": "large",
+          "value": "large"
+        }
+      ],
+      "pos": 2,
+      "type": "option",
+      "use_uuid": true
+    },
+    "tab-01cd42c4-72b5-42da-912c-c684e18f8ad9": {
+      "display_name": "Styling",
+      "id": "Ac1CxHK1QtqRLMaE4Y-K2Q",
+      "keys": [
+        "borderRadius",
+        "fullWidth",
+        "center",
+        "size",
+        "variant",
+        "type"
+      ],
+      "pos": 8,
+      "type": "tab"
+    },
+    "text": {
+      "id": "A4LQz6_NSHaCfW-WwwyEBg",
+      "pos": 6,
+      "translatable": true,
+      "type": "text"
+    },
+    "type": {
+      "default_value": "primary",
+      "id": "PRlhlep9QUmQVM_siXT__w",
+      "options": [
+        {
+          "_uid": "0e483e71-e662-4671-b9d3-33dccf020ac2",
+          "name": "primary",
+          "value": "primary"
+        },
+        {
+          "_uid": "ae38a13e-77c0-4f83-bb85-68edaa57a735",
+          "name": "white",
+          "value": "white"
+        },
+        {
+          "_uid": "1317978d-9264-4e25-b4ef-ff06f207fbf9",
+          "name": "accent",
+          "value": "accent"
+        }
+      ],
+      "pos": 1,
+      "type": "option",
+      "use_uuid": true
+    },
+    "variant": {
+      "default_value": "filled",
+      "id": "IYxEUqf3R2OtPc3MuuriXg",
+      "options": [
+        {
+          "_uid": "d01ffae5-e7e5-483d-bf4b-bf24ff56a267",
+          "name": "filled",
+          "value": "filled"
+        },
+        {
+          "_uid": "3c0e007c-5e82-483a-a70f-9e7a861014e5",
+          "name": "outline",
+          "value": "outline"
+        }
+      ],
+      "pos": 0,
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}

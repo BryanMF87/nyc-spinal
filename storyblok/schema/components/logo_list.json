@@ -1,0 +1,30 @@
+{
+  "color": null,
+  "description": "A list of logos",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "logo_list",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "heading": {
+      "id": "YmJe8u9SQyOBSjc53Wk6TQ",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "logos": {
+      "id": "GbdK0yP7TXeQo4zlFdUQZA",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "multiasset"
+    }
+  }
+}

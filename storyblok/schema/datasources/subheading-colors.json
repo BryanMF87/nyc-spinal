@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "name": "white",
+      "value": "text-white"
+    },
+    {
+      "name": "secondary",
+      "value": "text-secondary"
+    },
+    {
+      "name": "highlight",
+      "value": "text-highlight"
+    },
+    {
+      "name": "accent",
+      "value": "text-accent"
+    }
+  ],
+  "name": "Subheading Colors",
+  "slug": "subheading-colors"
+}

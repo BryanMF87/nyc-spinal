@@ -1,0 +1,76 @@
+{
+  "color": null,
+  "description": "A card with an image/video asset on top",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "media_card",
+  "preview_field": null,
+  "preview_image": "//a.storyblok.com/f/286588373298994/x/d0484ceffb/media-card-thumbnail.png",
+  "preview_tmpl": null,
+  "schema": {
+    "asset": {
+      "filetypes": [
+        "images",
+        "videos"
+      ],
+      "id": "ozDzktWhTY-qOc6Tlqr2tA",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "captions": {
+      "description": "Captions for a video asset, in WebVTT format (starts with WEBVTT). Shown with the player's CC button.",
+      "display_name": "Captions (WebVTT)",
+      "id": "6mSXg2QyQyCMN6iPWXgnYQ",
+      "pos": 5,
+      "type": "textarea"
+    },
+    "heading": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "heading"
+      ],
+      "id": "mU_VBMNAR1e8vqJHHrRV2g",
+      "maximum": 1,
+      "pos": 1,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "text"
+    },
+    "link": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "link"
+      ],
+      "id": "7pYFwVEpRI2IORK1TXxcAA",
+      "maximum": 1,
+      "minimum": 0,
+      "pos": 3,
+      "required": false,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "text": {
+      "id": "pdZcCZmETbKt-XD-jsPy8g",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "transcript": {
+      "description": "Full transcript shown under the video in a \"Read transcript\" section.",
+      "display_name": "Transcript",
+      "id": "Og5VTHRUQmONZNPHBTFVRQ",
+      "pos": 4,
+      "type": "richtext"
+    }
+  }
+}

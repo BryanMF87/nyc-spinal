@@ -1,0 +1,47 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "featured_card",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "button": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "button"
+      ],
+      "id": "IK5f2Ij-SZ6JM4mZ0hTcmw",
+      "maximum": 1,
+      "minimum": 0,
+      "pos": 3,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "description": {
+      "id": "3Gsbtm9bQw2VhKtez9KS9w",
+      "pos": 2,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "heading": {
+      "id": "PINyU4n9Q5WTRt3p9CSERQ",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    },
+    "image": {
+      "id": "b8cD2FZBT8i2YTlXRorfsw",
+      "pos": 0,
+      "translatable": true,
+      "type": "asset"
+    }
+  }
+}

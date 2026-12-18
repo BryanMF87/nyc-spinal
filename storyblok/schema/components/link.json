@@ -1,0 +1,113 @@
+{
+  "color": null,
+  "description": "A link item used in list of links for navigation purposes",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "link",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "icon": {
+      "description": "Used if the link has an icon associated",
+      "field_type": "Iconify-plugin",
+      "id": "5mt9enEoRXKciaTFIK-0aA",
+      "options": [],
+      "pos": 1,
+      "type": "custom"
+    },
+    "icon_position": {
+      "default_value": "left",
+      "id": "WrDXKsdGRKWCn_ZOBnmM2Q",
+      "options": [
+        {
+          "_uid": "417c9fca-58b1-437e-8bf1-c7fbbe5ea39e",
+          "name": "left",
+          "value": "left"
+        },
+        {
+          "_uid": "0243bb31-f149-4de0-a118-0d79d78deb91",
+          "name": "right",
+          "value": "right"
+        }
+      ],
+      "pos": 0,
+      "type": "option",
+      "use_uuid": true
+    },
+    "link_to": {
+      "allow_target_blank": true,
+      "asset_link_type": true,
+      "id": "JQaJd6x8RIqw3xSYxBRxrw",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "tab-2dbe7763-4b0b-4cd7-884c-074c3295ecdc": {
+      "display_name": "Styling",
+      "id": "Lb53Y0sLTNeITAdMMpXs3A",
+      "keys": [
+        "icon_position",
+        "text_size",
+        "text_color"
+      ],
+      "pos": 4,
+      "type": "tab"
+    },
+    "text": {
+      "description": "The primary text field for the link",
+      "id": "bmm7fNwRRq6OL5fVkDcoUA",
+      "pos": 2,
+      "translatable": true,
+      "type": "text"
+    },
+    "text_color": {
+      "default_value": "color",
+      "id": "9ptrwBY3RkOlsJX-mk9J1g",
+      "options": [
+        {
+          "_uid": "44ed9fec-72ae-49a5-b7ea-2954b4fd4bb2",
+          "name": "color",
+          "value": "color"
+        },
+        {
+          "_uid": "b20f444a-4f5b-47db-8142-dabeb014f91f",
+          "name": "white",
+          "value": "white"
+        }
+      ],
+      "pos": 6,
+      "type": "option",
+      "use_uuid": true
+    },
+    "text_size": {
+      "default_value": "base",
+      "id": "_CMPnrnASsS9zE6HcwUwnw",
+      "options": [
+        {
+          "_uid": "13e567c3-93ee-4681-aeec-a2c867fe0810",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "b9afa092-bbe8-4145-a722-e48e46b213cb",
+          "name": "base",
+          "value": "base"
+        },
+        {
+          "_uid": "9ab4e86a-2178-4641-98bf-de75504b4a8b",
+          "name": "lg",
+          "value": "lg"
+        }
+      ],
+      "pos": 5,
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}

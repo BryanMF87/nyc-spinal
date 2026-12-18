@@ -1,0 +1,36 @@
+{
+  "color": null,
+  "description": "A single card that acts like a drop-down accordion menu",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "accordion_card",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "body": {
+      "component_denylist": [],
+      "component_group_whitelist": [],
+      "component_whitelist": [
+        "button",
+        "richtext",
+        "media_block"
+      ],
+      "id": "nGkmUElsQd-UWzx_RimIbQ",
+      "pos": 1,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "title": {
+      "id": "GsdQdlBGQuGLgEzltXzRyg",
+      "pos": 0,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

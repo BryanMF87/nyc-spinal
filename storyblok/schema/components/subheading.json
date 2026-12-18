@@ -1,0 +1,72 @@
+{
+  "color": null,
+  "description": "Subtext for a heading component",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "subheading",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "color": {
+      "datasource_slug": "subheading-colors",
+      "default_value": "default",
+      "id": "AjCrAWoiRNmfmjdWql7D5g",
+      "options": [
+        {
+          "_uid": "b53b80fa-68fe-4e7f-af52-73feae0a2351",
+          "name": "default",
+          "value": "default"
+        },
+        {
+          "_uid": "1e83a4ba-4abb-4525-b875-fc98a2b9b9fa",
+          "name": "",
+          "value": ""
+        }
+      ],
+      "pos": 2,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    },
+    "size": {
+      "default_value": "md",
+      "id": "28lALhWOSGy9Qx0KLP2Cyw",
+      "options": [
+        {
+          "_uid": "bb4efbbc-038b-4cf1-868a-88b0e76fda79",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "570e121a-0568-4bde-8301-5124da475247",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "953fd6ec-1d46-4c32-9723-850009f3f7ba",
+          "name": "lg",
+          "value": "lg"
+        },
+        {
+          "_uid": "bc134e92-ad71-4dde-8469-8a0d9df2d87d",
+          "name": "xl",
+          "value": "xl"
+        }
+      ],
+      "pos": 1,
+      "type": "option",
+      "use_uuid": true
+    },
+    "title": {
+      "id": "OO7yC0CIQveBPIDoNA8uDA",
+      "pos": 0,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "color": null,
+  "description": "A social media icon that links to an external site",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "social_icon",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "color": {
+      "datasource_slug": "text-colors",
+      "id": "Bl3LSqDkTyaUpbAS2xVD7w",
+      "pos": 3,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    },
+    "icon": {
+      "field_type": "Iconify-plugin",
+      "id": "y_yFJrEIRuulxuu_-k0Y9w",
+      "options": [],
+      "pos": 0,
+      "required": true,
+      "type": "custom"
+    },
+    "label": {
+      "description": "Optional for accessibility (aria-label)",
+      "id": "_djEd20LShSepu2_rvCzKA",
+      "pos": 2,
+      "translatable": true,
+      "type": "text"
+    },
+    "link": {
+      "allow_target_blank": true,
+      "force_link_scope": false,
+      "id": "zOo3va9eQUKYR3cDUlEB7A",
+      "pos": 1,
+      "translatable": true,
+      "type": "multilink"
+    }
+  }
+}

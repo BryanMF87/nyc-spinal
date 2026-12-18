@@ -1,0 +1,40 @@
+{
+  "color": null,
+  "description": "A navigational item for the main navigation on the website",
+  "display_name": null,
+  "folder": "GlobalBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "header_item",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "link": {
+      "id": "CNNh5nQwTxmihqElnUqPUw",
+      "pos": 1,
+      "required": false,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "submenu": {
+      "component_whitelist": [
+        "sub_menu_item"
+      ],
+      "id": "Vs4_iPk_RB6bFKtcF5D4DA",
+      "pos": 2,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "title": {
+      "id": "ecHGuiJERC6CETBYwYz-Zg",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

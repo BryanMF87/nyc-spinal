@@ -1,0 +1,119 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": null,
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": false,
+  "is_root": true,
+  "name": "condition",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "description": {
+      "description": "Describe the condition itself",
+      "id": "FLah8OOFRkK8z747-dvt5w",
+      "pos": 8,
+      "required": false,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "faqs": {
+      "component_whitelist": [
+        "faq_item"
+      ],
+      "description": "This field is not currently being displayed. It is currently holding old condition data",
+      "id": "SeOn7kdyQAOLHbNie95rQQ",
+      "pos": 12,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "headline": {
+      "id": "_M251BBKSG2kf6E7sQoaFQ",
+      "pos": 1,
+      "translatable": true,
+      "type": "text"
+    },
+    "image": {
+      "description": "A display image to represent the condition",
+      "id": "DdlFp9pdRw-Bxr_aIA_ecw",
+      "pos": 3,
+      "translatable": true,
+      "type": "asset"
+    },
+    "non_surgical_options": {
+      "allow_target_blank": false,
+      "component_whitelist": [
+        "list_item"
+      ],
+      "description": "This field is not currently being displayed. It is currently holding old condition data",
+      "id": "v5R5glN-TyaA1eWTpu5wnQ",
+      "pos": 11,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "overview_paragraph": {
+      "id": "HoNIYcrURoezK0NdTteCfw",
+      "pos": 6,
+      "required": false,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "patient_info_paragraph": {
+      "id": "aCg3WfYNTeOZsrxy-32aVA",
+      "pos": 7,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "post_care": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "description": "This field is not currently being displayed. It is currently holding old condition data",
+      "id": "TDapSGlER76JHNTyR3OT7Q",
+      "pos": 10,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "seo": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "seo"
+      ],
+      "id": "HsBy4vdqRfaQm0H3ACXY8g",
+      "maximum": 1,
+      "pos": 0,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "subheadline": {
+      "id": "bqVzTCvRQ0OKZ0V2yHBBOQ",
+      "pos": 2,
+      "translatable": true,
+      "type": "text"
+    },
+    "treatment": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "description": "This field is not currently being displayed. It is currently holding old condition data",
+      "id": "1jrmNKc9Ta6SQV2HAZzXCg",
+      "options": [],
+      "pos": 9,
+      "restrict_components": true,
+      "restrict_type": "",
+      "tooltip": false,
+      "translatable": true,
+      "type": "richtext"
+    }
+  }
+}

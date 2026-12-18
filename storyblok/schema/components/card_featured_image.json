@@ -1,0 +1,77 @@
+{
+  "color": null,
+  "description": "A featured image with text overlay",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "card_featured_image",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "decor": {
+      "default_value": true,
+      "id": "3Wb48kr0RvmgZ4NEYc25bQ",
+      "pos": 4,
+      "type": "boolean"
+    },
+    "heading": {
+      "id": "JZRzAj5TTEOOAo_Mrfp1VA",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "image": {
+      "id": "aVjaINhSQ0qK-8Asg2Affg",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "tab-34c676cd-1855-4ac4-acfc-2e0676f2b403": {
+      "display_name": "Styling",
+      "id": "NMZ2zRhVSsSs_C4GdvK0Aw",
+      "keys": [
+        "decor"
+      ],
+      "pos": 3,
+      "type": "tab"
+    },
+    "text": {
+      "customize_toolbar": true,
+      "id": "KB1Q5WM8T9qFkqa9bY--hg",
+      "pos": 1,
+      "toolbar": [
+        "bold",
+        "list",
+        "ai-complete",
+        "ai-shorten",
+        "ai-extend",
+        "ai-rephrase",
+        "copy",
+        "cut",
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6",
+        "image",
+        "italic",
+        "link",
+        "hrule",
+        "paste-action",
+        "paragraph",
+        "olist",
+        "quote",
+        "underline"
+      ],
+      "translatable": true,
+      "type": "richtext"
+    }
+  }
+}

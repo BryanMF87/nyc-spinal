@@ -1,0 +1,30 @@
+{
+  "color": null,
+  "description": "Create page layouts with 2-4 content columns",
+  "display_name": "Columns",
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "columns",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "columns": {
+      "component_whitelist": [
+        "column"
+      ],
+      "default_value": "[\n    {\n      \"_uid\": \"col1\",\n      \"component\": \"column\"\n    },\n    {\n      \"_uid\": \"col2\",\n      \"component\": \"column\"\n    }\n]",
+      "description": "Add blocks to create up to 4 columns for content layout",
+      "id": "I4iY-Bh9TYyPWmghPmFw_A",
+      "maximum": 4,
+      "minimum": 2,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "section_1557_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "hero_headline": {
+      "id": "0oh9bKxnQ36U3Xi6RH1QUg",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_subheadline": {
+      "display_name": "Hero subheadline",
+      "id": "Fm6LIes1SCWX3OGKx2GP1g",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "icon": {
+      "field_type": "Iconify-plugin",
+      "id": "d3DOIHGjQg6d-mp29A9Zfg",
+      "options": [],
+      "pos": 2,
+      "required": true,
+      "type": "custom"
+    },
+    "statement_headline": {
+      "id": "YpQqZ5PVR3WY2nUqYEV5XQ",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "statement_text": {
+      "id": "REGEaaYRQEKVYep0WpbTRg",
+      "pos": 4,
+      "required": true,
+      "translatable": true,
+      "type": "richtext"
+    }
+  }
+}

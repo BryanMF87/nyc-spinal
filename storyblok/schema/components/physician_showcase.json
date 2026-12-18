@@ -1,0 +1,47 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "physician_showcase",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "button_text": {
+      "id": "6lyi5SfqRJaP93vlfB3FSg",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "headline": {
+      "id": "EyaPvXiTQxubRM2AC9SFaA",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "physicians": {
+      "component_whitelist": [
+        "physician"
+      ],
+      "id": "y0HXLisKSUy_mbdQJA9TCw",
+      "pos": 2,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "subheadline": {
+      "id": "1SnEQ2TwQvywHzsUbODCrg",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

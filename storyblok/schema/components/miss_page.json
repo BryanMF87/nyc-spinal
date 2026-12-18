@@ -1,0 +1,241 @@
+{
+  "color": null,
+  "description": "A page for minimally invasive spine  surgery",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "miss_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "advantage_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "iFTh-5elTAy2JqvHQcJ6dw",
+      "options": [],
+      "pos": 7,
+      "required": true,
+      "type": "custom"
+    },
+    "advantages": {
+      "id": "mwp_W89UTgyhotbEuL72xQ",
+      "keys": [
+        "advantages_headline",
+        "advantage_icon",
+        "advantages_list"
+      ],
+      "pos": 5,
+      "type": "section"
+    },
+    "advantages_headline": {
+      "id": "2hzTFSvfRv6LV5Fb6KNARg",
+      "pos": 6,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "advantages_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "xOnmURJLSF2g2v5O0FKzoA",
+      "pos": 8,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "cta": {
+      "id": "bzZoEEzqSjCrhOfd5x7NRA",
+      "keys": [
+        "cta_headline",
+        "cta_paragraph",
+        "cta_button",
+        "cta_link"
+      ],
+      "pos": 22,
+      "type": "section"
+    },
+    "cta_button": {
+      "id": "zNGZAsJnQjWKwNbWkyr1_g",
+      "pos": 25,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "cta_headline": {
+      "id": "keJ1yjzjS0Wrnys3zSDO-Q",
+      "pos": 23,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "cta_link": {
+      "id": "SqVWipSMQ32CdmXuuH5EJQ",
+      "pos": 26,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "cta_paragraph": {
+      "id": "oAVLQEk7RrCG6xYpP2KqgQ",
+      "pos": 24,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "expert_care": {
+      "id": "jdDaHzdjQbGAmHRSlODUrg",
+      "keys": [
+        "expert_care_headline",
+        "expert_care_icon",
+        "expert_care_paragraph"
+      ],
+      "pos": 17,
+      "type": "section"
+    },
+    "expert_care_headline": {
+      "id": "FSO8_pmVTZaGQcnMiEZj7A",
+      "pos": 19,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "expert_care_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "V-g3vXKkQpi1IeIZyFyBtA",
+      "options": [],
+      "pos": 18,
+      "required": true,
+      "type": "custom"
+    },
+    "expert_care_paragraph": {
+      "id": "XOV6rUIvTe6hLCFEOtANBw",
+      "pos": 20,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "faq": {
+      "id": "MVdurBmiQS23CL_8rOe_rw",
+      "keys": [
+        "faq_headline",
+        "faqs"
+      ],
+      "pos": 14,
+      "type": "section"
+    },
+    "faq_headline": {
+      "id": "xPEWTuwfQ5u2dVpilEP7-A",
+      "pos": 15,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "faqs": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "UPu67yw4S1Sc9ZyPiqW0rw",
+      "pos": 16,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "features": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "0BcQJT_5SqyV0EFcHeajdg",
+      "pos": 21,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "hero": {
+      "id": "Q7rXVpgGTLOisjP63arbaw",
+      "keys": [
+        "hero_headline",
+        "hero_subheadline",
+        "hero_image"
+      ],
+      "pos": 0,
+      "type": "section"
+    },
+    "hero_headline": {
+      "id": "i6XD0DErRNC0zxEqafdoXA",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_image": {
+      "id": "we3OsEw4TRiVFE0sA9c1sA",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "hero_subheadline": {
+      "id": "tNQkUJYCRy-sw3t3No4z3A",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "main_text": {
+      "id": "2nuXLwCdS3ORxwjWaI7XtQ",
+      "pos": 4,
+      "required": true,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "who_for": {
+      "id": "ae0ZH6yaQkuzIbIWtq-qcQ",
+      "keys": [
+        "who_for_icon",
+        "who_for_headline",
+        "who_for_list"
+      ],
+      "pos": 9,
+      "type": "section"
+    },
+    "who_for_headline": {
+      "id": "qGgY0o2lQn6nZVKxGhaQaQ",
+      "pos": 11,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "who_for_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "w54lSbIPSX26eyg8E0jiSQ",
+      "options": [],
+      "pos": 10,
+      "required": true,
+      "type": "custom"
+    },
+    "who_for_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "v2YCGhweTeWv18MZdjVwxQ",
+      "pos": 13,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "who_for_paragraph": {
+      "id": "u8focDn4RPCCv3xPylWkpg",
+      "pos": 12,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

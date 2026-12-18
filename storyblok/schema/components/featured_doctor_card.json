@@ -1,0 +1,86 @@
+{
+  "color": null,
+  "description": "A fancy version of the simple doctor card",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "featured_doctor_card",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "buttons": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "button",
+        "link"
+      ],
+      "id": "QMcmA8ZbT8Kv9xcwbKDzqw",
+      "maximum": 2,
+      "minimum": 0,
+      "pos": 5,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "description": {
+      "description": "Paragraph descriptive text",
+      "id": "1nQPlt6_SEuz45TxF6bKFA",
+      "pos": 4,
+      "tooltip": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "image": {
+      "id": "foOxiO-3Tb6GQruUOGcAqQ",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "name": {
+      "id": "fiLCF6PpR82UjfQ88SPUxg",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "specialty": {
+      "id": "8jfOWWW-Q8Kk6RBBcR_0iA",
+      "pos": 3,
+      "required": false,
+      "translatable": true,
+      "type": "text"
+    },
+    "title": {
+      "display_name": "Title",
+      "id": "gs1SO8YgQ_6gqsko2SNG3w",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "variant": {
+      "default_value": "full",
+      "id": "_6K83aHMQgOuEaheTHHziQ",
+      "options": [
+        {
+          "_uid": "7f2bd52b-0186-4e78-9929-da31f923e21e",
+          "name": "overlay",
+          "value": "overlay"
+        },
+        {
+          "_uid": "d8351da4-e636-4a66-aa55-cdb7a1a7d89c",
+          "name": "full",
+          "value": "full"
+        }
+      ],
+      "pos": 6,
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}

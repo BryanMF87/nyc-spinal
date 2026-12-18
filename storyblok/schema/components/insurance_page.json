@@ -1,0 +1,213 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "insurance_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "Insurance": {
+      "id": "3Ltxbyh9QiWK8iLpWNvJ1w",
+      "keys": [
+        "insurance_headline",
+        "insurance_icon",
+        "insurance_paragraph"
+      ],
+      "pos": 4,
+      "type": "section"
+    },
+    "appointment": {
+      "id": "YRzq1PbtQM-hIzXd383r6g",
+      "keys": [
+        "appointment_header",
+        "appointment_paragraph",
+        "appointment_link",
+        "appointment_headline",
+        "appointment_button"
+      ],
+      "pos": 11,
+      "type": "section"
+    },
+    "appointment_button": {
+      "id": "W7WcXPbnQ3C3NagwS9OSdw",
+      "pos": 14,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "appointment_headline": {
+      "display_name": "Appointment headline",
+      "id": "U8NJobY0QWa-AqfG-S4yoA",
+      "pos": 12,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "appointment_link": {
+      "id": "WCrebhPOTk-XmcXpW6p5SA",
+      "pos": 15,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "appointment_paragraph": {
+      "id": "NSrjfzT2Q5qvb7IxHR8aCA",
+      "pos": 13,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "document_list": {
+      "id": "F1eOGPwqSYO3RIqOZVUbLQ",
+      "pos": 10,
+      "required": true,
+      "type": "bloks"
+    },
+    "forms": {
+      "id": "51cypZu0TT2Mb4M8M3p_PQ",
+      "keys": [
+        "document_list",
+        "forms_headline"
+      ],
+      "pos": 8,
+      "type": "section"
+    },
+    "forms_headline": {
+      "id": "0d6IloeqQvmVCOojhqkXmg",
+      "pos": 9,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "help": {
+      "id": "GcI8UO-_Q1qoEQDXoUeMhA",
+      "keys": [
+        "help_headline",
+        "help_paragraph",
+        "help_link",
+        "help_button"
+      ],
+      "pos": 20,
+      "type": "section"
+    },
+    "help_button": {
+      "id": "7ubMjBtjRS6IR3OEG_cLDA",
+      "pos": 23,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "help_headline": {
+      "id": "Sfo4hfj7RWOFZtxpR7dLgw",
+      "pos": 21,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "help_link": {
+      "id": "Gw3m4WeAS8uahFhGZSQSYw",
+      "pos": 24,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "help_paragraph": {
+      "id": "wI40OsexRjWBZWbNuwB4Nw",
+      "pos": 22,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "hero": {
+      "id": "WiylSfVlREG1_ovpophqeg",
+      "keys": [
+        "hero_headline",
+        "hero_subheadline",
+        "hero_image"
+      ],
+      "pos": 0,
+      "type": "section"
+    },
+    "hero_headline": {
+      "id": "DQmqCvezRMW4bZCrNepXtw",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_image": {
+      "id": "1105ds5jQmGNOSYsotpmEQ",
+      "pos": 3,
+      "required": false,
+      "translatable": true,
+      "type": "asset"
+    },
+    "hero_subheadline": {
+      "id": "jkVOZev6TpaS-VZf2l7RFg",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "instructions": {
+      "id": "sL6jjXu-RuqdCBhqmIA46Q",
+      "keys": [
+        "instructions_icon",
+        "instructions_headline",
+        "instructions_text"
+      ],
+      "pos": 16,
+      "type": "section"
+    },
+    "instructions_headline": {
+      "id": "vp0m7rZTS6ele_QRowMW7A",
+      "pos": 18,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "instructions_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "QYfmp-gqT--EufOkHz9IcQ",
+      "options": [],
+      "pos": 17,
+      "required": true,
+      "type": "custom"
+    },
+    "instructions_text": {
+      "id": "HugsCATRQSiilSQFMezP9w",
+      "pos": 19,
+      "required": true,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "insurance_headline": {
+      "id": "b-SLCXRdRxOPCUU31Hyt6A",
+      "pos": 6,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "insurance_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "b_y7yp27SLO7w8vfrnzIxg",
+      "options": [],
+      "pos": 5,
+      "required": true,
+      "type": "custom"
+    },
+    "insurance_paragraph": {
+      "id": "tX0Mpo4PRQqrCJ51CE4GuA",
+      "pos": 7,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

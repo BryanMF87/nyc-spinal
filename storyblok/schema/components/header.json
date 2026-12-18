@@ -1,0 +1,33 @@
+{
+  "color": null,
+  "description": "The nav bar at the top of the website",
+  "display_name": "Header",
+  "folder": "GlobalBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": true,
+  "name": "header",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "logo": {
+      "id": "AXPmn4SkS8CRsCtbHyN1mA",
+      "pos": 0,
+      "translatable": true,
+      "type": "asset"
+    },
+    "navigation": {
+      "component_whitelist": [
+        "header_item",
+        "button"
+      ],
+      "id": "uC4JkxQwQsyP_zw-vm2y-A",
+      "pos": 1,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    }
+  }
+}

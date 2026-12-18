@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {
+      "name": "primary",
+      "value": "text-primary"
+    },
+    {
+      "name": "secondary",
+      "value": "text-secondary"
+    },
+    {
+      "name": "accent",
+      "value": "text-accent"
+    },
+    {
+      "name": "highlight",
+      "value": "text-highlight"
+    },
+    {
+      "name": "light",
+      "value": "text-light"
+    },
+    {
+      "name": "white",
+      "value": "text-white"
+    },
+    {
+      "name": "default",
+      "value": "text-default"
+    },
+    {
+      "name": "error",
+      "value": "text-error"
+    }
+  ],
+  "name": "Text Colors",
+  "slug": "text-colors"
+}

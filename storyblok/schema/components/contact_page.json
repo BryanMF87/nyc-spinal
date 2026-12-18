@@ -1,0 +1,182 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "contact_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "appointment": {
+      "id": "DYNUtuImQ92GJAM3jFcMmw",
+      "keys": [
+        "appointment_icon",
+        "appointment_headline",
+        "appointment_subheadline",
+        "appointment_phone",
+        "appointment_email",
+        "appointment_phone_link",
+        "appointment_email_link"
+      ],
+      "pos": 12,
+      "type": "section"
+    },
+    "appointment_email": {
+      "id": "EzsvLC0_TieVHWQj-FWPUw",
+      "pos": 18,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "appointment_email_link": {
+      "description": "A clickable link to automatically create an email for the user. Format should be mailto:schedule@spine-nyc.com?subject=Appointment%20Request",
+      "id": "ctDXWDUMRza41BuC_VtwFw",
+      "pos": 19,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "appointment_headline": {
+      "id": "5c0EUA2oR0quabPseXpqwQ",
+      "pos": 14,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "appointment_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "ewNGGmRsRKe6b4sLOzzhpg",
+      "options": [],
+      "pos": 13,
+      "required": true,
+      "type": "custom"
+    },
+    "appointment_phone": {
+      "description": "",
+      "id": "JLNzjj-7Rn-wYHz4a6qs4g",
+      "pos": 16,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "appointment_phone_link": {
+      "description": "add clickable link to phone number. Formation should be tel:2122493840",
+      "id": "2AM7QcsMRvylp4ZIJEbq6A",
+      "pos": 17,
+      "required": true,
+      "tooltip": false,
+      "translatable": true,
+      "type": "text"
+    },
+    "appointment_subheadline": {
+      "id": "Lrr_OxipQW2ikCmwjdfKAQ",
+      "pos": 15,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "google_map_url": {
+      "id": "GPoYGQfKSPWZA20v6yJBYg",
+      "pos": 11,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "headline": {
+      "id": "AJ_mQAfORkiLpZWrbe7TBw",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "headline_image": {
+      "id": "4tGWT9y3RF26vAXXOQv2hw",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "office": {
+      "id": "Cc3rdhTNTe2mOinC-jISwQ",
+      "keys": [
+        "office_headline",
+        "office_info"
+      ],
+      "pos": 4,
+      "type": "section"
+    },
+    "office_headline": {
+      "id": "E13N-c0iSmyZflrg7BT-vQ",
+      "pos": 5,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "office_info": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "ExX9C-FQQcC5xtEebGo5yQ",
+      "pos": 6,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "translatable": true,
+      "type": "richtext"
+    },
+    "page_hero": {
+      "id": "L19OZqg7SQOHT-vOWBhZKw",
+      "keys": [
+        "headline_image",
+        "headline",
+        "subheadline"
+      ],
+      "pos": 0,
+      "type": "section"
+    },
+    "parking": {
+      "id": "shIit3DFStGPVNRQIhz0Ag",
+      "keys": [
+        "parking_headline",
+        "parking_information",
+        "parking_icon"
+      ],
+      "pos": 7,
+      "type": "section"
+    },
+    "parking_headline": {
+      "id": "jlHcYpjCSqCOsbEVkf6VIw",
+      "pos": 9,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "parking_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "PvENUG3cQqyFn3cX_mq9Vw",
+      "options": [],
+      "pos": 8,
+      "required": true,
+      "type": "custom"
+    },
+    "parking_information": {
+      "id": "bbcIfYsjQNyPhWhRw7waIQ",
+      "pos": 10,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "subheadline": {
+      "id": "0lP2kMBeS5KkJd9jDDT7zQ",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

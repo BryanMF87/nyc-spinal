@@ -1,0 +1,21 @@
+{
+  "color": null,
+  "description": "Create a table of text data",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "table_section",
+  "preview_field": null,
+  "preview_image": "//a.storyblok.com/f/286588373298994/x/9509dc89cb/table-section.png",
+  "preview_tmpl": null,
+  "schema": {
+    "table": {
+      "id": "SEANnmboSt2y5IYtO3qAwA",
+      "pos": 0,
+      "type": "table"
+    }
+  }
+}

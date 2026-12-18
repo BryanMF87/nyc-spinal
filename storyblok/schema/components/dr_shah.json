@@ -1,0 +1,382 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "dr_shah",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "about_dr_shah": {
+      "id": "YLnaTw-ESEqoME6CIvTHwQ",
+      "keys": [
+        "vision_headline",
+        "vision_paragraph",
+        "vision_list",
+        "personal_approach",
+        "academia_headline",
+        "academia_education_headline",
+        "academia_education_list",
+        "academia_training_headline",
+        "academia_training_list",
+        "academia_appointments_headline",
+        "academia_appointments_list",
+        "dr_shah_intro"
+      ],
+      "pos": 9,
+      "type": "section"
+    },
+    "academia_appointments_headline": {
+      "id": "uJvxR0MeTgKYeFNuaRFb6g",
+      "pos": 20,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "academia_appointments_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "fljrbuufRwOpggtCVH6iWQ",
+      "pos": 21,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "academia_education_headline": {
+      "id": "cjjk8siXSuSurdUAHMUCrQ",
+      "pos": 16,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "academia_education_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "-KAd-G15QH2ZtUitUKKU3g",
+      "pos": 17,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "academia_headline": {
+      "id": "QNM16jGTTxurA2A5lvSa9Q",
+      "pos": 15,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "academia_training_headline": {
+      "id": "dZg9YFqQSnmYScEH2KpCWw",
+      "pos": 18,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "academia_training_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "twykUQN2So-Mny0LfCe2lQ",
+      "pos": 19,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "card_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "6FQ7X9FPTEGuiqT6eD64_A",
+      "pos": 39,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "disc_replacement": {
+      "id": "mGbNeS7KS--NcMwbS16AJA",
+      "keys": [
+        "disc_types",
+        "disc_replacement_button",
+        "disc_replacement_link",
+        "disc_replacement_headline",
+        "disc_replacement_paragraph"
+      ],
+      "pos": 29,
+      "type": "section"
+    },
+    "disc_replacement_button": {
+      "id": "qxxpEpkyRkeVdbWzcvkFvA",
+      "pos": 32,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "disc_replacement_headline": {
+      "id": "b4LJQeJVQV6sER9bHtIcAA",
+      "pos": 30,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "disc_replacement_link": {
+      "id": "7oIqWAGuQN-V49FGqyXktw",
+      "pos": 33,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "disc_replacement_paragraph": {
+      "id": "4Ccvuq1YQ7y70UBKKYSbHQ",
+      "pos": 31,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    },
+    "disc_types": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "Cs5jgBacTG6LgAd6I0gfvA",
+      "pos": 34,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "dr_shah_intro": {
+      "id": "8-pnGR3-Qge2zE0FOL28aA",
+      "pos": 10,
+      "required": true,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "hero": {
+      "id": "PYtfZu7cQlqvwbJajLXUYQ",
+      "keys": [
+        "hero_image",
+        "hero_headline",
+        "hero_subheadline_top",
+        "hero_subheadline_bottom",
+        "hero_linkedin_icon",
+        "hero_linkedin_link",
+        "hero_ig_icon",
+        "hero_ig_link"
+      ],
+      "pos": 0,
+      "type": "section"
+    },
+    "hero_headline": {
+      "id": "FVLz85k_Qw6_IMD-sOymUg",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_ig_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "DeTJy0t2RceP4-lhfXuYGw",
+      "options": [],
+      "pos": 7,
+      "required": true,
+      "type": "custom"
+    },
+    "hero_ig_link": {
+      "id": "iQG5kNrMTtC0VKmL1Usu9g",
+      "pos": 8,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "hero_image": {
+      "id": "YGMP0DWeQ4SeJr2TptVLww",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "hero_linkedin_icon": {
+      "field_type": "Iconify-plugin",
+      "id": "Kmg7q9-3QwKxUu-OILm8Yg",
+      "options": [],
+      "pos": 5,
+      "required": true,
+      "type": "custom"
+    },
+    "hero_linkedin_link": {
+      "id": "sR7HKmHZTcyK7jrkCDPoAQ",
+      "pos": 6,
+      "required": true,
+      "translatable": true,
+      "type": "multilink"
+    },
+    "hero_subheadline_bottom": {
+      "id": "6SiT6T8XSai23x8c9MuAtw",
+      "pos": 4,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_subheadline_top": {
+      "id": "etL6sK-mTzit-rlvt76fGw",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "image_slider": {
+      "id": "UzIujiHDQIC0u5oqTjMAjA",
+      "keys": [
+        "image_slider_images",
+        "image_slider_text"
+      ],
+      "pos": 35,
+      "type": "section"
+    },
+    "image_slider_images": {
+      "id": "lrNO39bORqaG5HvGHn2VEg",
+      "pos": 36,
+      "required": true,
+      "translatable": true,
+      "type": "multiasset"
+    },
+    "image_slider_text": {
+      "id": "xfgZN6VgT8GqGXHfMJGhaQ",
+      "pos": 37,
+      "required": true,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "personal_approach": {
+      "id": "9vMx4pLNSViHLXs7GZW4dw",
+      "pos": 14,
+      "required": true,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "presentations_headline": {
+      "display_name": "Presentations headline",
+      "id": "Pk9ZScIhQbysnsxcLu5F1Q",
+      "pos": 24,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "presentations_icon": {
+      "display_name": "Presentations icon",
+      "field_type": "Iconify-plugin",
+      "id": "n9vCaFgBSl-T1sRGpB6I7A",
+      "options": [],
+      "pos": 23,
+      "required": true,
+      "type": "custom"
+    },
+    "presentations_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "display_name": "Presentations list",
+      "id": "ZHthtyg7QS2GRJy3Thn3bA",
+      "pos": 25,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "presentations_research": {
+      "display_name": "Presentations research",
+      "id": "C4S9VjX_QlOGBoeqYRCu8w",
+      "keys": [
+        "publications_icon",
+        "publications_headline",
+        "publications_list",
+        "research_icon",
+        "research_headline",
+        "research_list",
+        "presentations_headline",
+        "presentations_list",
+        "presentations_icon"
+      ],
+      "pos": 22,
+      "type": "section"
+    },
+    "publications_headline": {
+      "display_name": "Publications headline",
+      "id": "FZ5FE0z6TLqhS7rsfrt30g",
+      "pos": 27,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "publications_icon": {
+      "display_name": "Publications icon",
+      "field_type": "Iconify-plugin",
+      "id": "qg2NbLzDTlaAEMMamtRy1w",
+      "options": [],
+      "pos": 26,
+      "required": true,
+      "type": "custom"
+    },
+    "publications_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "display_name": "Publications list",
+      "id": "8ey9r1AQSrqd4nN6_FEWbA",
+      "pos": 28,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "right_column_cards": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "w_567BShS86VChBBPIPmPw",
+      "keys": [
+        "card_list"
+      ],
+      "pos": 38,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "section"
+    },
+    "vision_headline": {
+      "id": "MOj05iw1S6KbdPL1k73pQw",
+      "pos": 11,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "vision_list": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "G27w-tTxRIqkw8Yca1fmNg",
+      "pos": 13,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "vision_paragraph": {
+      "id": "6mYhkrLTQ5KuPZ7ngmOI_w",
+      "pos": 12,
+      "required": true,
+      "translatable": true,
+      "type": "textarea"
+    }
+  }
+}

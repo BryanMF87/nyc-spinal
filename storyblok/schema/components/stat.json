@@ -1,0 +1,30 @@
+{
+  "color": null,
+  "description": "Display data as a statistic",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "stat",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "statistic": {
+      "id": "J_2BuZ6HS-izHN4foLFKRw",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "text": {
+      "id": "7B9d-iHqTGKETpcliqH1tQ",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

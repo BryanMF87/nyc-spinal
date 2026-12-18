@@ -1,0 +1,89 @@
+{
+  "color": null,
+  "description": "Groups together multiple headings / subheadings",
+  "display_name": null,
+  "folder": "NestableBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "heading_section",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "alignment": {
+      "default_value": "left",
+      "id": "JXXPS7cPSamE3RzDIAbvXQ",
+      "options": [
+        {
+          "_uid": "dc094f04-5678-4786-9ad8-f2d1e10846fd",
+          "name": "left",
+          "value": "left"
+        },
+        {
+          "_uid": "627523bd-ec21-41c2-b8e8-c010cb593282",
+          "name": "center",
+          "value": "center"
+        }
+      ],
+      "pos": 3,
+      "type": "option",
+      "use_uuid": true
+    },
+    "gap": {
+      "default_value": "lg",
+      "id": "sPhxgyRBQXWIaX7nKvTNig",
+      "options": [
+        {
+          "_uid": "0904e859-0aab-4d87-be3b-fc12904b09ac",
+          "name": "lg",
+          "value": "lg"
+        },
+        {
+          "_uid": "d8908468-188a-4c4a-8849-60896d2f3463",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "572fc622-0275-42e8-abed-f2e3c142565d",
+          "name": "sm",
+          "value": "sm"
+        }
+      ],
+      "pos": 4,
+      "type": "option",
+      "use_uuid": true
+    },
+    "headings": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "heading",
+        "subheading"
+      ],
+      "id": "4XN0E1UwSM2M2bdSkyHltA",
+      "minimum": 1,
+      "pos": 0,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "intro": {
+      "id": "h0PFcMHZQ529GxN0fk2oRg",
+      "pos": 1,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "tab-6d738676-d0c2-4786-9f3b-25d377709108": {
+      "display_name": "Style",
+      "id": "bXOGdtDCR4afOyXTd3CRCA",
+      "keys": [
+        "alignment",
+        "gap"
+      ],
+      "pos": 0,
+      "type": "tab"
+    }
+  }
+}

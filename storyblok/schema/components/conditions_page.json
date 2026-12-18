@@ -1,0 +1,65 @@
+{
+  "color": null,
+  "description": "A page listing all conditions treated",
+  "display_name": null,
+  "folder": "PageTemplateBlocks",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "conditions_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "button_text": {
+      "id": "772n2xp3TVaQ4kdd4k5TcQ",
+      "pos": 4,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "conditions": {
+      "allow_advanced_search": true,
+      "entry_appearance": "card",
+      "filter_content_type": [
+        "condition"
+      ],
+      "folder_slug": "conditions/",
+      "id": "HhqVesQkRQCHswJ_QqegzQ",
+      "is_reference_type": true,
+      "pos": 5,
+      "required": true,
+      "source": "internal_stories",
+      "type": "options"
+    },
+    "headline": {
+      "id": "54aU5zNQSfi_ueAFrcTAww",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "image": {
+      "id": "MvXTyrJVSeeWzUz1Rdn-kw",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "paragraph": {
+      "id": "Vx9rXjwEQJaxl9XgiIgetg",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "subheadline": {
+      "id": "dMOLk_k1RpiqRLiaU8-urQ",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

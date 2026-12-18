@@ -1,0 +1,93 @@
+{
+  "color": null,
+  "description": "",
+  "display_name": null,
+  "folder": "depreciated",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "spine_101_page",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "explore_more_headline": {
+      "id": "AQjIDv7xTlqSEtBkqqyD8g",
+      "pos": 7,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "explore_more_subheadline": {
+      "id": "mAvwUvyrT2-NsFfpLfdUZw",
+      "pos": 8,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "headline": {
+      "id": "lJGksFj1QqWLSfdcGmFhww",
+      "pos": 0,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "hero_image": {
+      "id": "tD8vBNTQQL2GtjfZTIs89A",
+      "pos": 2,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "links": {
+      "component_whitelist": [
+        "link"
+      ],
+      "id": "bRYErYF-R4-3EsdLgSPX1g",
+      "pos": 9,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "main_text": {
+      "id": "5LRJxC7jSFidmOs9GA5vDg",
+      "pos": 3,
+      "required": true,
+      "translatable": true,
+      "type": "richtext"
+    },
+    "quick_facts": {
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "MVHoAml7T_2P22ZV5p-CdQ",
+      "pos": 6,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "quick_facts_headline": {
+      "id": "Vd3CcA5zQ5CPRbfigbMzeQ",
+      "pos": 5,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "spine_image": {
+      "id": "Tj-bFtKyRwiWTeotUlGVWA",
+      "pos": 4,
+      "required": true,
+      "translatable": true,
+      "type": "asset"
+    },
+    "subheadline": {
+      "id": "AfdvjpVUQlWSEQ2DYDj4Dg",
+      "pos": 1,
+      "required": true,
+      "translatable": true,
+      "type": "text"
+    }
+  }
+}

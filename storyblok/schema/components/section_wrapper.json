@@ -1,0 +1,233 @@
+{
+  "color": "var(--sb-color-accent-background-pink-lace)",
+  "description": "A section wrapper that controls background options and section spacing",
+  "display_name": "Section",
+  "folder": "LayoutBlocks",
+  "icon": "layout-panel-top",
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "section_wrapper",
+  "preview_field": "label",
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "background_color": {
+      "datasource_slug": "background-colors",
+      "default_value": "bg-light-gray",
+      "id": "frEz5TeXSTGjWpiAiK2hoQ",
+      "options": [
+        {
+          "_uid": "ebadefd0-76ab-4ef6-b054-be8b2bd45a08",
+          "name": "white",
+          "value": "white"
+        },
+        {
+          "_uid": "7fefd21f-2681-4a4b-adc4-df933aa6cd7d",
+          "name": "blue",
+          "value": "[]"
+        }
+      ],
+      "pos": 4,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    },
+    "background_image": {
+      "description": "optional",
+      "filetypes": [
+        "images"
+      ],
+      "id": "jnwOV2DpTjSW61QM163zRg",
+      "pos": 2,
+      "translatable": true,
+      "type": "asset"
+    },
+    "background_image_opacity": {
+      "decimals": 0,
+      "default_value": "100",
+      "description": "Adjust opacity to blend the background image into the background",
+      "id": "fyVwHuwCSj-BmXx5YjDs6Q",
+      "max_value": 100,
+      "min_value": 0,
+      "pos": 3,
+      "steps": 10,
+      "type": "number",
+      "use_uuid": true
+    },
+    "body": {
+      "component_group_denylist": [],
+      "component_group_whitelist": [
+        "9425d90e-1760-4e41-8e19-2347e9ba2889",
+        "28e61d71-7742-4ac5-a3b5-6336797a7acc"
+      ],
+      "display_name": "Body",
+      "id": "3x7pBe30TxC-UwMJg-Vgqw",
+      "minimum": 1,
+      "pos": 1,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "groups",
+      "type": "bloks"
+    },
+    "gap": {
+      "default_value": "md",
+      "description": "The spacing between elements inside this section",
+      "id": "DZeqM_N5RISPHmni6HlPRw",
+      "options": [
+        {
+          "_uid": "2882edd3-87bc-4c3e-be56-66a4005378c8",
+          "name": "none",
+          "value": "none"
+        },
+        {
+          "_uid": "9eca0b59-681e-4209-9924-72056fe58624",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "63701553-7d13-4ef3-82f1-b51e03a8321a",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "9952ed07-a207-46a2-9897-8fd115244d32",
+          "name": "lg",
+          "value": "lg"
+        },
+        {
+          "_uid": "acf8a0a7-a338-46d5-9cab-090edc937500",
+          "name": "xl",
+          "value": "xl"
+        }
+      ],
+      "pos": 8,
+      "type": "option",
+      "use_uuid": true
+    },
+    "label": {
+      "description": "Only used to give a description of this section",
+      "display_name": "Label",
+      "id": "8mmYnZrETz6WP6qF3uFFYw",
+      "pos": 0,
+      "tooltip": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "spacing_vertical": {
+      "default_value": "py-24",
+      "description": "Control spacing size on the top/bottom",
+      "id": "QGnnMcLTQtKVxhfELp0QFA",
+      "options": [
+        {
+          "_uid": "ca7cf089-b01e-4823-bdb7-4380d47bcbe3",
+          "name": "none",
+          "value": "py-0"
+        },
+        {
+          "_uid": "eafbafe1-160a-44d6-928f-ef57f24f866f",
+          "name": "small",
+          "value": "py-8"
+        },
+        {
+          "_uid": "56fede26-dc33-43e1-aa91-f1886517067f",
+          "name": "medium",
+          "value": "py-12"
+        },
+        {
+          "_uid": "bbc0f5d5-22ba-4d8f-833c-2a936a8c682f",
+          "name": "default",
+          "value": "py-16"
+        },
+        {
+          "_uid": "66d65248-77e3-4905-b371-94120b018bae",
+          "name": "large",
+          "value": "py-20"
+        },
+        {
+          "_uid": "d0a12c5d-3629-4e2f-9e7b-080fee6a217f",
+          "name": "x-large",
+          "value": "py-24"
+        }
+      ],
+      "pos": 7,
+      "tooltip": false,
+      "type": "option",
+      "use_uuid": true
+    },
+    "tab-86011aa0-813d-49b8-b641-ffac93674860": {
+      "display_name": "Styling",
+      "id": "hgEaoIE9Sbi2Qf-sk2dIYA",
+      "keys": [
+        "background_color",
+        "text_align",
+        "width",
+        "spacing_vertical",
+        "gap",
+        "background_image",
+        "background_image_opacity"
+      ],
+      "pos": 9,
+      "type": "tab"
+    },
+    "text_align": {
+      "default_value": "text-center",
+      "id": "FXmEViDfS3S58n8bsJoBYg",
+      "options": [
+        {
+          "_uid": "076d143d-cfa1-4778-a62c-05188a1b1ef1",
+          "name": "left",
+          "value": "text-left"
+        },
+        {
+          "_uid": "92f172f3-3493-45e5-ab18-bd38e190d1fa",
+          "name": "center",
+          "value": "text-center"
+        },
+        {
+          "_uid": "4b71bcbb-ab28-42d7-a42f-7c7491282950",
+          "name": "right",
+          "value": "text-right"
+        }
+      ],
+      "pos": 5,
+      "type": "option",
+      "use_uuid": true
+    },
+    "width": {
+      "default_value": "default",
+      "description": "Control the max width of this content",
+      "id": "28hBOO8YTRCD3afhxLA8yw",
+      "options": [
+        {
+          "_uid": "5591b70c-5bfc-4930-bed3-59195bfe5d3e",
+          "name": "small",
+          "value": "small"
+        },
+        {
+          "_uid": "a053966d-c4b9-40f1-bcea-01f21084ede4",
+          "name": "medium",
+          "value": "medium"
+        },
+        {
+          "_uid": "5307ad53-62fe-44f9-b0f6-ed8cdfb025b7",
+          "name": "default",
+          "value": "default"
+        },
+        {
+          "_uid": "a7f92fe0-5172-40a6-ad91-4fbf63961994",
+          "name": "wide",
+          "value": "wide"
+        },
+        {
+          "_uid": "94a3f175-c9b8-4a73-a904-c93bc9b25f5b",
+          "name": "full",
+          "value": "full"
+        }
+      ],
+      "pos": 6,
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}
