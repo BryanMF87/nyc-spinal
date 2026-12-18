@@ -22,13 +22,14 @@ def ts(t, sep="."):
     h, r = divmod(t, 3600); m, s = divmod(r, 60)
     return f"{int(h):02d}:{int(m):02d}:{int(s):02d}{sep}{int((s % 1) * 1000):03d}"
 
-base = out / f"{name}.{model_name}"
-base.with_suffix(".txt").write_text("\n".join(f"[{ts(s['start'])[:8]}] {s['text']}" for s in segs) + "\n", encoding="utf-8")
+# Not Path.with_suffix: it would treat the ".en" in "small.en" as an extension and drop it.
+def path(ext): return out / f"{name}.{model_name}{ext}"
+path(".txt").write_text("\n".join(f"[{ts(s['start'])[:8]}] {s['text']}" for s in segs) + "\n", encoding="utf-8")
 vtt = ["WEBVTT", ""]
 for i, s in enumerate(segs, 1):
     vtt += [str(i), f"{ts(s['start'])} --> {ts(s['end'])}", s["text"], ""]
-base.with_suffix(".vtt").write_text("\n".join(vtt), encoding="utf-8")
-base.with_suffix(".json").write_text(json.dumps({"name": name, "model": model_name, "audio_seconds": round(info.duration, 1),
+path(".vtt").write_text("\n".join(vtt), encoding="utf-8")
+path(".json").write_text(json.dumps({"name": name, "model": model_name, "audio_seconds": round(info.duration, 1),
     "processing_seconds": round(elapsed, 1), "segments": segs}, indent=1), encoding="utf-8")
 src.unlink()
 print(f"{name} {model_name}: {info.duration/60:.1f} min of audio in {elapsed/60:.1f} min, {len(segs)} segments")
