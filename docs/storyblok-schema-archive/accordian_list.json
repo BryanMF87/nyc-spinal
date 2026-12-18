@@ -1,0 +1,37 @@
+{
+  "name": "accordian_list",
+  "display_name": null,
+  "description": "A traditional accordion list of dropdown menus",
+  "created_at": "2026-10-26T16:17:38.190Z",
+  "updated_at": "2026-10-26T16:17:38.190Z",
+  "id": 234872251148198,
+  "schema": {
+    "body": {
+      "type": "bloks",
+      "pos": 0,
+      "restrict_type": "",
+      "restrict_components": true,
+      "minimum": 1,
+      "required": true,
+      "component_whitelist": [
+        "accordion_item"
+      ],
+      "id": "zyUETYZZTWu9opK_buDsdg"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "accordian_list",
+  "component_group_uuid": "9425d90e-1760-4e41-8e19-2347e9ba2889",
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

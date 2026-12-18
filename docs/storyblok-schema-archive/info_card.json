@@ -1,0 +1,69 @@
+{
+  "name": "info_card",
+  "display_name": null,
+  "description": "A basic card that can be used to display a lot of different information",
+  "created_at": "2026-10-26T16:17:39.427Z",
+  "updated_at": "2026-11-06T12:47:48.674Z",
+  "id": 234872256219119,
+  "schema": {
+    "icon": {
+      "type": "custom",
+      "pos": 0,
+      "id": "51nlTM-iSwa0t46INp6B8Q",
+      "field_type": "Iconify-plugin",
+      "options": []
+    },
+    "tab-97e6fe9c-d6ff-4f25-8557-e894a01f6942": {
+      "display_name": "Styling",
+      "keys": [
+        "background_color"
+      ],
+      "pos": 0,
+      "type": "tab",
+      "id": "l-b-nNb_TyWFV-iUoB9pQg"
+    },
+    "headline": {
+      "type": "text",
+      "pos": 1,
+      "id": "qfwj41jwTLejptZQhhr1lQ",
+      "translatable": true
+    },
+    "text_content": {
+      "type": "richtext",
+      "pos": 2,
+      "id": "I5zbMPAkQB6vovQS9Rbh9A",
+      "translatable": true
+    },
+    "background_color": {
+      "type": "option",
+      "pos": 5,
+      "use_uuid": true,
+      "options": [
+        {
+          "_uid": "bf357f04-2936-4403-94b9-cfd74295669e",
+          "name": "white",
+          "value": "bg-white"
+        }
+      ],
+      "default_value": "bg-white",
+      "id": "ntIcEvibRROqH2Shbsl6-w",
+      "source": "internal",
+      "datasource_slug": "colors"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "info_card",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

@@ -1,0 +1,60 @@
+{
+  "name": "physician",
+  "display_name": null,
+  "description": "",
+  "created_at": "2026-10-26T16:17:39.337Z",
+  "updated_at": "2026-11-06T12:47:47.194Z",
+  "id": 234872255850471,
+  "schema": {
+    "name": {
+      "type": "text",
+      "pos": 0,
+      "id": "e88JjmHxRbOcjnyyQuH6bg",
+      "required": true,
+      "translatable": true
+    },
+    "title": {
+      "type": "text",
+      "pos": 1,
+      "id": "ZjuXPTHFTyCJJHM3LelJiQ",
+      "required": true,
+      "translatable": true
+    },
+    "specialty": {
+      "type": "text",
+      "pos": 2,
+      "id": "SbV5Flw1RBSgg7fk90lTWQ",
+      "required": true,
+      "translatable": true
+    },
+    "image": {
+      "type": "asset",
+      "pos": 3,
+      "required": true,
+      "id": "U-GvUm6VRX-_K7rLZhnhqQ",
+      "translatable": true
+    },
+    "button": {
+      "type": "text",
+      "pos": 4,
+      "id": "cy5ZN-6uSA2nTGckHtLjng",
+      "required": true,
+      "translatable": true
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": true,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "physician",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

@@ -13,18 +13,14 @@ import AppointmentPage from "@/templates/Appointment";
 import ConditionTemplate from "@/storyblok/ConditionTemplate";
 import ProcedureTemplate from "@/storyblok/ProcedureTemplate";
 import Page from "@/storyblok/Page";
-import Banner from "@/storyblok/Banner";
 import Column from "@/storyblok/Column";
 import Columns from "@/storyblok/Columns";
-import InfoCard from "@/storyblok/InfoCard";
-import Section from "@/storyblok/Section";
 import Header from "@/storyblok/Header";
 import HeaderItem from "@/storyblok/HeaderItem";
 import Card from "@/storyblok/Card";
 import RichText from "@/storyblok/RichText";
 import Button from "@/storyblok/Button";
 import IconifyIcon from "@/storyblok/IconifyIcon";
-import Section2ColAsym from "@/storyblok/Section2ColAsym";
 import HeroBanner from "@/storyblok/HeroBanner";
 import AccordionGroup from "@/storyblok/AccordianGroup";
 import ThumbnailCard from "@/storyblok/ThumbnailCard";
@@ -32,7 +28,6 @@ import Grid from "@/storyblok/Grid";
 import LinkBlok from "@/storyblok/LinkBlok";
 import AudioCard from "@/storyblok/AudioCard";
 import TableSection from "@/storyblok/TableSection";
-import Section1Col from "@/storyblok/Section1Col";
 import AccordionCard from "@/storyblok/AccordionCard";
 import FeaturedCard from "@/storyblok/FeaturedCard";
 import SectionWrapper from "@/storyblok/SectionWrapper";
@@ -91,10 +86,7 @@ const rawComponents = {
     // Page building components
 
       // Sections
-        section: Section, // deprecated
-        section_1_col: Section1Col, // deprecated
         section_wrapper: SectionWrapper,
-        section_2_col_uneven: Section2ColAsym, // deprecated
         sub_section: SubSection, // deprecated
 
       // Layouts
@@ -110,7 +102,6 @@ const rawComponents = {
         accordion_card: AccordionCard,
         accordion_group: AccordionGroup,
         audio_card: AudioCard,
-        banner: Banner,
         basic_card: BasicCard,
         button: Button,
         card: Card,
@@ -128,7 +119,6 @@ const rawComponents = {
         hero_banner: HeroBanner,
         icon: IconifyIcon,
         icon_text: IconText,
-        info_card: InfoCard,
         link: LinkBlok,
         list_item: ListItem,
         logo_list: LogoList,

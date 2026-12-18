@@ -1,0 +1,46 @@
+{
+  "name": "banner",
+  "display_name": null,
+  "description": "Add a main banner to the top of your page with this block",
+  "created_at": "2026-10-26T16:17:38.068Z",
+  "updated_at": "2026-11-06T12:46:54.561Z",
+  "id": 234872250652575,
+  "schema": {
+    "headline": {
+      "type": "text",
+      "pos": 0,
+      "required": true,
+      "id": "icVu6Lj7R4OXcgr765Z9wg",
+      "translatable": true
+    },
+    "subheadline": {
+      "type": "text",
+      "pos": 1,
+      "id": "9CXuNRX9TIG0oJPDYI0odg",
+      "required": true,
+      "translatable": true
+    },
+    "image": {
+      "type": "asset",
+      "pos": 2,
+      "id": "maXGIaP7SAmKN_3TmrGvGA",
+      "required": false,
+      "translatable": true
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "banner",
+  "component_group_uuid": "9425d90e-1760-4e41-8e19-2347e9ba2889",
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

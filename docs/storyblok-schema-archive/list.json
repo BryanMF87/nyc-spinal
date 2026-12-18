@@ -1,0 +1,35 @@
+{
+  "name": "list",
+  "display_name": null,
+  "description": "A simple text list",
+  "created_at": "2026-10-26T16:17:39.359Z",
+  "updated_at": "2026-10-26T16:17:39.359Z",
+  "id": 234872255940585,
+  "schema": {
+    "list": {
+      "type": "bloks",
+      "pos": 0,
+      "restrict_type": "",
+      "restrict_components": true,
+      "component_whitelist": [
+        "list_item"
+      ],
+      "id": "2f8aUcopSNm5txffuOoiUg"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "list",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

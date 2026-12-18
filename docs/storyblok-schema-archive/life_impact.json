@@ -1,0 +1,72 @@
+{
+  "name": "life_impact",
+  "display_name": null,
+  "description": "",
+  "created_at": "2026-10-26T16:17:39.384Z",
+  "updated_at": "2026-11-06T12:48:51.340Z",
+  "id": 234872256042987,
+  "schema": {
+    "headline": {
+      "type": "text",
+      "pos": 0,
+      "required": true,
+      "id": "QImKjoASRsCTKSdA8wU9nw",
+      "translatable": true
+    },
+    "headline_paragraph": {
+      "type": "textarea",
+      "pos": 1,
+      "id": "zfbT6c3ESGmdjddQQGpTpA",
+      "required": true,
+      "translatable": true
+    },
+    "subheadline": {
+      "type": "text",
+      "pos": 2,
+      "id": "N6mv37cxQPOLWSF-_D_bWA",
+      "required": true,
+      "translatable": true
+    },
+    "subheadline_paragraph": {
+      "type": "textarea",
+      "pos": 3,
+      "id": "tDw1sn4UTz6KZnGkqnY1AA",
+      "required": true,
+      "translatable": true
+    },
+    "image": {
+      "type": "asset",
+      "pos": 4,
+      "required": true,
+      "id": "zU9tbcGZR8GDD5ByinELaw",
+      "translatable": true
+    },
+    "stats": {
+      "type": "richtext",
+      "pos": 5,
+      "required": true,
+      "id": "pexzxd6sQm2Ym4qUqE4zlw",
+      "restrict_type": "",
+      "restrict_components": true,
+      "component_whitelist": [
+        "stat"
+      ],
+      "translatable": true
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "life_impact",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}
