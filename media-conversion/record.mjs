@@ -44,8 +44,9 @@ for (const item of cfg.items) {
   const nbits = body[0] >> 3; let bits = "";
   for (let i = 0; i < Math.ceil((5 + nbits * 4) / 8); i++) bits += body[i].toString(2).padStart(8, "0");
   const rv = (k) => parseInt(bits.substr(5 + k * nbits, nbits), 2);
-  const w = Math.round((rv(1) - rv(0)) / 20) * cfg.scale, h = Math.round((rv(3) - rv(2)) / 20) * cfg.scale;
-  const W = w % 2 ? w + 1 : w, Hh = h % 2 ? h + 1 : h; // even sizes for H.264
+  // CSS size = stage size x cssScale; the page renders at dpr device pixels per CSS px.
+  const W = Math.round((rv(1) - rv(0)) / 20 * cfg.cssScale), Hh = Math.round((rv(3) - rv(2)) / 20 * cfg.cssScale);
+  const OW = Math.round(W * cfg.dpr / 2) * 2, OH = Math.round(Hh * cfg.dpr / 2) * 2; // output pixels, even for H.264
 
   fs.writeFileSync(path.join(work, `${item.name}.html`), `<!doctype html><html><body style="margin:0;background:${cfg.background};overflow:hidden">
 <div id="c" style="width:${W}px;height:${Hh}px"></div>
@@ -56,7 +57,7 @@ for (const item of cfg.items) {
 document.getElementById("c").appendChild(p);p.load({url:"/${item.name}.swf"}).then(()=>{window.__loaded=true}).catch(e=>{window.__error=String(e)});</script></body></html>`);
 
   const page = await browser.newPage();
-  await page.setViewport({ width: W, height: Hh });
+  await page.setViewport({ width: W, height: Hh, deviceScaleFactor: cfg.dpr });
   await page.goto(`${base}/${item.name}.html`, { waitUntil: "load" });
   await page.waitForFunction("window.__loaded || window.__error", { timeout: 60000 });
   const err = await page.evaluate(() => window.__error);
@@ -71,15 +72,15 @@ document.getElementById("c").appendChild(p);p.load({url:"/${item.name}.swf"}).th
 
   const mp4 = path.join(outDir, `${item.name}.mp4`);
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", "0.5", "-t", String(cfg.seconds), "-i", webm,
-    "-vf", `fps=30,scale=${W}:${Hh}:flags=lanczos,format=yuv420p`, "-c:v", "libx264", "-crf", "20", "-preset", "slow",
+    "-vf", `fps=30,scale=${OW}:${OH}:flags=lanczos,format=yuv420p`, "-c:v", "libx264", "-crf", "20", "-preset", "slow",
     "-movflags", "+faststart", "-an", mp4]);
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", "1", "-i", mp4, "-frames:v", "1", "-q:v", "3", path.join(outDir, `${item.name}.jpg`)]);
   // contact sheet: 4 frames across the loop, for review
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", mp4, "-vf", `fps=4/${cfg.seconds},scale=240:-2,tile=4x1`, "-frames:v", "1", "-q:v", "4", path.join(outDir, `${item.name}-frames.jpg`)]);
   const duration = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4]).toString().trim());
-  const entry = { name: item.name, caption: item.caption, width: W, height: Hh, seconds: Math.round(duration * 100) / 100, bytes: fs.statSync(mp4).size };
+  const entry = { name: item.name, caption: item.caption, width: OW, height: OH, seconds: Math.round(duration * 100) / 100, bytes: fs.statSync(mp4).size };
   results.push(entry);
-  console.log(`${item.name}: ${W}x${Hh}, ${entry.seconds}s, ${(entry.bytes / 1024).toFixed(0)} KB`);
+  console.log(`${item.name}: ${OW}x${OH}, ${entry.seconds}s, ${(entry.bytes / 1024).toFixed(0)} KB`);
 }
 await browser.close(); server.close();
 fs.rmSync(work, { recursive: true, force: true });
