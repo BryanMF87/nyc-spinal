@@ -1,0 +1,18 @@
+node:internal/child_process:1120
+    result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);
+                   ^
+
+Error: spawnSync ffmpeg ENOENT
+    at Object.spawnSync (node:internal/child_process:1120:20)
+    at spawnSync (node:child_process:902:24)
+    at new ScreenRecorder (/home/runner/work/_temp/conv/node_modules/puppeteer-core/lib/cjs/puppeteer/node/ScreenRecorder.js:108:66)
+    at CdpPage.screencast (/home/runner/work/_temp/conv/node_modules/puppeteer-core/lib/cjs/puppeteer/api/Page.js:914:30)
+    at async file:///home/runner/work/nyc-spinal/nyc-spinal/media-conversion/record.mjs:67:15 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawnSync ffmpeg',
+  path: 'ffmpeg',
+  spawnargs: []
+}
+
+Node.js v22.24.0
