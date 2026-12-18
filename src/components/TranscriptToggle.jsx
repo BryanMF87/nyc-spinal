@@ -37,7 +37,7 @@ export default function TranscriptToggle({ doc, pdfHref }) {
         aria-labelledby={`${id}-button`}
         tabIndex={0}
         hidden={!open}
-        className="mt-3 max-h-72 overflow-auto rounded-xl bg-sky-50 px-5 py-4 text-[15px] leading-relaxed text-gray-700 [&_p]:mb-3 [&_strong]:text-[#003666]"
+        className="mt-3 max-h-72 overflow-auto [overflow-wrap:anywhere] rounded-xl bg-sky-50 px-5 py-4 text-[15px] leading-relaxed text-gray-700 [&_p]:mb-3 [&_strong]:text-[#003666]"
       >
         {render(doc)}
         {pdfHref && (

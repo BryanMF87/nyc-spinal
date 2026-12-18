@@ -13,7 +13,9 @@ const AudioCard = ({ blok }) => {
       {...storyblokEditable(blok)}
       className="bg-white rounded-xl shadow-lg p-6"
     >
-      <div className="flex items-start gap-4">
+      {/* Icon above the content: cards sit in a ~355px column on every screen size,
+          so a side-by-side icon left the heading, player and transcript too narrow. */}
+      <div className="flex flex-col items-start gap-4">
         {/* Icon */}
         <div className="p-3 bg-sky-100 rounded-full">
           <Icon
@@ -23,7 +25,9 @@ const AudioCard = ({ blok }) => {
         </div>
 
         {/* Content */}
-        <div className="flex-1">
+        {/* min-w-0: a long unbreakable word (e.g. a web address in a transcript)
+            must not stretch this column past the card's edge */}
+        <div className="w-full min-w-0">
           {blok.heading && (
             <H className="text-lg font-semibold text-[#003666] mb-4">
               {blok.heading}
