@@ -1,5 +1,5 @@
 {
-  "_comment": "Flash animations to convert to MP4 (.github/workflows/convert-animations.yml). Sources are read from the original Storyblok space (read-only), since this space cannot store SWF files. Background = the accordion panel colour they sit on (Tailwind sky-100). cssScale 1 + dpr 2: record at the stage's natural size on a 2x (Retina-like) screen so Flash hairlines stay solid (doubling the canvas made them 1 device px and they faded when shown smaller).",
+  "_comment": "Flash animations to convert to MP4 (.github/workflows/convert-animations.yml). Sources are read from the original Storyblok space (read-only), since this space cannot store SWF files. Background = the accordion panel colour they sit on (Tailwind sky-100). cssScale 0.7692 = the 400px display height / 520px stage, with dpr 2: rendered at exactly the size it is shown, so Flash's 1px hairlines stay one screen pixel (two on high-density screens), as with the original Flash.",
   "ruffle": "0.8.0",
   "background": "#e0f2fe",
   "seconds": 9,
@@ -50,6 +50,6 @@
       "caption": "Line Drawing Animated Video of Kyphosis"
     }
   ],
-  "cssScale": 1,
+  "cssScale": 0.7692,
   "dpr": 2
 }
