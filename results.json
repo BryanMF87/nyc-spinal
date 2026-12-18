@@ -8,7 +8,7 @@
    "width": 946,
    "height": 1040,
    "seconds": 9,
-   "bytes": 273295
+   "bytes": 277000
   },
   {
    "name": "anim-lumbar-herniated-disc",
@@ -16,7 +16,7 @@
    "width": 946,
    "height": 1040,
    "seconds": 9,
-   "bytes": 360919
+   "bytes": 313514
   },
   {
    "name": "anim-herniated-disc",
@@ -24,7 +24,7 @@
    "width": 946,
    "height": 1040,
    "seconds": 9,
-   "bytes": 379650
+   "bytes": 344894
   },
   {
    "name": "anim-spinal-stenosis",
@@ -32,7 +32,7 @@
    "width": 946,
    "height": 1040,
    "seconds": 9,
-   "bytes": 282817
+   "bytes": 240178
   },
   {
    "name": "anim-degenerative-disc-disorder",
@@ -40,7 +40,7 @@
    "width": 946,
    "height": 1040,
    "seconds": 9,
-   "bytes": 616433
+   "bytes": 389806
   },
   {
    "name": "anim-spondylolisthesis",
@@ -48,7 +48,7 @@
    "width": 946,
    "height": 1040,
    "seconds": 9,
-   "bytes": 468487
+   "bytes": 314876
   },
   {
    "name": "anim-scoliosis",
@@ -56,7 +56,7 @@
    "width": 946,
    "height": 1040,
    "seconds": 9,
-   "bytes": 391399
+   "bytes": 358881
   },
   {
    "name": "anim-spondylolysis",
@@ -64,7 +64,7 @@
    "width": 946,
    "height": 1040,
    "seconds": 9,
-   "bytes": 370183
+   "bytes": 320540
   },
   {
    "name": "anim-kyphosis",
@@ -72,7 +72,7 @@
    "width": 946,
    "height": 1040,
    "seconds": 9,
-   "bytes": 356664
+   "bytes": 284863
   }
  ]
 }
