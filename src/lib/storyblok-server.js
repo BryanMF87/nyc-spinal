@@ -40,8 +40,11 @@ export function isValidEditorRequest(searchParams = {}) {
   const token = searchParams["_storyblok_tk[token]"];
   if (!spaceId || !timestamp || !token || String(spaceId) !== SPACE_ID) return false;
 
+  // Storyblok's servers set the timestamp; allow their clock to be a little ahead
+  // of ours (rejecting "future" timestamps made editor mode fail on a few seconds'
+  // skew). The signature below is what proves the request came from the editor.
   const ageSeconds = Math.floor(Date.now() / 1000) - Number(timestamp);
-  if (!(ageSeconds >= 0 && ageSeconds < 3600)) return false;
+  if (!(ageSeconds >= -300 && ageSeconds < 3600)) return false;
 
   const expected = crypto
     .createHash("sha1")
