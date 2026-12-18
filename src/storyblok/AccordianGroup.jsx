@@ -14,18 +14,6 @@ const AccordionGroup = ({ blok }) => {
     setActiveId((prev) => (prev === id ? null : id));
   };
 
-  const gapOptions = {
-    none: "gap-0",
-    sm: "gap-4",
-    md: "gap-6",
-    lg: "gap-10",
-    xl: "gap-12",
-    default: "gap-8",
-  };
-
-  const gapClass = gapOptions[blok.spacing] || gapOptions.default;
-
-
   return (
     <div>
       <div className="flex flex-col gap-2.5 flex-wrap">
@@ -68,7 +56,7 @@ const AccordionGroup = ({ blok }) => {
                   id={panelId(item._uid)}
                   role="region"
                   aria-labelledby={buttonId(item._uid)}
-                  className={`max-w-none flex flex-col ${gapClass}`}
+                  className="max-w-none flex flex-col gap-8"
                 >
                 {item.content?.map((nestedBlok) => (
                     <StoryblokComponent
