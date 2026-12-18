@@ -5,74 +5,74 @@
   {
    "name": "anim-acute-back-pain",
    "caption": "Line drawing of Acute Back Pain",
-   "width": 946,
-   "height": 1040,
+   "width": 728,
+   "height": 800,
    "seconds": 9,
-   "bytes": 277000
+   "bytes": 199333
   },
   {
    "name": "anim-lumbar-herniated-disc",
    "caption": "Line Drawing Animated Video of Lumbar Herniated Disk",
-   "width": 946,
-   "height": 1040,
+   "width": 728,
+   "height": 800,
    "seconds": 9,
-   "bytes": 313514
+   "bytes": 227440
   },
   {
    "name": "anim-herniated-disc",
    "caption": "Line Drawing Animated Video of Cervical Herniated Disc",
-   "width": 946,
-   "height": 1040,
+   "width": 728,
+   "height": 800,
    "seconds": 9,
-   "bytes": 344894
+   "bytes": 247930
   },
   {
    "name": "anim-spinal-stenosis",
    "caption": "Line Drawing Animated Video of Spinal Stenosis",
-   "width": 946,
-   "height": 1040,
+   "width": 728,
+   "height": 800,
    "seconds": 9,
-   "bytes": 240178
+   "bytes": 175832
   },
   {
    "name": "anim-degenerative-disc-disorder",
    "caption": "Line Drawing Animated Video of Degenerative Disc Disease",
-   "width": 946,
-   "height": 1040,
+   "width": 728,
+   "height": 800,
    "seconds": 9,
-   "bytes": 389806
+   "bytes": 323452
   },
   {
    "name": "anim-spondylolisthesis",
    "caption": "Line Drawing Animated Video of Spondylolisthesis",
-   "width": 946,
-   "height": 1040,
+   "width": 728,
+   "height": 800,
    "seconds": 9,
-   "bytes": 314876
+   "bytes": 253359
   },
   {
    "name": "anim-scoliosis",
    "caption": "Line Drawing Animated Video of Scoliosis",
-   "width": 946,
-   "height": 1040,
+   "width": 728,
+   "height": 800,
    "seconds": 9,
-   "bytes": 358881
+   "bytes": 231050
   },
   {
    "name": "anim-spondylolysis",
    "caption": "Line Drawing Animated Video of Spondylolysis",
-   "width": 946,
-   "height": 1040,
+   "width": 728,
+   "height": 800,
    "seconds": 9,
-   "bytes": 320540
+   "bytes": 212319
   },
   {
    "name": "anim-kyphosis",
    "caption": "Line Drawing Animated Video of Kyphosis",
-   "width": 946,
-   "height": 1040,
+   "width": 728,
+   "height": 800,
    "seconds": 9,
-   "bytes": 284863
+   "bytes": 210354
   }
  ]
 }
