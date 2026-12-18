@@ -5,7 +5,6 @@ import SiteShell from "./SiteShell";
 
 // Must match RELATIONS in src/lib/storyblok-server.js (that file is server-only).
 const RELATIONS = [
-  "services_grid.services",
   "conditions_page.conditions",
   "procedures_page.procedures",
 ];

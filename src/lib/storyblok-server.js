@@ -6,7 +6,6 @@ import { apiPlugin } from "@storyblok/js"; // same version @storyblok/react 5.4.
 
 // 'component.field' pairs whose story references Storyblok should resolve
 export const RELATIONS = [
-  "services_grid.services",
   "conditions_page.conditions",
   "procedures_page.procedures",
 ];

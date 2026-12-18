@@ -6,7 +6,6 @@
 import { storyblokInit } from "@storyblok/react";
 import { withBlokBoundary, MissingBlok } from "@/storyblok/BlokErrorBoundary";
 import Hero from "@/storyblok/Hero";
-import ServicesGrid from "@/storyblok/ServicesGrid";
 import AllConditions from "@/templates/AllConditions";
 import AllProcedures from "@/templates/AllProcedures";
 import AppointmentPage from "@/templates/Appointment";
@@ -96,7 +95,6 @@ const rawComponents = {
         layout_2_columns: Layout2Columns,
 
         hero: Hero,
-        services_grid: ServicesGrid,
 
       // bloks
         accordion_card: AccordionCard,

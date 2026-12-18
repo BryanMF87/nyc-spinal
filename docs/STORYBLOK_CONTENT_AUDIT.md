@@ -1,6 +1,27 @@
 # Storyblok content model audit and clean-up plan
 
-**Status:** planned, not started. **Data:** taken 2026-12-17 from the working space (296154492299094): 87 components in 5 folders, 87 stories (drafts included), and the component map in `src/lib/storyblok-components.js`.
+**Status:** paused (tabled 2026-12-18). Item 2's deletions are done; Items 1 and 3 are planned.
+
+## Decisions (2026-12-18)
+- **Item 1, replacing Section (`section_wrapper`):** reuse existing blocks wherever possible.
+  - **Promote five existing blocks to sections:** `layout_2_columns` ("Two columns"), `logo_list` ("Logo strip"), `feature_banner` ("Feature banner"), `cta_banner` ("CTA banner"), `featured_card` ("Featured card"). Each gets Section's style fields and renders through a shared `SectionShell`.
+  - **Add one new block, `card_grid`**, built from existing parts: headings, items, layout (grid or stack) and footer. It replaces the heading + card grid, stacked text card and accordion-list patterns.
+  - **Prefer purpose-built sections** over free-form layout for editors. Follow atomic design: neither mega-blocks nor single-use blocks.
+  - **Step-by-step execution:**
+    1. Code with no visible change (identical HTML checked).
+    2. Storyblok setup by script, with a dry run.
+    3. Content migrated as drafts, with a screenshot comparison of all 19 pages at desktop and phone width, reviewed by Bryan before publishing.
+    4. Retire Section after confirmation.
+- **Item 2, unused components:** done 2026-12-18.
+  - **Deleted from the space:** `accordian_list`, `highlight`, `schedule_consultation`, `list`, `info_card`, `banner`, `life_impact`.
+  - **Removed from the code:** `Section`, `Section1Col`, `Section2ColAsym`, `InfoCard`, `Banner`, `ServicesGrid` (and the `services_grid.services` relation).
+  - **Kept and moved to the child folder:** `location`, `physician`. When the folders are reorganised, `physician` (a content type) moves to Content types.
+  - **Backups:** definitions are archived in `docs/storyblok-schema-archive/`, and the space has Storyblok's Trashcan app.
+  - **The depreciated folder stays as it is for now.**
+- **Item 3, folders:** four folders: **Globals, Sections, Elements, Content types**. Child-only blocks (`faq_item`, `accordion_item`) go in Elements; general fields that accept the Elements folder exclude them with a deny list (to be tested first).
+  - **Every block gets a display name and a preview thumbnail.**
+- **Hidden condition and procedure fields stay hidden for now** (see finding 2b).
+- **`appointment_page` and its unpublished draft are kept for now.** **Data:** taken 2026-12-17 from the working space (296154492299094): 87 components in 5 folders, 87 stories (drafts included), and the component map in `src/lib/storyblok-components.js`.
 
 Goal: editors find a purpose-built block for each job, the block library holds only blocks that are in use, and folders scope what can go where. Each phase changes content only through scripts with a dry run and verification (as in the asset migration): visible output must stay identical.
 
@@ -31,7 +52,18 @@ The 27 instances fall into a handful of recurring purposes:
 - **Unused, but still mapped to code (5):** `info_card`, `banner`, `card`, `column`, `columns`.
 - **Mapped in code with no Storyblok component at all (5):** `section`, `section_1_col`, `section_2_col_uneven`, `services_grid`, `header_item_mobile`. Most of this is dead code.
 - **Misfiled:** `faq_item` sits in "depreciated" but is used 126 times (the FAQs on 28 procedure pages).
-- **Orphaned content:** 11 condition pages still hold `faq_item` content in a field the `condition` component no longer has, so it never renders. This is the same situation as the hero `text` H1s that were cleaned up.
+- **Correction to the first draft:** the condition FAQs aren't orphaned. `condition` has a `faqs` field, but the template doesn't render it. See 2b.
+
+### 2b. Content entered but never shown (templates ignore these fields)
+| Field | Filled in | Rendered |
+|---|---|---|
+| Condition: treatment, post care, non-surgical options | 28 of 36 | no |
+| Condition: FAQs (rich text with embedded faq_item) | 25 of 36 | no |
+| Condition: description, image | 8 of 36 | no |
+| Procedure: non-surgical options | 28 of 28 | no |
+| Procedure: recovery, post-op care | 12 of 28 | no |
+
+This predates the Next.js migration. Bryan's decision: keep hidden for now.
 - **`appointment_page`:** used only by the unpublished "appointment" draft, whose form is broken (see TODO.md).
 - **Page body rules are bypassed:** `page.body` only allows `hero`, `hero_banner`, `section_wrapper` and `mega_cta_banner`, but stories also contain `header`/`footer` (the global-settings story uses the `page` type) and `conditions_page`/`procedures_page`/`appointment_page`.
 

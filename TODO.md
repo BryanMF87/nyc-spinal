@@ -32,7 +32,7 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 
 ## P2: Code health and maintainability
 
-- [ ] **Storyblok content model audit and clean-up.** Plan and findings in docs/STORYBLOK_CONTENT_AUDIT.md:
+- [ ] **Storyblok content model audit and clean-up (paused).** Unused components deleted 2026-12-18; plan, decisions and findings in docs/STORYBLOK_CONTENT_AUDIT.md:
   - replace the general Section block (`section_wrapper`, 27 uses on 19 pages) with purpose-built section blocks that look identical, then retire it
   - delete the 32 unused components (and their dead React code)
   - put every block in a folder that scopes where editors can add it
