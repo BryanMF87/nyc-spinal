@@ -31,7 +31,9 @@ jobs:
           RUFFLE=$(node -p "require('./media-conversion/animations.json').ruffle")
           mkdir -p "$RUNNER_TEMP/conv" && cd "$RUNNER_TEMP/conv" && npm init -y >/dev/null
           npm install --no-audit --no-fund "@ruffle-rs/ruffle@$RUFFLE" puppeteer-core@24
-          ffmpeg -version | head -1
+          # ffmpeg is no longer preinstalled on ubuntu-latest
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          ffmpeg -hide_banner -version | sed -n 1p
       - name: Record and encode
         run: |
           set -o pipefail
