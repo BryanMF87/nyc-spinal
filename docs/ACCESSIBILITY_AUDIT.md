@@ -62,7 +62,7 @@ Contrast fixes may adjust **neutral greys** only. If a fix would touch a brand c
 |---|---|---|
 | 4 radio interviews (MP3) on Dr. Tindel's page have no transcripts. | 1.2.1 (A) | AI speech-to-text, reviewed by a person, published under each player. |
 | 1 video (`interview4.mp4`) has no captions or transcript. | 1.2.2 (A) | The same pipeline produces a `.vtt` captions file for the player. |
-| 9 Flash animations (Ruffle) on Common Diagnoses: no text alternative, and Ruffle adds a hidden focusable input. | 1.1.1, 2.1.1, 4.1.2 | Replace with captioned MP4s or images with descriptions. Listed as a known issue in the CI scan until then. |
+| ~~9 Flash animations (Ruffle) on Common Diagnoses~~ **Done 2026-12-18:** replaced by click-to-play MP4s (no autoplay, so 2.2.2 is met; silent; captions kept as visible text and the accessible name). Ruffle and its focusable hidden input are gone; the CI scan has no known-issue exceptions left. | 1.1.1, 2.1.1, 2.2.2, 4.1.2 | — |
 | About page: the second map (Flatiron office) is titled "Upper East Side". | 2.4.6 | Retitle it "Flatiron District office location" in Storyblok. |
 | Accessibility statement. | — | Re-check its claims once Phases B and C are done. |
 

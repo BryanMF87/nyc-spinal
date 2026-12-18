@@ -43,7 +43,6 @@ import StatItem from "@/storyblok/StatItem";
 import CardPresentation from "@/storyblok/CardPresentation";
 import CardPublication from "@/storyblok/CardPublication";
 import SEO from "@/storyblok/SEO";
-import RufflePlayer from "@/storyblok/RufflePlayer";
 import Map from "@/storyblok/Map";
 import Heading from "@/storyblok/Heading";
 import SocialIcon from "@/storyblok/SocialIcon";
@@ -126,7 +125,6 @@ const rawComponents = {
         mega_cta_banner: MegaCTABanner,
         link_card: LinkCard,
         richtext: RichText,
-        ruffle_player: RufflePlayer,
         section_card: SectionCard,
         seo: SEO,
         simple_doctor_card: SimpleDoctorCard,

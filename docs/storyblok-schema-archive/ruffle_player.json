@@ -1,0 +1,45 @@
+{
+  "name": "ruffle_player",
+  "display_name": null,
+  "description": "Play older flash-based .swf files",
+  "created_at": "2026-10-26T16:17:38.314Z",
+  "updated_at": "2026-11-06T12:46:13.627Z",
+  "id": 234872251660208,
+  "schema": {
+    "video": {
+      "type": "asset",
+      "pos": 0,
+      "id": "iTZmHqxMSVWWpBeQ9k1C6A",
+      "translatable": true
+    },
+    "caption": {
+      "type": "text",
+      "pos": 1,
+      "id": "kV_1MH2-QdqXB1jGWFwmLQ",
+      "translatable": true
+    },
+    "height": {
+      "type": "number",
+      "pos": 2,
+      "default_value": "400",
+      "decimals": 0,
+      "steps": 25,
+      "id": "DHo4diIRT7u_PicBeY1IUQ"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "ruffle_player",
+  "component_group_uuid": "9425d90e-1760-4e41-8e19-2347e9ba2889",
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

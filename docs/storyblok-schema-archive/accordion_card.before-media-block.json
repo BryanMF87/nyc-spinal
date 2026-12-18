@@ -1,0 +1,45 @@
+{
+  "name": "accordion_card",
+  "display_name": null,
+  "description": "A single card that acts like a drop-down accordion menu",
+  "created_at": "2026-10-26T16:17:38.240Z",
+  "updated_at": "2026-11-06T12:46:15.078Z",
+  "id": 234872251357098,
+  "schema": {
+    "title": {
+      "type": "text",
+      "pos": 0,
+      "id": "GsdQdlBGQuGLgEzltXzRyg",
+      "translatable": true
+    },
+    "body": {
+      "type": "bloks",
+      "pos": 1,
+      "restrict_type": "",
+      "restrict_components": true,
+      "component_whitelist": [
+        "button",
+        "richtext",
+        "ruffle_player"
+      ],
+      "component_group_whitelist": [],
+      "id": "nGkmUElsQd-UWzx_RimIbQ",
+      "component_denylist": []
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "accordion_card",
+  "component_group_uuid": "9425d90e-1760-4e41-8e19-2347e9ba2889",
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

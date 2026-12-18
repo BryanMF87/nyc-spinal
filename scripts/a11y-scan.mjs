@@ -27,11 +27,7 @@ const ENFORCED = new Set(["page-has-heading-one", "heading-order", "empty-headin
 // Known issues tracked elsewhere (TODO.md / docs/ACCESSIBILITY_AUDIT.md).
 // A match turns a failure into a warning. Keep this list short and explained.
 const KNOWN = [
-  {
-    id: "aria-hidden-focus",
-    match: (node) => node.target.includes("ruffle-player"),
-    why: "Ruffle (Flash player) adds a hidden input; the Flash animations are due to be replaced",
-  },
+  // e.g. { id: "rule-id", match: (node) => node.target.includes("..."), why: "tracked in TODO.md" }
 ];
 
 // ---- arguments ---------------------------------------------------------------
