@@ -1,0 +1,78 @@
+{
+ "ruffle": "0.8.0",
+ "background": "#e0f2fe",
+ "results": [
+  {
+   "name": "anim-acute-back-pain",
+   "caption": "Line drawing of Acute Back Pain",
+   "width": 946,
+   "height": 1040,
+   "seconds": 9,
+   "bytes": 273295
+  },
+  {
+   "name": "anim-lumbar-herniated-disc",
+   "caption": "Line Drawing Animated Video of Lumbar Herniated Disk",
+   "width": 946,
+   "height": 1040,
+   "seconds": 9,
+   "bytes": 360919
+  },
+  {
+   "name": "anim-herniated-disc",
+   "caption": "Line Drawing Animated Video of Cervical Herniated Disc",
+   "width": 946,
+   "height": 1040,
+   "seconds": 9,
+   "bytes": 379650
+  },
+  {
+   "name": "anim-spinal-stenosis",
+   "caption": "Line Drawing Animated Video of Spinal Stenosis",
+   "width": 946,
+   "height": 1040,
+   "seconds": 9,
+   "bytes": 282817
+  },
+  {
+   "name": "anim-degenerative-disc-disorder",
+   "caption": "Line Drawing Animated Video of Degenerative Disc Disease",
+   "width": 946,
+   "height": 1040,
+   "seconds": 9,
+   "bytes": 616433
+  },
+  {
+   "name": "anim-spondylolisthesis",
+   "caption": "Line Drawing Animated Video of Spondylolisthesis",
+   "width": 946,
+   "height": 1040,
+   "seconds": 9,
+   "bytes": 468487
+  },
+  {
+   "name": "anim-scoliosis",
+   "caption": "Line Drawing Animated Video of Scoliosis",
+   "width": 946,
+   "height": 1040,
+   "seconds": 9,
+   "bytes": 391399
+  },
+  {
+   "name": "anim-spondylolysis",
+   "caption": "Line Drawing Animated Video of Spondylolysis",
+   "width": 946,
+   "height": 1040,
+   "seconds": 9,
+   "bytes": 370183
+  },
+  {
+   "name": "anim-kyphosis",
+   "caption": "Line Drawing Animated Video of Kyphosis",
+   "width": 946,
+   "height": 1040,
+   "seconds": 9,
+   "bytes": 356664
+  }
+ ]
+}
