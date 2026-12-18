@@ -32,6 +32,13 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 
 ## P2: Code health and maintainability
 
+- [ ] **Home page SEO block is Dr. Shah's.** Fixed: the title (a draft dated 2026-12-18 awaits publishing: "New York Center for Spinal Disorders - Spine Surgeons in NYC"). Still to do:
+  - the description, the Open Graph and Twitter titles and descriptions, the author and the keywords all describe Dr. Shah, so shared links preview as his page
+  - **`canonical_url` is `https://www.nycspinaldisorders.com`**, which overrides the correct automatic canonical with the wrong domain. Clearing the field fixes it.
+  - the Spanish (`__i18n__es`) copies of these fields have the same problem.
+- [x] **Footer "Sitemap" link** pointed to `nyspinaldisorders.com/api/sitemap.xml` (404); now `/sitemap.xml` (published 2026-12-18).
+- [ ] **Accessibility statement:** do not change without the client's law team. See docs/handoff/ACCESSIBILITY_STATEMENT_REVIEW.md and the handoff checklist in docs/NEXTJS_MIGRATION_PLAN.md.
+
 - [ ] **Storyblok content model audit and clean-up (paused).** Unused components deleted 2026-12-18; plan, decisions and findings in docs/STORYBLOK_CONTENT_AUDIT.md:
   - replace the general Section block (`section_wrapper`, 27 uses on 19 pages) with purpose-built section blocks that look identical, then retire it
   - delete the 32 unused components (and their dead React code)

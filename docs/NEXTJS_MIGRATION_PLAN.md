@@ -291,6 +291,9 @@ The repo is fully usable without this. Everything in "Ready now" is built and te
   - roll back by re-uploading the previous artifact (they're kept for 14 days)
 - [ ] **Editor guide:** publishing goes live after the build and upload, about 3–6 minutes.
 
+- [ ] **Accessibility statement (legal text): only with the client's law team.** The published statement is UserWay's stock template: it describes an "accessibility menu" widget the site doesn't have, uses the wrong domain (nycspinaldisorders.com), and has no date, response time or known limitations. The review and a proposed rewrite are archived in `docs/handoff/ACCESSIBILITY_STATEMENT_REVIEW.md`. Open questions for counsel: the conformance wording (WCAG 2.1 AA; whether HHS's 2024 Section 504 rule applies), who monitors compliance@spine-nyc.com, the response time, and which other formats staff can provide.
+- [ ] **Section 1557 page: legal review.** The placeholder contact was filled in 2026-12-18; counsel should confirm a named coordinator and the required notices.
+
 ### What we need from the client
 - [ ] **SFTP access to GoDaddy** for automated deploys. Without it, every publish needs a manual upload. This is the key requirement.
 - [ ] **A Sucuri API key and secret** (GoDaddy Website Security dashboard), or acceptance of clearing the cache manually.
