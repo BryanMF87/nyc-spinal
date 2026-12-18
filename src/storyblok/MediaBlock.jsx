@@ -24,14 +24,15 @@ const MediaBlock = ({ blok }) => {
 
   return (
     <figure {...storyblokEditable(blok)}>
-      <div className={`relative ${heightClass} ${roundedClass} overflow-hidden`}>
+      <div className={`relative ${heightClass} ${roundedClass} overflow-hidden ${isVideo ? "flex items-center justify-center" : ""}`}>
         {isVideo ? (
           // Click to play (no autoplay, so nothing moves on its own: WCAG 2.2.2),
-          // loops once started, no sound track. Scaled to fit, never cropped.
+          // loops once started, no sound track. Sized to the video itself (never
+          // cropped or letterboxed), so the controls only cover the picture.
           // "#t=0.1" makes browsers (incl. iOS Safari) show the first frame before play.
           <video
             src={`${mediaSrc}#t=0.1`}
-            className="w-full h-full object-contain"
+            className={`block w-auto h-auto max-w-full ${heightClass ? "max-h-full" : ""} ${roundedClass}`}
             controls
             loop
             muted
