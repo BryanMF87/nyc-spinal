@@ -2,7 +2,7 @@
  "name": "drexel-video",
  "model": "small.en",
  "audio_seconds": 155.0,
- "processing_seconds": 41.9,
+ "processing_seconds": 28.9,
  "segments": [
   {
    "start": 0.0,
@@ -22,7 +22,7 @@
   {
    "start": 11.58,
    "end": 15.46,
-   "text": "New York 1's health and fitness reporter Kofi Drexel has more on the findings published"
+   "text": "New York 1's health and fitness reporter Kaffee Drexel has more on the findings published"
   },
   {
    "start": 15.46,
@@ -31,138 +31,128 @@
   },
   {
    "start": 19.14,
-   "end": 22.84,
+   "end": 22.86,
    "text": "According to most doctors, almost all of us will experience back pain at some point"
   },
   {
-   "start": 22.84,
+   "start": 22.86,
    "end": 27.5,
    "text": "in our lives, and pain from suffering a herniated disc is among the most common."
   },
   {
    "start": 27.5,
-   "end": 33.1,
-   "text": "Twenty percent of the population under the age of 60 who don't even have back pain or back"
+   "end": 32.86,
+   "text": "Twenty percent of the population under the age of 60 who don't even have back pain or"
   },
   {
-   "start": 33.1,
-   "end": 37.1,
-   "text": "problems have a herniated disc, and they don't even know they have a herniated disc."
+   "start": 32.86,
+   "end": 37.36,
+   "text": "back problems have a herniated disc, and they don't even know they have a herniated disc."
   },
   {
-   "start": 37.1,
-   "end": 41.94,
+   "start": 37.36,
+   "end": 41.92,
    "text": "A herniated disc occurs when two bones in the spine press on nerves around the backbone."
   },
   {
-   "start": 41.94,
-   "end": 46.82,
+   "start": 41.92,
+   "end": 46.78,
    "text": "It can result from disc material that wears down naturally as we age, or a single strain"
   },
   {
-   "start": 46.82,
-   "end": 47.94,
+   "start": 46.78,
+   "end": 47.9,
    "text": "or injury."
   },
   {
-   "start": 47.94,
-   "end": 51.94,
+   "start": 47.9,
+   "end": 51.98,
    "text": "That was the case for Benjamin Gelfand, who injured himself working out five years"
   },
   {
-   "start": 51.94,
-   "end": 52.94,
+   "start": 51.98,
+   "end": 52.98,
    "text": "ago."
   },
   {
-   "start": 52.94,
-   "end": 58.22,
-   "text": "My final inclination would be just go into bed, be as asleep as long as I can, be as"
-  },
-  {
-   "start": 58.22,
-   "end": 61.74,
-   "text": "unconscious as I can, because the pain was just terrible."
-  },
-  {
-   "start": 61.74,
+   "start": 53.98,
    "end": 66.34,
-   "text": "For some people, it can cause intolerable pain in the back and legs known as sciatica,"
+   "text": "For some people, it can cause intolerable pain in the back and legs known as sciatica, and"
   },
   {
    "start": 66.34,
-   "end": 69.66,
-   "text": "and be so severe that many patients often turn to surgery."
+   "end": 69.62,
+   "text": "be so severe that many patients often turn to surgery."
   },
   {
-   "start": 69.66,
-   "end": 73.7,
+   "start": 69.62,
+   "end": 73.66,
    "text": "Gelfand, a physical therapist, decided not to go that route and to stick with physical"
   },
   {
-   "start": 73.7,
-   "end": 75.3,
+   "start": 73.66,
+   "end": 75.26,
    "text": "therapy instead."
   },
   {
-   "start": 75.3,
-   "end": 76.94,
+   "start": 75.26,
+   "end": 76.66,
    "text": "And he could be on to something."
   },
   {
-   "start": 76.94,
-   "end": 81.16,
+   "start": 76.66,
+   "end": 81.14,
    "text": "A new study published in the Journal of the American Medical Association shows surgery"
   },
   {
-   "start": 81.16,
-   "end": 86.24,
+   "start": 81.14,
+   "end": 86.22,
    "text": "may only be slightly more effective than non-surgical options like physical therapy."
   },
   {
-   "start": 86.24,
+   "start": 86.22,
    "end": 90.46,
    "text": "In the study of more than a thousand patients across the country, some underwent surgery"
   },
   {
    "start": 90.46,
-   "end": 92.96,
+   "end": 92.98,
    "text": "while others sought treatment without it."
   },
   {
-   "start": 92.96,
-   "end": 96.8,
+   "start": 92.98,
+   "end": 96.82,
    "text": "Researchers say patients who got surgery were a little happier with their outcome."
   },
   {
-   "start": 96.8,
-   "end": 102.16,
+   "start": 96.82,
+   "end": 102.14,
    "text": "However, both groups saw their pain decrease and improved function within three months,"
   },
   {
-   "start": 102.16,
-   "end": 105.08,
+   "start": 102.14,
+   "end": 105.1,
    "text": "and both groups continued to get better over time."
   },
   {
-   "start": 105.08,
+   "start": 105.1,
    "end": 110.24,
    "text": "If you have the option and the luxury of taking a little time off and trying a non-surgical"
   },
   {
    "start": 110.24,
-   "end": 113.78,
+   "end": 113.76,
    "text": "treatment option, then that is a great option for you."
   },
   {
-   "start": 113.78,
-   "end": 117.72,
-   "text": "What these studies tell us is that it's a safe option, and it's certainly one that you should"
+   "start": 113.76,
+   "end": 117.4,
+   "text": "What these studies tell us is that it's a safe option, and it's certainly one that"
   },
   {
-   "start": 117.72,
+   "start": 117.4,
    "end": 118.72,
-   "text": "consider strongly."
+   "text": "you should consider strongly."
   },
   {
    "start": 118.72,
@@ -196,13 +186,8 @@
   },
   {
    "start": 142.48,
-   "end": 143.48,
-   "text": "cyclist at this point."
-  },
-  {
-   "start": 143.48,
    "end": 145.28,
-   "text": "So I'm doing pretty well."
+   "text": "cyclist at this point, so I'm doing pretty well."
   },
   {
    "start": 145.28,
@@ -216,7 +201,7 @@
   },
   {
    "start": 152.8,
-   "end": 154.8,
+   "end": 154.84,
    "text": "Kefi Drexel, New York 1."
   }
  ]

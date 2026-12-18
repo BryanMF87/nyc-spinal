@@ -1,0 +1,1128 @@
+{
+ "name": "owners-manual",
+ "model": "medium.en",
+ "audio_seconds": 893.9,
+ "processing_seconds": 434.1,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.24,
+   "text": "Now we're going to talk to Dr. Nathan Tindall, who is Chief of Spine Surgery at the Jacobi"
+  },
+  {
+   "start": 5.24,
+   "end": 10.74,
+   "text": "Medical Center and former Director of the Spine Service at the Montefiore Medical Center."
+  },
+  {
+   "start": 10.74,
+   "end": 13.04,
+   "text": "He's written a very interesting book."
+  },
+  {
+   "start": 13.04,
+   "end": 20.16,
+   "text": "I like it just because the title is so engaging, which is I've Got Your Back."
+  },
+  {
+   "start": 20.16,
+   "end": 22.48,
+   "text": "Are you there, Dr. Tindall?"
+  },
+  {
+   "start": 22.48,
+   "end": 23.48,
+   "text": "Sure."
+  },
+  {
+   "start": 23.48,
+   "end": 24.48,
+   "text": "Yeah, I'm here."
+  },
+  {
+   "start": 24.48,
+   "end": 26.4,
+   "text": "Thank you very much for coming on."
+  },
+  {
+   "start": 26.4,
+   "end": 29.44,
+   "text": "Now Jody's lost 46 pounds."
+  },
+  {
+   "start": 29.44,
+   "end": 32.24,
+   "text": "That should help her back in the long term, shouldn't it?"
+  },
+  {
+   "start": 32.24,
+   "end": 33.24,
+   "text": "I think so."
+  },
+  {
+   "start": 33.24,
+   "end": 37.32,
+   "text": "I was listening to you talking to her, and you talked about the lifetime plan for weight"
+  },
+  {
+   "start": 37.32,
+   "end": 41.96,
+   "text": "problems, and I think the same holds for back problems as well."
+  },
+  {
+   "start": 41.96,
+   "end": 45.88,
+   "text": "I think if people look at back problems like something that's going to be solved with"
+  },
+  {
+   "start": 45.88,
+   "end": 51.32,
+   "text": "a magic wand overnight, I think it's not a realistic expectation."
+  },
+  {
+   "start": 51.32,
+   "end": 54.24,
+   "text": "Looking at the long haul for people who have serious back problems and chronic back"
+  },
+  {
+   "start": 54.24,
+   "end": 58.4,
+   "text": "problems is really a lifetime plan."
+  },
+  {
+   "start": 58.4,
+   "end": 60.44,
+   "text": "Now what do we start with?"
+  },
+  {
+   "start": 60.44,
+   "end": 62.04,
+   "text": "So many people have back problems."
+  },
+  {
+   "start": 62.04,
+   "end": 65.72,
+   "text": "Believe it or not, I got my first back problem in medical school."
+  },
+  {
+   "start": 65.72,
+   "end": 71.96,
+   "text": "It was playing squash too vigorously when I wasn't in the same shape I was in college."
+  },
+  {
+   "start": 71.96,
+   "end": 77.28,
+   "text": "And squash got such an injury that you kind of had to lean to your side while taking"
+  },
+  {
+   "start": 77.28,
+   "end": 81.04,
+   "text": "notes in medical school class, one of the worst things you can do for a medical school"
+  },
+  {
+   "start": 81.04,
+   "end": 83.04,
+   "text": "class."
+  },
+  {
+   "start": 83.04,
+   "end": 87.8,
+   "text": "But many people get problems at this age, right, between their 20s and their 40s?"
+  },
+  {
+   "start": 88.2,
+   "end": 92.28,
+   "text": "I think you're exactly right, and in fact, you hit upon one of the biggest reasons I think"
+  },
+  {
+   "start": 92.28,
+   "end": 96.52,
+   "text": "why we get back pain, and it's not squash, believe it or not, it's the fact that you"
+  },
+  {
+   "start": 96.52,
+   "end": 100.92,
+   "text": "probably have to sit down for 8 to 10 hours a day listening to lectures in medical"
+  },
+  {
+   "start": 100.92,
+   "end": 105.04,
+   "text": "school for 2 or 3 years, and sitting turns out to be one of the worst positions for"
+  },
+  {
+   "start": 105.04,
+   "end": 106.04,
+   "text": "the spine."
+  },
+  {
+   "start": 106.04,
+   "end": 108.04,
+   "text": "We've done studies, and we know that you measure..."
+  },
+  {
+   "start": 108.04,
+   "end": 110.04,
+   "text": "I'm standing now."
+  },
+  {
+   "start": 110.04,
+   "end": 114.04,
+   "text": "You've got us all standing."
+  },
+  {
+   "start": 114.04,
+   "end": 116.04,
+   "text": "So sitting is bad."
+  },
+  {
+   "start": 116.28,
+   "end": 120.28,
+   "text": "Yeah, if you measure the pressure inside the disc, the pressure is the highest in the"
+  },
+  {
+   "start": 120.28,
+   "end": 122.28,
+   "text": "sitting position, so it's not surprising."
+  },
+  {
+   "start": 122.28,
+   "end": 126.28,
+   "text": "Now, let's talk about what causes..."
+  },
+  {
+   "start": 126.28,
+   "end": 131.56,
+   "text": "So, your book is divided up into these wonderful chapters, and one of them is what"
+  },
+  {
+   "start": 131.56,
+   "end": 137.28,
+   "text": "causes back pain and sciatica, and sciatica is that pain down your leg, right?"
+  },
+  {
+   "start": 137.28,
+   "end": 142.76,
+   "text": "That's right, and I think it's important for the listeners to be able to differentiate"
+  },
+  {
+   "start": 143.0,
+   "end": 148.0,
+   "text": "between back pain, when we talk about back pain, which is pain basically in the back,"
+  },
+  {
+   "start": 148.0,
+   "end": 155.0,
+   "text": "and this word that people use often called sciatica, and that specifically refers"
+  },
+  {
+   "start": 155.0,
+   "end": 158.0,
+   "text": "to the pain that shoots down the leg."
+  },
+  {
+   "start": 158.0,
+   "end": 160.0,
+   "text": "It's often a very sharp pain."
+  },
+  {
+   "start": 160.0,
+   "end": 165.0,
+   "text": "It can be one leg or both legs, and it can be quite severe."
+  },
+  {
+   "start": 165.0,
+   "end": 170.0,
+   "text": "Back pain can be also, but they're very different types of pain."
+  },
+  {
+   "start": 170.24,
+   "end": 177.24,
+   "text": "And the type of pain that you have, the difference in the pain, at least I tell people"
+  },
+  {
+   "start": 177.24,
+   "end": 182.24,
+   "text": "that when they have that sciatica, that means they should see a doctor immediately,"
+  },
+  {
+   "start": 182.24,
+   "end": 188.24,
+   "text": "and if they have back pain, most of the time, I think they can wait through it"
+  },
+  {
+   "start": 188.24,
+   "end": 192.24,
+   "text": "or use symptomatic treatment and over-the-counter things."
+  },
+  {
+   "start": 192.24,
+   "end": 194.24,
+   "text": "Is that wrong?"
+  },
+  {
+   "start": 194.24,
+   "end": 197.24,
+   "text": "Should people with back pain see the physician right away, too?"
+  },
+  {
+   "start": 197.24,
+   "end": 199.24,
+   "text": "No, I think you're right on."
+  },
+  {
+   "start": 199.48,
+   "end": 204.48,
+   "text": "Sciatica can often be an indication that there's pressure on a nerve,"
+  },
+  {
+   "start": 204.48,
+   "end": 210.48,
+   "text": "and that would warrant a visit to the doctor, whereas we know that everybody gets back pain."
+  },
+  {
+   "start": 210.48,
+   "end": 216.48,
+   "text": "Seventy percent of Americans get a very serious back pain at some point in their life."
+  },
+  {
+   "start": 216.48,
+   "end": 221.48,
+   "text": "In fact, as you also know, it's the number two reason why people go see their doctor just after the cold."
+  },
+  {
+   "start": 221.72,
+   "end": 229.72,
+   "text": "And now, when you look at this in your general terms, when should someone get an MRI?"
+  },
+  {
+   "start": 229.72,
+   "end": 233.72,
+   "text": "When should someone get some of those X-ray studies that look at this problem,"
+  },
+  {
+   "start": 233.72,
+   "end": 237.72,
+   "text": "versus when do we just tough it out?"
+  },
+  {
+   "start": 237.72,
+   "end": 245.72,
+   "text": "Well, it's a difficult question to answer, and I think that people need to be considered on an individual basis."
+  },
+  {
+   "start": 245.72,
+   "end": 250.72,
+   "text": "But if you are out playing football or playing squash in your case scenario,"
+  },
+  {
+   "start": 250.96,
+   "end": 255.96,
+   "text": "and afterwards you started to develop some back spasms and back pain, and it lasted a couple of days,"
+  },
+  {
+   "start": 255.96,
+   "end": 260.96,
+   "text": "I think doing an MRI would be considered a little too much."
+  },
+  {
+   "start": 260.96,
+   "end": 265.96,
+   "text": "But if you had back pain that was going on for more than six weeks or even 12 weeks,"
+  },
+  {
+   "start": 265.96,
+   "end": 272.96,
+   "text": "and there wasn't a readily identifiable cause for the pain, then I think a further workup is warranted."
+  },
+  {
+   "start": 272.96,
+   "end": 277.96,
+   "text": "Now, when we come back, we're going to have to take a break to take care of those people who take care of us."
+  },
+  {
+   "start": 278.2,
+   "end": 283.2,
+   "text": "But when we come back, I want to talk to you, and I actually wanted to talk to you much more"
+  },
+  {
+   "start": 283.2,
+   "end": 289.2,
+   "text": "about the treatment of what success surgeons have and what the truth is about back pain,"
+  },
+  {
+   "start": 289.2,
+   "end": 292.2,
+   "text": "one of the subtitles to your book."
+  },
+  {
+   "start": 292.2,
+   "end": 297.2,
+   "text": "And also ask Jim Graham, my co-host, to ask you some of his questions about back pain,"
+  },
+  {
+   "start": 297.2,
+   "end": 302.2,
+   "text": "because he's chomping on the bit, so to speak, to ask about it."
+  },
+  {
+   "start": 302.44,
+   "end": 307.44,
+   "text": "We're listening to you, the Owner's Manual Radio Show on the Health and Radio Network,"
+  },
+  {
+   "start": 307.44,
+   "end": 309.44,
+   "text": "brought to you by Humana."
+  },
+  {
+   "start": 309.44,
+   "end": 312.44,
+   "text": "We'll be right back after these important words."
+  },
+  {
+   "start": 313.44,
+   "end": 320.0,
+   "text": "The Owner's Manual Radio Show with Dr. Mike Royson brought to you by Humana."
+  },
+  {
+   "start": 320.0,
+   "end": 322.0,
+   "text": "Guidance when you need it most."
+  },
+  {
+   "start": 322.0,
+   "end": 326.0,
+   "text": "Call in and be part of the show at 866-473-TALK"
+  },
+  {
+   "start": 326.0,
+   "end": 329.0,
+   "text": "and listen online at healthradionetwork.com."
+  },
+  {
+   "start": 329.0,
+   "end": 331.0,
+   "text": "Now, back to Dr. Mike."
+  },
+  {
+   "start": 331.24,
+   "end": 339.98,
+   "text": "This is Dr. Mike, and you're listening to you, the Owner's Manual Radio Show"
+  },
+  {
+   "start": 339.98,
+   "end": 342.98,
+   "text": "on the Humana and Health Radio Network."
+  },
+  {
+   "start": 342.98,
+   "end": 348.98,
+   "text": "Jim, before we even let you ask our guest a question,"
+  },
+  {
+   "start": 348.98,
+   "end": 353.98,
+   "text": "since he is I've got your back and the truth about back surgery,"
+  },
+  {
+   "start": 353.98,
+   "end": 356.98,
+   "text": "before we even let you ask him a question,"
+  },
+  {
+   "start": 356.98,
+   "end": 362.98,
+   "text": "our associate producer, junior leaguer, if you will, Adam Snavely,"
+  },
+  {
+   "start": 363.22,
+   "end": 365.22,
+   "text": "who is a medical student now"
+  },
+  {
+   "start": 365.22,
+   "end": 368.22,
+   "text": "and has to sit in all those courses for all that time,"
+  },
+  {
+   "start": 368.22,
+   "end": 370.22,
+   "text": "wants to ask you a question."
+  },
+  {
+   "start": 370.22,
+   "end": 375.22,
+   "text": "He actually hit me a couple of times to say I deserve to get in before Jim."
+  },
+  {
+   "start": 375.22,
+   "end": 379.22,
+   "text": "I know a lot of our listeners out there probably have to sit down"
+  },
+  {
+   "start": 379.22,
+   "end": 382.22,
+   "text": "at long periods at work or at school."
+  },
+  {
+   "start": 382.22,
+   "end": 385.22,
+   "text": "They have to sit in their seat for a long time."
+  },
+  {
+   "start": 385.22,
+   "end": 388.22,
+   "text": "What do you recommend they do to help their back feel better"
+  },
+  {
+   "start": 388.22,
+   "end": 391.22,
+   "text": "if they have to sit for long periods of time?"
+  },
+  {
+   "start": 391.46,
+   "end": 394.46,
+   "text": "I think that's a great question because a lot of people do spend most of the day"
+  },
+  {
+   "start": 394.46,
+   "end": 398.46,
+   "text": "sitting, doing desk work, and at school studying."
+  },
+  {
+   "start": 398.46,
+   "end": 404.46,
+   "text": "I think it's important to avoid, first of all, long stretches of sitting."
+  },
+  {
+   "start": 404.46,
+   "end": 408.46,
+   "text": "If you can break it up into half hour or 45-minute blocks"
+  },
+  {
+   "start": 408.46,
+   "end": 410.46,
+   "text": "and either just stand up."
+  },
+  {
+   "start": 410.46,
+   "end": 414.46,
+   "text": "When I was in medical school, what I did was I just used to walk to the back of the room"
+  },
+  {
+   "start": 414.46,
+   "end": 417.46,
+   "text": "and stand up for a few minutes."
+  },
+  {
+   "start": 417.7,
+   "end": 421.7,
+   "text": "How were you so smart then?"
+  },
+  {
+   "start": 424.7,
+   "end": 427.7,
+   "text": "Also, the other thing is some gentle stretching."
+  },
+  {
+   "start": 427.7,
+   "end": 432.7,
+   "text": "If you're sitting all day, your hamstring and calf muscles are going to get real tight."
+  },
+  {
+   "start": 432.7,
+   "end": 436.7,
+   "text": "I think it's very helpful for the back to just do some limbering up."
+  },
+  {
+   "start": 436.7,
+   "end": 441.7,
+   "text": "Of course, if you're just generally active and you do some level of activity"
+  },
+  {
+   "start": 441.7,
+   "end": 446.7,
+   "text": "in the outside of work realm, then I think that also helps too."
+  },
+  {
+   "start": 446.94,
+   "end": 450.94,
+   "text": "Just periodic standing up will do it."
+  },
+  {
+   "start": 450.94,
+   "end": 452.94,
+   "text": "I think some gentle stretches too."
+  },
+  {
+   "start": 452.94,
+   "end": 454.94,
+   "text": "Hamstring and calf stretching, absolutely."
+  },
+  {
+   "start": 454.94,
+   "end": 456.94,
+   "text": "And some back stretches."
+  },
+  {
+   "start": 456.94,
+   "end": 461.94,
+   "text": "We should tell you that we're talking to Dr. Nathan Tindell."
+  },
+  {
+   "start": 461.94,
+   "end": 463.94,
+   "text": "T-I-N-D-E-L."
+  },
+  {
+   "start": 463.94,
+   "end": 465.94,
+   "text": "Author of I've Got Your Back."
+  },
+  {
+   "start": 465.94,
+   "end": 468.94,
+   "text": "It's a wonderful book on back surgery."
+  },
+  {
+   "start": 468.94,
+   "end": 471.94,
+   "text": "I guess it's called The Truth About Back Surgery."
+  },
+  {
+   "start": 471.94,
+   "end": 473.94,
+   "text": "Jim, you're on."
+  },
+  {
+   "start": 473.94,
+   "end": 475.94,
+   "text": "Okay, doctor."
+  },
+  {
+   "start": 476.18,
+   "end": 482.18,
+   "text": "The very, very first question is how many cases do you see of back injuries"
+  },
+  {
+   "start": 482.18,
+   "end": 491.22,
+   "text": "with people that don't know how to lift the weight, even 10 pounds,"
+  },
+  {
+   "start": 491.22,
+   "end": 494.22,
+   "text": "and you end up with a back injury?"
+  },
+  {
+   "start": 494.22,
+   "end": 496.22,
+   "text": "I think it's very common."
+  },
+  {
+   "start": 496.22,
+   "end": 502.22,
+   "text": "I think that companies and businesses have become very aware of this workplace problem"
+  },
+  {
+   "start": 502.22,
+   "end": 506.22,
+   "text": "and are now instituting guidelines, if you will,"
+  },
+  {
+   "start": 506.46,
+   "end": 508.46,
+   "text": "how to lift objects."
+  },
+  {
+   "start": 508.46,
+   "end": 512.46,
+   "text": "And a good example of that is when you go to the airport to go away on an airplane ride,"
+  },
+  {
+   "start": 512.46,
+   "end": 514.46,
+   "text": "you'll watch the person who takes your luggage,"
+  },
+  {
+   "start": 514.46,
+   "end": 516.46,
+   "text": "and they're very careful about how they lift it."
+  },
+  {
+   "start": 516.46,
+   "end": 519.46,
+   "text": "And you should watch them because they've all been trained very carefully"
+  },
+  {
+   "start": 519.46,
+   "end": 522.46,
+   "text": "how to lift a very heavy object without hurting their back."
+  },
+  {
+   "start": 522.46,
+   "end": 526.46,
+   "text": "And so there are steps that you can take to avoid a back injury."
+  },
+  {
+   "start": 526.46,
+   "end": 530.46,
+   "text": "But a lot of people think it's that one episode where they lifted the object"
+  },
+  {
+   "start": 530.46,
+   "end": 532.46,
+   "text": "and that's what threw their back out."
+  },
+  {
+   "start": 532.7,
+   "end": 536.7,
+   "text": "I would argue that it's probably the two or three years or 10 years"
+  },
+  {
+   "start": 536.7,
+   "end": 539.7,
+   "text": "of relative inactivity and lack of exercise"
+  },
+  {
+   "start": 539.7,
+   "end": 544.7,
+   "text": "and physical sort of activity for the back itself"
+  },
+  {
+   "start": 544.7,
+   "end": 547.7,
+   "text": "that probably led up to that one incident."
+  },
+  {
+   "start": 547.7,
+   "end": 555.7,
+   "text": "You always hear about people having whiplash or back injuries in auto accidents,"
+  },
+  {
+   "start": 555.7,
+   "end": 560.7,
+   "text": "and 90% of the times they can't actually prove that there is that injury."
+  },
+  {
+   "start": 560.7,
+   "end": 566.7,
+   "text": "Is there anything new that's coming up that will definitively prove"
+  },
+  {
+   "start": 566.7,
+   "end": 569.7,
+   "text": "whether they have this injury or not have it?"
+  },
+  {
+   "start": 569.7,
+   "end": 572.7,
+   "text": "Well, you hit upon a really interesting point,"
+  },
+  {
+   "start": 572.7,
+   "end": 576.7,
+   "text": "and the fact is that 85% of people who have a back problem,"
+  },
+  {
+   "start": 576.7,
+   "end": 581.7,
+   "text": "no matter what it is, if your doctor or their doctor made it their life's work,"
+  },
+  {
+   "start": 581.7,
+   "end": 585.7,
+   "text": "they would never find out the exact cause of the pain."
+  },
+  {
+   "start": 585.7,
+   "end": 588.7,
+   "text": "And so most of the time we simply don't understand,"
+  },
+  {
+   "start": 588.7,
+   "end": 596.06,
+   "text": "because there's a lot about back pain and back problems that we just don't understand."
+  },
+  {
+   "start": 596.06,
+   "end": 599.06,
+   "text": "That's why you have the article in here on red flags."
+  },
+  {
+   "start": 599.06,
+   "end": 605.06,
+   "text": "It gives you some warning points if your doctor wants to do something to you"
+  },
+  {
+   "start": 605.06,
+   "end": 608.06,
+   "text": "and you're not sure of it, you should always go get a second opinion."
+  },
+  {
+   "start": 608.06,
+   "end": 610.06,
+   "text": "Is that right?"
+  },
+  {
+   "start": 610.06,
+   "end": 611.06,
+   "text": "You're absolutely right."
+  },
+  {
+   "start": 611.06,
+   "end": 615.06,
+   "text": "And really the reason why I decided to write this book"
+  },
+  {
+   "start": 615.06,
+   "end": 618.06,
+   "text": "was because there's so much misinformation"
+  },
+  {
+   "start": 618.06,
+   "end": 622.06,
+   "text": "and understanding about back problems and what works and doesn't work."
+  },
+  {
+   "start": 622.06,
+   "end": 624.06,
+   "text": "And I think what I've done is I've laid it all out there"
+  },
+  {
+   "start": 624.06,
+   "end": 630.14,
+   "text": "for somebody to just take three hours and just read about it."
+  },
+  {
+   "start": 630.14,
+   "end": 636.14,
+   "text": "Jim, what's the success rate after back surgery?"
+  },
+  {
+   "start": 636.14,
+   "end": 642.14,
+   "text": "That is, if you took 100 people with, let's say, herniated discs"
+  },
+  {
+   "start": 642.14,
+   "end": 645.14,
+   "text": "or 100 people, and you can do it by different diseases,"
+  },
+  {
+   "start": 645.14,
+   "end": 649.14,
+   "text": "with spinal stenosis or 100 people with undiagnosed injuries,"
+  },
+  {
+   "start": 649.14,
+   "end": 654.14,
+   "text": "that is, not knowing why they've got it, and you did the appropriate procedure for them,"
+  },
+  {
+   "start": 654.14,
+   "end": 659.14,
+   "text": "what would you expect the cure rate to be or the non-pain rate after that?"
+  },
+  {
+   "start": 659.14,
+   "end": 661.14,
+   "text": "Boy, that's a great question."
+  },
+  {
+   "start": 661.14,
+   "end": 666.14,
+   "text": "I think it all comes down to what the underlying problem is"
+  },
+  {
+   "start": 666.14,
+   "end": 673.14,
+   "text": "and what the symptoms that your surgeon is trying to treat with that particular procedure."
+  },
+  {
+   "start": 673.14,
+   "end": 677.14,
+   "text": "And so in order to fully answer your question, you'd have to read the book,"
+  },
+  {
+   "start": 677.14,
+   "end": 682.14,
+   "text": "and really do cover each problem and each symptom and lay it out."
+  },
+  {
+   "start": 682.14,
+   "end": 686.14,
+   "text": "In the case of herniated discs, which is one that you mentioned,"
+  },
+  {
+   "start": 686.14,
+   "end": 688.14,
+   "text": "that's one that we know a lot about."
+  },
+  {
+   "start": 688.14,
+   "end": 697.14,
+   "text": "And so it's an amazing statistic that if you're under 60,"
+  },
+  {
+   "start": 697.14,
+   "end": 701.14,
+   "text": "you have a 20% chance of having a herniated disc,"
+  },
+  {
+   "start": 701.14,
+   "end": 703.14,
+   "text": "and that's if you don't have any pain at all."
+  },
+  {
+   "start": 703.14,
+   "end": 705.14,
+   "text": "You don't even know about it."
+  },
+  {
+   "start": 705.14,
+   "end": 710.14,
+   "text": "That's what the MRI will show, that 60% of people,"
+  },
+  {
+   "start": 710.14,
+   "end": 714.14,
+   "text": "when they get an MRI, will have a herniated disc."
+  },
+  {
+   "start": 714.14,
+   "end": 717.14,
+   "text": "It's actually 20% of people who are under the age of 60,"
+  },
+  {
+   "start": 717.14,
+   "end": 720.14,
+   "text": "so one out of five people who have no back problem at all,"
+  },
+  {
+   "start": 720.14,
+   "end": 725.14,
+   "text": "are walking around with a herniated disc and they don't even know about it."
+  },
+  {
+   "start": 725.14,
+   "end": 728.14,
+   "text": "And so you have to wonder that if you have a back problem"
+  },
+  {
+   "start": 728.14,
+   "end": 730.14,
+   "text": "and you do walk into a doctor's office"
+  },
+  {
+   "start": 730.14,
+   "end": 733.14,
+   "text": "and your MI scan shows that you have a herniated disc,"
+  },
+  {
+   "start": 733.14,
+   "end": 735.14,
+   "text": "is it in fact the cause of your problem?"
+  },
+  {
+   "start": 735.14,
+   "end": 738.14,
+   "text": "And that's where it gets to be an important thing to determine"
+  },
+  {
+   "start": 738.14,
+   "end": 740.14,
+   "text": "what exactly is bothering you"
+  },
+  {
+   "start": 740.14,
+   "end": 743.14,
+   "text": "and whether or not you'll get better from the surgical procedure."
+  },
+  {
+   "start": 743.14,
+   "end": 749.14,
+   "text": "Now how do you find what I would call the best surgeon for your problem?"
+  },
+  {
+   "start": 749.14,
+   "end": 752.14,
+   "text": "In other words, the guy who does just a lot of them,"
+  },
+  {
+   "start": 752.14,
+   "end": 755.14,
+   "text": "is that the right one or do you go to an academic center?"
+  },
+  {
+   "start": 755.14,
+   "end": 758.14,
+   "text": "Do you go to someone who was at an academic center"
+  },
+  {
+   "start": 758.14,
+   "end": 762.14,
+   "text": "and now practices in a community hospital?"
+  },
+  {
+   "start": 762.14,
+   "end": 766.14,
+   "text": "Do you find someone who just specializes in one back situation?"
+  },
+  {
+   "start": 766.14,
+   "end": 768.14,
+   "text": "How do you find that person?"
+  },
+  {
+   "start": 768.14,
+   "end": 770.14,
+   "text": "Well, you've mentioned a lot of places."
+  },
+  {
+   "start": 770.14,
+   "end": 774.14,
+   "text": "Unfortunately not everybody has access to a lot of options,"
+  },
+  {
+   "start": 774.14,
+   "end": 781.14,
+   "text": "but I think that technically most back procedures are fairly straightforward."
+  },
+  {
+   "start": 781.14,
+   "end": 784.14,
+   "text": "So I think most surgeons who make it to the point"
+  },
+  {
+   "start": 784.14,
+   "end": 787.14,
+   "text": "where they're actually out there doing surgery do a great job"
+  },
+  {
+   "start": 787.14,
+   "end": 790.14,
+   "text": "and there's few technical errors to be worried about,"
+  },
+  {
+   "start": 790.14,
+   "end": 793.14,
+   "text": "but I think there's something more important than just the technical skills."
+  },
+  {
+   "start": 793.14,
+   "end": 798.14,
+   "text": "And that is that you need to have a good relationship with your surgeon."
+  },
+  {
+   "start": 798.14,
+   "end": 803.14,
+   "text": "A lot of people go into surgery thinking that their surgeon is going to do the surgery,"
+  },
+  {
+   "start": 803.14,
+   "end": 806.14,
+   "text": "wave a magic wand, they're going to wake up and their problem is over."
+  },
+  {
+   "start": 806.14,
+   "end": 809.14,
+   "text": "And unfortunately that's not the case all the time."
+  },
+  {
+   "start": 809.14,
+   "end": 815.14,
+   "text": "So I think it's important to find somebody who you can form a partnership with"
+  },
+  {
+   "start": 815.14,
+   "end": 818.14,
+   "text": "and develop a relationship so that if things don't work out"
+  },
+  {
+   "start": 818.14,
+   "end": 820.14,
+   "text": "necessarily the way you think they are,"
+  },
+  {
+   "start": 820.14,
+   "end": 824.14,
+   "text": "you can forge ahead and figure out a problem that works best for you."
+  },
+  {
+   "start": 824.14,
+   "end": 832.14,
+   "text": "And now when do you say let's try something before surgery"
+  },
+  {
+   "start": 832.14,
+   "end": 837.14,
+   "text": "or let's try acupuncture or let's do chiropractic manipulation?"
+  },
+  {
+   "start": 837.14,
+   "end": 842.14,
+   "text": "When are those type of things really the most appropriate option?"
+  },
+  {
+   "start": 842.14,
+   "end": 845.14,
+   "text": "I think they're appropriate almost all the time."
+  },
+  {
+   "start": 845.14,
+   "end": 850.14,
+   "text": "At the beginning of the book I do outline what I call spine emergencies and spine urgencies."
+  },
+  {
+   "start": 850.14,
+   "end": 853.14,
+   "text": "And in those circumstances, as you can imagine,"
+  },
+  {
+   "start": 853.14,
+   "end": 858.14,
+   "text": "treating with chiropractic treatments or acupuncture or physical therapy is really not appropriate."
+  },
+  {
+   "start": 858.14,
+   "end": 862.14,
+   "text": "It's appropriate to get the treatment that you need for that particular condition."
+  },
+  {
+   "start": 862.14,
+   "end": 866.14,
+   "text": "But if you read those couple of chapters and you don't have one of those problems,"
+  },
+  {
+   "start": 866.14,
+   "end": 870.14,
+   "text": "then I think that all of the options that you mentioned are excellent options."
+  },
+  {
+   "start": 870.14,
+   "end": 874.14,
+   "text": "And if you haven't tried one or all of them, they should be tried."
+  },
+  {
+   "start": 874.14,
+   "end": 878.14,
+   "text": "Thanks very much. We've been talking with Dr. Nathan Tindall,"
+  },
+  {
+   "start": 878.14,
+   "end": 887.14,
+   "text": "who's the author of I've Got Your Back, a wonderful book on back pain"
+  },
+  {
+   "start": 887.14,
+   "end": 889.14,
+   "text": "and when you should have surgery and when not."
+  },
+  {
+   "start": 889.14,
+   "end": 893.14,
+   "text": "We'll be right back after these messages on you, the Owner's Manual Radio Show."
+  }
+ ]
+}

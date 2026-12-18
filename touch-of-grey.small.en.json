@@ -1,0 +1,648 @@
+{
+ "name": "touch-of-grey",
+ "model": "small.en",
+ "audio_seconds": 551.3,
+ "processing_seconds": 117.2,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 9.42,
+   "text": "Ladies and gentlemen, welcome back. Hour number two underway of this weekend's two-hour"
+  },
+  {
+   "start": 9.42,
+   "end": 13.88,
+   "text": "installment of A Touch of Gray, the talk show for grownups. I'm Michael Harrison, anchoring"
+  },
+  {
+   "start": 13.88,
+   "end": 18.26,
+   "text": "this hour as well. And I'm glad that you have joined us. We'll do everything we can to continue"
+  },
+  {
+   "start": 18.26,
+   "end": 23.38,
+   "text": "making this a meaningful weekend listening experience for you. Let's kick off this hour"
+  },
+  {
+   "start": 23.38,
+   "end": 28.98,
+   "text": "with a conversation between Steve and Dr. Nathaniel Tindall. He's the author of I've"
+  },
+  {
+   "start": 28.98,
+   "end": 34.86,
+   "text": "Got Your Back, the truth about spine surgery straight from a surgeon published by New American"
+  },
+  {
+   "start": 34.86,
+   "end": 39.52,
+   "text": "Library. He's one of the country's foremost back surgeons and director of the New York"
+  },
+  {
+   "start": 39.52,
+   "end": 47.14,
+   "text": "Center for Spinal Disorders. You know, our society looks for quick solutions, and one"
+  },
+  {
+   "start": 47.14,
+   "end": 53.98,
+   "text": "of the quick solutions is surgery. But you believe that surgery is probably advised too"
+  },
+  {
+   "start": 53.98,
+   "end": 60.36,
+   "text": "often, isn't it? It's the reason why I wrote this book. I find that sometimes in my office"
+  },
+  {
+   "start": 60.36,
+   "end": 65.06,
+   "text": "I find that patients come to see me for a second opinion regarding surgery. And even"
+  },
+  {
+   "start": 65.06,
+   "end": 69.58,
+   "text": "though they've already decided to have surgery when I talk to them about how they came to"
+  },
+  {
+   "start": 69.58,
+   "end": 73.34,
+   "text": "the process and how quickly they came to it, you know, it seems that they spend more"
+  },
+  {
+   "start": 73.34,
+   "end": 76.94,
+   "text": "time trying to figure out which type of computer to buy than whether or not to have"
+  },
+  {
+   "start": 76.94,
+   "end": 82.38,
+   "text": "spine surgery. And of course, the ramifications of spinal surgery are much more profound."
+  },
+  {
+   "start": 83.06,
+   "end": 87.02,
+   "text": "I often spend a lot of time talking to my patients about whether or not spine surgery is"
+  },
+  {
+   "start": 87.02,
+   "end": 88.02,
+   "text": "worth having."
+  },
+  {
+   "start": 88.02,
+   "end": 93.34,
+   "text": "Well, you know, let's look at it at both surgery in general and specific spine surgery."
+  },
+  {
+   "start": 93.34,
+   "end": 99.78,
+   "text": "Surgery in general is not necessarily a walk in the park or a roll on the gurney. There"
+  },
+  {
+   "start": 99.78,
+   "end": 102.66,
+   "text": "are risks always inherent in surgery out there."
+  },
+  {
+   "start": 102.66,
+   "end": 106.18,
+   "text": "That's right. But, you know, people, when it comes to surgery, people are used to what"
+  },
+  {
+   "start": 106.18,
+   "end": 110.0,
+   "text": "I call the appendicitis model. And, you know, you go to the hospital, your stomach"
+  },
+  {
+   "start": 110.0,
+   "end": 114.88,
+   "text": "isn't feeling well, and the doctor sees you, they diagnose you with an appendicitis,"
+  },
+  {
+   "start": 114.88,
+   "end": 117.56,
+   "text": "your appendix is ready to burst, they take you to the operating room, they take the"
+  },
+  {
+   "start": 117.56,
+   "end": 121.84,
+   "text": "appendix out, and you walk out of the hospital 24, 48 hours later feeling better,"
+  },
+  {
+   "start": 121.84,
+   "end": 126.08,
+   "text": "and you never look back. And unfortunately, that model does not hold for a lot of"
+  },
+  {
+   "start": 126.08,
+   "end": 129.84,
+   "text": "different types of surgery. And I would tell you that spine surgery is really"
+  },
+  {
+   "start": 129.84,
+   "end": 133.8,
+   "text": "one of those areas where a lot of times it doesn't work out as well as people"
+  },
+  {
+   "start": 133.8,
+   "end": 135.16,
+   "text": "thought it might."
+  },
+  {
+   "start": 135.16,
+   "end": 138.52,
+   "text": "I should also add that there's a time and a place for spine surgery. Spine"
+  },
+  {
+   "start": 138.52,
+   "end": 141.84,
+   "text": "surgery works very well for certain problems, but that there are other areas"
+  },
+  {
+   "start": 141.84,
+   "end": 145.0,
+   "text": "where spine surgery isn't as satisfying."
+  },
+  {
+   "start": 145.0,
+   "end": 149.8,
+   "text": "Spinal fusion is probably the most common back surgery now, isn't it?"
+  },
+  {
+   "start": 149.8,
+   "end": 155.48,
+   "text": "It is in 2004, and that's the latest year that we have hard statistics for."
+  },
+  {
+   "start": 155.48,
+   "end": 161.24,
+   "text": "There were over 300,000 spinal fusions done in the United States alone."
+  },
+  {
+   "start": 161.24,
+   "end": 166.44,
+   "text": "Is this something that is part of the business of medicine? Is this something"
+  },
+  {
+   "start": 166.44,
+   "end": 171.24,
+   "text": "that the insurance companies prefer, or why so many?"
+  },
+  {
+   "start": 171.24,
+   "end": 174.56,
+   "text": "Well, I don't think insurance companies prefer spinal fusion. Spinal fusion is a"
+  },
+  {
+   "start": 174.56,
+   "end": 179.88,
+   "text": "rather costly procedure, and I should also tell you that there's also a very"
+  },
+  {
+   "start": 179.88,
+   "end": 184.52,
+   "text": "good time and place for spinal fusion. If a child has scoliosis and we need to"
+  },
+  {
+   "start": 184.52,
+   "end": 188.32,
+   "text": "correct that curvature at the back, and that's what scoliosis is, then spinal"
+  },
+  {
+   "start": 188.32,
+   "end": 191.68,
+   "text": "fusion is the treatment of choice. Not doing spinal fusion would actually be a"
+  },
+  {
+   "start": 191.68,
+   "end": 195.36,
+   "text": "bad idea for the children. Again, if you're riding your motorcycle and going"
+  },
+  {
+   "start": 195.36,
+   "end": 199.0,
+   "text": "100 miles an hour and you happen to hit a pothole, and we live in New York,"
+  },
+  {
+   "start": 199.0,
+   "end": 202.72,
+   "text": "so we have a lot of potholes, and you get thrown off your bike and break your back,"
+  },
+  {
+   "start": 202.72,
+   "end": 206.16,
+   "text": "and it's unstable, the bones aren't connected anymore. Spinal fusions, what"
+  },
+  {
+   "start": 206.16,
+   "end": 210.72,
+   "text": "you're going to want to have done, but if you just have back pain and there's"
+  },
+  {
+   "start": 210.72,
+   "end": 215.48,
+   "text": "no identifiable cause for that problem, then thinking that spinal fusion is"
+  },
+  {
+   "start": 215.48,
+   "end": 219.4,
+   "text": "going to cure your back pain is a dicey bet at best."
+  },
+  {
+   "start": 219.4,
+   "end": 225.08,
+   "text": "So for those people, there are alternative therapies that may be less"
+  },
+  {
+   "start": 225.08,
+   "end": 230.44,
+   "text": "invasive, certainly less costly, and might be just as effective, right? There are,"
+  },
+  {
+   "start": 230.44,
+   "end": 234.32,
+   "text": "you know, as a spinal surgeon, patients come to me with all different types of"
+  },
+  {
+   "start": 234.32,
+   "end": 238.12,
+   "text": "back problems, and some of them are quite serious. The one thing that amazes me"
+  },
+  {
+   "start": 238.12,
+   "end": 244.52,
+   "text": "though is how many of them have not tried or been educated about some of"
+  },
+  {
+   "start": 244.52,
+   "end": 248.52,
+   "text": "the more conservative and alternative treatments that you're referring to, and"
+  },
+  {
+   "start": 248.52,
+   "end": 251.88,
+   "text": "so they never even had an option to try them because they just don't know."
+  },
+  {
+   "start": 252.36,
+   "end": 255.88,
+   "text": "Well, let's talk about some of them. What are some of the things that people can do,"
+  },
+  {
+   "start": 255.88,
+   "end": 259.72,
+   "text": "all of us, for better back health?"
+  },
+  {
+   "start": 259.72,
+   "end": 263.16,
+   "text": "Well, I think that there's some basic lifestyle changes, and I spend a lot of"
+  },
+  {
+   "start": 263.16,
+   "end": 266.4,
+   "text": "time with my patients, and it's amazing how some simple little things can make a"
+  },
+  {
+   "start": 266.4,
+   "end": 271.28,
+   "text": "big difference. For example, stress, you know, back pain isn't just about your"
+  },
+  {
+   "start": 271.28,
+   "end": 277.16,
+   "text": "back, it's also about your head, and stress and pain don't mix well. You know,"
+  },
+  {
+   "start": 277.16,
+   "end": 281.24,
+   "text": "I'm often asked whether stress can cause back problems, and I would tell"
+  },
+  {
+   "start": 281.24,
+   "end": 286.08,
+   "text": "you that the answer is we don't know, but we do know that stress can make any kind"
+  },
+  {
+   "start": 286.08,
+   "end": 290.72,
+   "text": "of pain worse. So working on stress, reducing stress, is an important part of"
+  },
+  {
+   "start": 290.72,
+   "end": 296.56,
+   "text": "anybody's lifestyle change. Weight loss is another one, and smoking is another"
+  },
+  {
+   "start": 296.56,
+   "end": 298.08,
+   "text": "one that most people don't think about."
+  },
+  {
+   "start": 298.08,
+   "end": 301.08,
+   "text": "Really, and that can affect your back?"
+  },
+  {
+   "start": 301.08,
+   "end": 304.12,
+   "text": "Yeah, I'm sure you can think of a hundred different reasons to stop smoking."
+  },
+  {
+   "start": 304.12,
+   "end": 304.92,
+   "text": "Absolutely."
+  },
+  {
+   "start": 304.92,
+   "end": 310.24,
+   "text": "And there's one more. Smoke and the contents of smoke actually attack and"
+  },
+  {
+   "start": 310.24,
+   "end": 315.08,
+   "text": "degrade the disc, and specifically the lumbar disc, and can lead to premature"
+  },
+  {
+   "start": 315.08,
+   "end": 320.2,
+   "text": "degeneration and associated back pain. So smokers have a higher incidence of"
+  },
+  {
+   "start": 320.2,
+   "end": 324.0,
+   "text": "disc problems and back pain associated with those disc problems."
+  },
+  {
+   "start": 324.0,
+   "end": 330.0,
+   "text": "I know a lot of people who get up in the morning with lower back pain, is that"
+  },
+  {
+   "start": 330.0,
+   "end": 334.84,
+   "text": "most likely, and it goes away, but is that something that relates to their"
+  },
+  {
+   "start": 334.84,
+   "end": 339.08,
+   "text": "mattress, and if so, how do you know when you should get a new mattress, and"
+  },
+  {
+   "start": 339.08,
+   "end": 340.08,
+   "text": "what kind?"
+  },
+  {
+   "start": 340.08,
+   "end": 346.92,
+   "text": "Well, you know, you've raised two issues. One, sleep, and two, mattresses. Let me"
+  },
+  {
+   "start": 346.92,
+   "end": 351.16,
+   "text": "start with mattresses first. I often find patients who go out and spend several"
+  },
+  {
+   "start": 351.16,
+   "end": 355.56,
+   "text": "thousand dollars for a very expensive mattress that they see an advertisement"
+  },
+  {
+   "start": 355.56,
+   "end": 361.04,
+   "text": "for, and oftentimes they're quite disappointed when they finally get to use"
+  },
+  {
+   "start": 361.04,
+   "end": 364.92,
+   "text": "the mattress. So you know, I recommend that just because a mattress is a lot of"
+  },
+  {
+   "start": 364.92,
+   "end": 368.08,
+   "text": "money, or because they do a lot of advertising, doesn't necessarily mean"
+  },
+  {
+   "start": 368.44,
+   "end": 372.8,
+   "text": "it's best for you. I think a good thing to do is to go to the mattress store in"
+  },
+  {
+   "start": 372.8,
+   "end": 376.48,
+   "text": "the early evening when you're tired, and try out the mattress, lie on it for a"
+  },
+  {
+   "start": 376.48,
+   "end": 380.56,
+   "text": "few minutes, close your eyes, see how it feels. I also recommend that a supportive"
+  },
+  {
+   "start": 380.56,
+   "end": 385.4,
+   "text": "mattress, but not necessarily a firm mattress, is usually better. But you know,"
+  },
+  {
+   "start": 385.4,
+   "end": 390.12,
+   "text": "no one mattress fits everybody, and one mattress that's good for you wouldn't"
+  },
+  {
+   "start": 390.12,
+   "end": 394.8,
+   "text": "be good for somebody else. The other issue that you touched upon was sleep."
+  },
+  {
+   "start": 394.8,
+   "end": 399.32,
+   "text": "We know that a bad night's sleep can make for a rough day, even under the best"
+  },
+  {
+   "start": 399.32,
+   "end": 404.8,
+   "text": "of circumstances. And when your back hurts, sleep deprivation or not having a good"
+  },
+  {
+   "start": 404.8,
+   "end": 410.16,
+   "text": "night's sleep can only make it worse. So getting a better night's sleep is hard,"
+  },
+  {
+   "start": 410.16,
+   "end": 413.0,
+   "text": "but it's certainly worth the effort, and there are a lot of things that people"
+  },
+  {
+   "start": 413.0,
+   "end": 414.4,
+   "text": "can do to do that."
+  },
+  {
+   "start": 414.4,
+   "end": 418.6,
+   "text": "One of the things that surprised me in your book was that you suggested that"
+  },
+  {
+   "start": 418.6,
+   "end": 423.8,
+   "text": "people use chiropractors, and that's something that's always made me"
+  },
+  {
+   "start": 423.8,
+   "end": 428.68,
+   "text": "concerned and fearful, but you think there's a time and place for them as well?"
+  },
+  {
+   "start": 428.68,
+   "end": 433.24,
+   "text": "I do. You know, I'm one orthopedic surgeon that thinks chiropractors are great,"
+  },
+  {
+   "start": 433.24,
+   "end": 438.32,
+   "text": "and I'm not alone. 10% of the United States population visits a chiropractor"
+  },
+  {
+   "start": 438.32,
+   "end": 442.0,
+   "text": "every year, so something must be working. Recently, there's been some very"
+  },
+  {
+   "start": 442.0,
+   "end": 446.96,
+   "text": "good medical evidence that shows that chiropractors do help. They work"
+  },
+  {
+   "start": 446.96,
+   "end": 452.12,
+   "text": "specifically for more acute episodes of back pain, and they're just effective"
+  },
+  {
+   "start": 452.12,
+   "end": 455.48,
+   "text": "as almost any other treatment, and certainly a lot better than doing nothing"
+  },
+  {
+   "start": 455.48,
+   "end": 456.48,
+   "text": "at all."
+  },
+  {
+   "start": 456.48,
+   "end": 462.28,
+   "text": "Interesting. One other thing, though, that surprised me, and I was glad to read,"
+  },
+  {
+   "start": 462.28,
+   "end": 466.92,
+   "text": "because now I'll learn from it, has to do with people who have back problems."
+  },
+  {
+   "start": 466.92,
+   "end": 471.96,
+   "text": "You may see them wearing these braces or corsets or other kinds of supports,"
+  },
+  {
+   "start": 471.96,
+   "end": 474.72,
+   "text": "and you think they're not getting any support."
+  },
+  {
+   "start": 474.72,
+   "end": 477.52,
+   "text": "They're not, and again, I'm not alone in that. There's been some very rigorous"
+  },
+  {
+   "start": 477.52,
+   "end": 482.68,
+   "text": "medical studies that have come out in the last year or two that show that"
+  },
+  {
+   "start": 482.68,
+   "end": 487.64,
+   "text": "braces actually don't work. In fact, they can be quite dangerous in our"
+  },
+  {
+   "start": 487.64,
+   "end": 492.44,
+   "text": "population. As we get older, we're dealing with issues like osteoporosis,"
+  },
+  {
+   "start": 492.44,
+   "end": 496.04,
+   "text": "and as the disc degenerates, disc degeneration, which is where the disc"
+  },
+  {
+   "start": 496.04,
+   "end": 500.68,
+   "text": "gets narrowed and loses its water, and basically what a brace does is it"
+  },
+  {
+   "start": 500.68,
+   "end": 503.96,
+   "text": "supports your spine, and although it might feel better when you put that"
+  },
+  {
+   "start": 503.96,
+   "end": 508.16,
+   "text": "brace on, what you're really doing is you're shielding your back from stress,"
+  },
+  {
+   "start": 508.16,
+   "end": 511.84,
+   "text": "and although at the beginning of this discussion, it sounds like that's what"
+  },
+  {
+   "start": 511.84,
+   "end": 515.4,
+   "text": "you want to do, but it really turns out that's not what you want to do."
+  },
+  {
+   "start": 515.4,
+   "end": 518.56,
+   "text": "You want your bones and your discs to see stress. We know that the more"
+  },
+  {
+   "start": 518.56,
+   "end": 522.92,
+   "text": "exercise, the more movement, the more people get out there and get going,"
+  },
+  {
+   "start": 522.92,
+   "end": 527.88,
+   "text": "the better people do. So reducing activity, like putting on a brace"
+  },
+  {
+   "start": 527.88,
+   "end": 531.4,
+   "text": "or sitting in a chair for the whole day, is about the worst thing you can"
+  },
+  {
+   "start": 531.4,
+   "end": 535.6,
+   "text": "do, and braces actually cause more damage in the end than they do for the"
+  },
+  {
+   "start": 535.6,
+   "end": 537.64,
+   "text": "small benefit you get at the beginning."
+  },
+  {
+   "start": 537.64,
+   "end": 542.52,
+   "text": "That's Dr. Nathaniel Tyndell, and he's in conversation there with our own"
+  },
+  {
+   "start": 542.52,
+   "end": 546.6,
+   "text": "Steve Wiseman. He's the author of I've Got Your Back, the truth about spine"
+  },
+  {
+   "start": 546.6,
+   "end": 552.72,
+   "text": "surgery straight from a surgeon, published by New American Library."
+  }
+ ]
+}

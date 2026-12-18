@@ -2,7 +2,7 @@
  "name": "dresser",
  "model": "small.en",
  "audio_seconds": 1043.4,
- "processing_seconds": 363.1,
+ "processing_seconds": 342.5,
  "segments": [
   {
    "start": 0.37,

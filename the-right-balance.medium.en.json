@@ -2,7 +2,7 @@
  "name": "the-right-balance",
  "model": "medium.en",
  "audio_seconds": 1137.8,
- "processing_seconds": 543.9,
+ "processing_seconds": 404.2,
  "segments": [
   {
    "start": 0.46,

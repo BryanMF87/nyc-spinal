@@ -2,7 +2,7 @@
  "name": "drexel-video",
  "model": "medium.en",
  "audio_seconds": 155.0,
- "processing_seconds": 119.1,
+ "processing_seconds": 110.3,
  "segments": [
   {
    "start": 0.0,
