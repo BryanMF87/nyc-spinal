@@ -1,0 +1,54 @@
+{
+  "_comment": "Flash animations to convert to MP4 (.github/workflows/convert-animations.yml). Sources are read from the original Storyblok space (read-only), since this space cannot store SWF files. Background = the accordion panel colour they sit on (Tailwind sky-100).",
+  "ruffle": "0.8.0",
+  "background": "#e0f2fe",
+  "seconds": 9,
+  "scale": 2,
+  "items": [
+    {
+      "name": "anim-acute-back-pain",
+      "url": "https://a.storyblok.com/f/286588373298994/x/5734f46340/anim-acute-back-pain.swf",
+      "caption": "Line drawing of Acute Back Pain"
+    },
+    {
+      "name": "anim-lumbar-herniated-disc",
+      "url": "https://a.storyblok.com/f/286588373298994/x/98b7f902b3/anim-lumbar-herniated-disc.swf",
+      "caption": "Line Drawing Animated Video of Lumbar Herniated Disk"
+    },
+    {
+      "name": "anim-herniated-disc",
+      "url": "https://a.storyblok.com/f/286588373298994/x/d785fa8d33/anim-herniated-disc.swf",
+      "caption": "Line Drawing Animated Video of Cervical Herniated Disc"
+    },
+    {
+      "name": "anim-spinal-stenosis",
+      "url": "https://a.storyblok.com/f/286588373298994/x/12fe8a1c13/anim-spinal-stenosis.swf",
+      "caption": "Line Drawing Animated Video of Spinal Stenosis"
+    },
+    {
+      "name": "anim-degenerative-disc-disorder",
+      "url": "https://a.storyblok.com/f/286588373298994/x/cae099e8e5/anim-degenerative-disc-disorder.swf",
+      "caption": "Line Drawing Animated Video of Degenerative Disc Disease"
+    },
+    {
+      "name": "anim-spondylolisthesis",
+      "url": "https://a.storyblok.com/f/286588373298994/x/24c39d0ef5/anim-spondylolisthesis.swf",
+      "caption": "Line Drawing Animated Video of Spondylolisthesis"
+    },
+    {
+      "name": "anim-scoliosis",
+      "url": "https://a.storyblok.com/f/286588373298994/x/143082cfcd/anim-scoliosis.swf",
+      "caption": "Line Drawing Animated Video of Scoliosis"
+    },
+    {
+      "name": "anim-spondylolysis",
+      "url": "https://a.storyblok.com/f/286588373298994/x/dca74cb077/anim-spondylolysis.swf",
+      "caption": "Line Drawing Animated Video of Spondylolysis"
+    },
+    {
+      "name": "anim-kyphosis",
+      "url": "https://a.storyblok.com/f/286588373298994/x/5c3a32f8e9/anim-kyphosis.swf",
+      "caption": "Line Drawing Animated Video of Kyphosis"
+    }
+  ]
+}
