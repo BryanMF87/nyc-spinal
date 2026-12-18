@@ -55,7 +55,8 @@ else echo "FAIL  404 page content"; fails=$((fails+1)); fi
 asset=$(grep -o '/_next/static/[^"]*\.js' out/index.html | head -1)
 header "HSTS"                     Strict-Transport-Security "max-age=31536000" "$BASE/"
 header "nosniff"                  X-Content-Type-Options    "nosniff"          "$BASE/"
-header "frame-ancestors"          Content-Security-Policy   "frame-ancestors"  "$BASE/"
+header "frame-ancestors"          Content-Security-Policy   "frame-ancestors 'self' https://app.storyblok.com"  "$BASE/"
+header "CSP (full policy)"        "Content-Security-Policy(-Report-Only)?" "default-src 'self'"  "$BASE/"
 header "HTML is rechecked"        Cache-Control             "no-cache"         "$BASE/about/"
 header "hashed assets cached 1y"  Cache-Control             "immutable"        "$BASE$asset"
 

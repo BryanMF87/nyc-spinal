@@ -7,6 +7,8 @@
 //
 // Each page is scanned as loaded, then every control with aria-expanded="false"
 // (accordions, menus) is opened one at a time and the panel it reveals is scanned.
+// Also enforces the site's Content Security Policy (security-headers.mjs) in its own
+// server and fails on any violation.
 // Exit code 1 if any WCAG A/AA violation is found, or any of the best-practice
 // rules in ENFORCED. Other best-practice findings and KNOWN issues are printed
 // as warnings only.
@@ -15,6 +17,7 @@ import http from "node:http";
 import path from "node:path";
 import { createRequire } from "node:module";
 import puppeteer from "puppeteer-core";
+import { STATIC_POLICY_FOR_CI } from "../security-headers.mjs";
 
 const require = createRequire(import.meta.url);
 const AXE = fs.readFileSync(require.resolve("axe-core/axe.min.js"), "utf8");
@@ -66,10 +69,12 @@ if (!base) {
       return res.end();
     }
     if (fs.existsSync(file) && fs.statSync(file).isFile()) {
-      res.writeHead(200, { "Content-Type": types[path.extname(file)] || "application/octet-stream" });
+      // HTML is served with the site's Content Security Policy, enforced, so anything the
+      // policy would block both breaks visibly and is reported (see CSP below).
+      res.writeHead(200, { "Content-Type": types[path.extname(file)] || "application/octet-stream", ...(path.extname(file) === ".html" && { "Content-Security-Policy": STATIC_POLICY_FOR_CI }) });
       return fs.createReadStream(file).pipe(res);
     }
-    res.writeHead(404, { "Content-Type": types[".html"] });
+    res.writeHead(404, { "Content-Type": types[".html"], "Content-Security-Policy": STATIC_POLICY_FOR_CI });
     fs.createReadStream(path.join(OUT, "404.html")).pipe(res);
   });
   await new Promise((r) => server.listen(0, "127.0.0.1", r));
@@ -133,6 +138,13 @@ async function scanPage(p, viewportName) {
   await page.setViewport(VIEWPORTS[viewportName]);
   // Reduced motion: no parallax mid-scan.
   await page.emulateMediaFeatures([{ name: "prefers-reduced-motion", value: "reduce" }]);
+  // Collect Content Security Policy violations (only meaningful with our own server,
+  // which sends the policy; a live site sends its own, report-only during rollout).
+  await page.evaluateOnNewDocument(() => {
+    window.__csp = [];
+    document.addEventListener("securitypolicyviolation", (e) =>
+      window.__csp.push(`${e.effectiveDirective} blocked ${e.blockedURI || "(inline)"}${e.sourceFile ? " in " + e.sourceFile.split("/").pop() : ""}`));
+  });
   await page.goto(base + p, { waitUntil: "networkidle2", timeout: 60000 });
   await page.evaluate(AXE);
   const found = await axeOn(page, null);
@@ -152,6 +164,9 @@ async function scanPage(p, viewportName) {
     await new Promise((r) => setTimeout(r, 150));
     if (controlled) found.push(...(await axeOn(page, `[id="${controlled}"]`)));
   }
+  const csp = [...new Set(await page.evaluate(() => window.__csp || []))];
+  if (csp.length) found.push({ id: "csp-violation", impact: "serious", help: "Content Security Policy violation (security-headers.mjs)",
+    tags: ["wcag2a"], nodes: csp.map((c) => ({ target: p, html: c })) }); // tagged so it counts as a failure
   await page.close();
   return found;
 }
@@ -201,6 +216,6 @@ const print = (title, map) => {
   }
 };
 print("WARNINGS (best practice or known issues; not failing):", warnings);
-print("FAILURES (WCAG 2.1 A/AA, and heading outline):", failures);
+print("FAILURES (WCAG 2.1 A/AA, heading outline, Content Security Policy):", failures);
 console.log(`\n${done} page views scanned. ${failures.size} failing rule(s), ${warnings.size} warning rule(s).`);
 process.exit(failures.size ? 1 : 0);

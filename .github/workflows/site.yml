@@ -34,8 +34,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Check .htaccess matches docs/REDIRECT_MAP.md
-        run: npm run htaccess && git diff --exit-code public/.htaccess
+      - name: Check .htaccess and vercel.json match their sources (REDIRECT_MAP.md, security-headers.mjs)
+        run: npm run htaccess && git diff --exit-code public/.htaccess vercel.json
       - name: Build static export
         run: npm run build:export
       - name: Smoke test

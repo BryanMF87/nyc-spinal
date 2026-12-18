@@ -1,8 +1,10 @@
-// Regenerates public/.htaccess from docs/REDIRECT_MAP.md.
+// Regenerates public/.htaccess (from docs/REDIRECT_MAP.md and security-headers.mjs)
+// and the security headers in vercel.json (from security-headers.mjs).
 // Rows marked "slug match" become live 301s; rows marked "manual" stay
 // commented out until the content owner confirms them (change the row's
 // Match column to "confirmed" and re-run: npm run htaccess).
 import fs from "node:fs";
+import { securityHeaders, STATIC_POLICY, ENFORCE } from "../security-headers.mjs";
 
 const rows = fs
   .readFileSync("docs/REDIRECT_MAP.md", "utf8")
@@ -52,13 +54,10 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI}/ [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
-# Security headers. A full Content-Security-Policy is a separate TODO item;
-# frame-ancestors alone stops other sites framing this one (Storyblok allowed).
+# Security headers, generated from security-headers.mjs (edit there, then
+# "npm run htaccess"). CSP is ${ENFORCE ? "enforced" : "report-only (rollout phase 1); frame-ancestors stays enforced"}.
 Header always set Strict-Transport-Security "max-age=31536000"
-Header always set X-Content-Type-Options "nosniff"
-Header always set Referrer-Policy "strict-origin-when-cross-origin"
-Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-Header always set Content-Security-Policy "frame-ancestors 'self' https://app.storyblok.com"
+${securityHeaders(STATIC_POLICY).map(([k, v]) => `Header always set ${k} "${v}"`).join("\n")}
 
 # Caching: hashed Next.js assets never change; pages are rechecked every visit.
 <FilesMatch "\\.(html|txt|xml|json)$">
@@ -77,4 +76,20 @@ AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application
 </IfModule>
 `;
 fs.writeFileSync("public/.htaccess", out);
-console.log(`public/.htaccess: ${live.length} live redirects, ${pending.length} commented out`);
+
+// vercel.json: the same headers for the Vercel stand-in (static export, main).
+// Limited to its host so preview deployments don't get a second CSP: two policies
+// combine, and the static one would block the Visual Editor's bridge there.
+// (next.config.mjs headers() don't apply to a static export.)
+const vercel = {
+  framework: "nextjs",
+  headers: [
+    {
+      source: "/(.*)",
+      has: [{ type: "host", value: "nyc-spinal.vercel.app" }],
+      headers: securityHeaders(STATIC_POLICY).map(([key, value]) => ({ key, value })),
+    },
+  ],
+};
+fs.writeFileSync("vercel.json", JSON.stringify(vercel, null, 2) + "\n");
+console.log(`public/.htaccess: ${live.length} live redirects, ${pending.length} commented out; vercel.json headers written; CSP ${ENFORCE ? "enforced" : "report-only"}`);

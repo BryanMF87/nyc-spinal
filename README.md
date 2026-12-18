@@ -35,7 +35,7 @@ Key files:
 | `npm run build:export` | Static export to `out/` (what Vercel runs for `main`, and what goes to GoDaddy) |
 | `npm run test:export` | Smoke-test `out/`: every published page exported, sitemap, robots, `.htaccess`, no tokens |
 | `npm run test:a11y` | Accessibility scan of `out/` (axe-core, WCAG 2.1 A/AA, every page at desktop and phone widths, every accordion and menu opened). Add `-- --base <url>` to scan a live site. See [docs/ACCESSIBILITY_AUDIT.md](docs/ACCESSIBILITY_AUDIT.md). |
-| `npm run htaccess` | Regenerate `public/.htaccess` from `docs/REDIRECT_MAP.md` |
+| `npm run htaccess` | Regenerate `public/.htaccess` (from `docs/REDIRECT_MAP.md` and `security-headers.mjs`) and the security headers in `vercel.json` |
 
 ## Local development
 
@@ -100,6 +100,14 @@ On every push to `main` or `preview`, and on pull requests, CI:
 6. uploads the export as the `site` artifact
 
 It needs the repository secret `STORYBLOK_PUBLIC_TOKEN`. A `deploy-godaddy` job is ready, but skips itself until GoDaddy secrets exist.
+
+### Security headers and Content Security Policy
+`security-headers.mjs` is the single source:
+- **GoDaddy:** `npm run htaccess` writes the headers into `public/.htaccess`.
+- **Stand-in:** the same command writes `vercel.json`, limited to `nyc-spinal.vercel.app`.
+- **Preview (server mode):** `next.config.mjs` adds a slightly wider policy that allows the Storyblok editor bridge and Vercel's toolbar.
+
+During rollout the full policy is **report-only** (`ENFORCE = false`): browsers log what they would block, and nothing breaks. CI enforces it on every page and fails on any violation, so if new content needs another origin (a new embed, an asset host), add that origin to `security-headers.mjs`, then run `npm run htaccess`. See docs/CSP.md.
 
 ### Rollback
 In Vercel → Deployments, open the last good deployment → **Instant Rollback**. Then revert the bad commit on the branch.
