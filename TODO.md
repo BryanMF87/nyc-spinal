@@ -18,24 +18,21 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 - [x] **Storyblok live-editing script in published builds.** Resolved (2026-12-16): `@storyblok/js` only loads the bridge script when the URL contains `_storyblok_tk`, which is inside the Visual Editor only. Visitors never download it, and on the static `main` build the editor can't get drafts either.
 
 - [x] **Search and social crawlers see an empty page.** Done (2026-12-16): every page is pre-rendered HTML, with titles, descriptions, canonical URLs and Open Graph tags from the `seo` blok.
-- [ ] **Move the heavy media out of git and out of `/public`.** About 157 MB is in `public/files` (MP3s from 17 to 36 MB each, MP4s, a 16 MB fee-schedule ZIP) and 42 MB in `public/images`. Upload these to Storyblok Assets, which has a CDN and an image service for resizing and WebP. Remove duplicates such as `AAOS.jpg`/`AAOS.webp` and `logo-headerOLD.png`.
+- [x] **Heavy media out of git (2026-12-17/18).** `public/` went from 198 MB to 2.8 MB; all assets now live in this Storyblok space (copied from the original space, which had held every file). **One exception:** `feeschedule.zip` (a 1.17 GB machine-readable JSON fee schedule) is still linked from the original space, because Storyblok only accepts .zip once a space is verified. Retry after verification (ask Storyblok support to verify space 296154492299094).
 - [x] **Flash animations replaced (2026-12-18).** The 9 SWFs (Ruffle from jsDelivr, unpinned) became click-to-play MP4s (1.9 MB in total) in `media_block`, converted on GitHub Actions by `.github/workflows/convert-animations.yml` (Ruffle 0.8.0, pinned, offline). Ruffle is gone from the site; `ruffle_player` is in the depreciated folder.
 - [x] **XSS risk in `TableSection`.** Fixed (2026-12-16): body cells are rendered as plain text (React escapes them) instead of `dangerouslySetInnerHTML`, and a row without cells no longer crashes the blok. No cell in Storyblok used HTML (134 cells, all plain text). A hostile `<img onerror>` cell now renders as text; the old code injected it as HTML.
 - [ ] **Add security headers.** Partly done (Phase 5): `public/.htaccess` sets HSTS, X-Content-Type-Options, Referrer-Policy, Permissions-Policy and `frame-ancestors` (self + `app.storyblok.com`) for GoDaddy, tested in CI against Apache. Still to do:
   - a full Content-Security-Policy, which needs an inventory of what the site loads (Iconify, Storyblok assets, the bridge script in the editor)
   - the same headers for the Vercel deployments, in `vercel.json` or `next.config.mjs` `headers()` (server mode only; static export ignores it)
-- [ ] **Accessibility (WCAG 2.1 AA).** Audit done, Phase A code fixes and Phase A2 heading outline shipped (2026-12-16): 0 WCAG A/AA failures and a valid heading outline on all 86 pages. CI fails on any new one, and a nightly run re-checks the published content. Still open, see docs/ACCESSIBILITY_AUDIT.md:
-  - Phase B: keyboard walkthrough, 200% zoom and reflow, NVDA spot-check, text over hero images
-  - Phase C (content): transcripts for 4 MP3 interviews and captions for 1 video (an AI transcription opportunity), replacing the 9 Flash animations, retitling the About page's second map
+- [x] **Accessibility (WCAG 2.1 AA).** All audit phases done (2026-12-16/18): Phase A/A2 code fixes, Phase B manual checks (reflow fix, map focus ring, card contrast), Phase C content (transcripts for all interviews, captions for the video, Flash replaced by MP4). 0 WCAG A/AA failures and no scan exceptions; CI and the nightly run enforce it. Only the accessibility statement remains, and it waits for the client's law team (see below).
 - [ ] **Decide on analytics with HIPAA in mind.** If GA, Meta Pixel or similar is added, HHS guidance on tracking technologies on health sites applies, especially on appointment and condition pages. Choose a privacy-safe tool before adding any tracking.
 - [ ] **Add error monitoring** (for example Sentry) and uptime checks, so a failed Storyblok fetch or a render crash in production gets noticed.
 
 ## P2: Code health and maintainability
 
-- [ ] **Home page SEO block is Dr. Shah's.** Fixed: the title (a draft dated 2026-12-18 awaits publishing: "New York Center for Spinal Disorders - Spine Surgeons in NYC"). Still to do:
-  - the description, the Open Graph and Twitter titles and descriptions, the author and the keywords all describe Dr. Shah, so shared links preview as his page
-  - **`canonical_url` is `https://www.nycspinaldisorders.com`**, which overrides the correct automatic canonical with the wrong domain. Clearing the field fixes it.
-  - the Spanish (`__i18n__es`) copies of these fields have the same problem.
+- [x] **Spanish content unpublished (2026-12-18).** Independent language publishing is on in Storyblok; all 86 published stories have English published and Spanish unpublished (checked story by story). Unpublishing a language leaves English published, which was tested on a throwaway story. The site requests English only.
+
+- [x] **Home page SEO (2026-12-18).** Title, description, social titles and descriptions, author and keywords now describe the practice (they were copied from Dr. Shah's page). The wrong-domain `canonical_url` is cleared on Home and About, and no other story sets one. Spanish copies of the old values remain, but Spanish is unpublished everywhere (see below).
 - [x] **Footer "Sitemap" link** pointed to `nyspinaldisorders.com/api/sitemap.xml` (404); now `/sitemap.xml` (published 2026-12-18).
 - [ ] **Accessibility statement:** do not change without the client's law team. See docs/handoff/ACCESSIBILITY_STATEMENT_REVIEW.md and the handoff checklist in docs/NEXTJS_MIGRATION_PLAN.md.
 
