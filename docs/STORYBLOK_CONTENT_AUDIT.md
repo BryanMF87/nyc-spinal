@@ -1,58 +1,309 @@
-# Storyblok content model audit and clean-up plan
+# Storyblok content model: audit and target model
 
-**Status:** paused (tabled 2026-12-18). Item 2's deletions are done; Items 1 and 3 are planned.
+**Status:** Phase 0 (planning). Target model drafted 2026-12-19; Bryan's first review folded in the same day. Bryan's second review folded in the same day; no questions are open. Nothing in Storyblok or the code has changed for Phases 1–6 yet.
 
-## Decisions (2026-12-18)
-- **Item 1, replacing Section (`section_wrapper`):** reuse existing blocks wherever possible.
-  - **Promote five existing blocks to sections:** `layout_2_columns` ("Two columns"), `logo_list` ("Logo strip"), `feature_banner` ("Feature banner"), `cta_banner` ("CTA banner"), `featured_card` ("Featured card"). Each gets Section's style fields and renders through a shared `SectionShell`.
-  - **Add one new block, `card_grid`**, built from existing parts: headings, items, layout (grid or stack) and footer. It replaces the heading + card grid, stacked text card and accordion-list patterns.
-  - **Prefer purpose-built sections** over free-form layout for editors. Follow atomic design: neither mega-blocks nor single-use blocks.
-  - **Step-by-step execution:**
-    1. Code with no visible change (identical HTML checked).
-    2. Storyblok setup by script, with a dry run.
-    3. Content migrated as drafts, with a screenshot comparison of all 19 pages at desktop and phone width, reviewed by Bryan before publishing.
-    4. Retire Section after confirmation.
-- **Item 2, unused components:** done 2026-12-18.
-  - **Deleted from the space:** `accordian_list`, `highlight`, `schedule_consultation`, `list`, `info_card`, `banner`, `life_impact`.
-  - **Removed from the code:** `Section`, `Section1Col`, `Section2ColAsym`, `InfoCard`, `Banner`, `ServicesGrid` (and the `services_grid.services` relation).
-  - **Kept and moved to the child folder:** `location`, `physician`. When the folders are reorganised, `physician` (a content type) moves to Content types.
-  - **Backups:** definitions are archived in `docs/storyblok-schema-archive/`, and the space has Storyblok's Trashcan app.
-  - **The depreciated folder stays as it is for now.**
-- **Item 3, folders:** four folders: **Globals, Sections, Elements, Content types**. Child-only blocks (`faq_item`, `accordion_item`) go in Elements; general fields that accept the Elements folder exclude them with a deny list (to be tested first).
-  - **Every block gets a display name and a preview thumbnail.**
-- **Hidden condition and procedure fields stay hidden for now** (see finding 2b).
-- **`appointment_page` and its unpublished draft are kept for now.** **Data:** taken 2026-12-17 from the working space (296154492299094): 87 components in 5 folders, 87 stories (drafts included), and the component map in `src/lib/storyblok-components.js`.
+**Data:** working space 296154492299094; the committed schema snapshot in `storyblok/schema/` (80 components, 5 folders); all 87 stories, drafts included, read 2026-12-19.
 
-Goal: editors find a purpose-built block for each job, the block library holds only blocks that are in use, and folders scope what can go where. Each phase changes content only through scripts with a dry run and verification (as in the asset migration): visible output must stay identical.
+**Goal:** editors pick a purpose-built block for each job; every block in the library is in use; folders and allow-lists mean the "Add block" menu only offers what fits. The live site looks the same before and after every phase.
 
-## Findings
+## Principles this plan follows
 
-### 1. The general Section block (`section_wrapper`) carries most pages
-- **27 instances on 19 pages, forming 18 different combinations.** It holds layout, cards, headings, CTAs and maps. Its fields are visual settings only: background colour or image (with opacity), text alignment, width, vertical spacing and gap.
-- **Editors build each section by hand from generic parts,** for example Section → Two columns → Section card + Map + Basic card. Nothing in the library says what kind of section they're making.
+| Principle | What it means here | Source |
+|---|---|---|
+| Atomic design | Atoms (heading, button, image) combine into molecules (cards, heading groups), which combine into organisms (sections). Content types are the templates; stories are the pages. | Brad Frost, *Atomic Design*; Storyblok content-modeling docs |
+| Name by function, not by page | "Card grid", not "Home doctors section". A block earns its place by being reused. | *Atomic Design*, ch. 4–5 |
+| No mega blocks, no one-offs | A block gets a field only when two or more real uses need it. Variation is done by composing smaller blocks, not by stacking options. | Bryan's brief; Storyblok blocks docs |
+| Composition through blocks fields | Each blocks field says exactly which blocks it accepts (by folder or by name), so composition stays guided. | Storyblok blocks docs |
+| Shared option lists in datasources | Colours and other shared choices come from datasources (already true: 5 colour datasources). | Storyblok content-modeling docs |
+| Editor experience | Display names, a preview field, help text and a thumbnail on every block. | Storyblok blocks docs |
+| One name everywhere | A block's technical name (lower case, underscores), its display name, its React component and its component-map entry use the same words, so nobody translates between them. A technical name that doesn't fit is renamed (change 12), not hidden behind a different display name. | Bryan's decision, 2026-12-19 |
+| Schema in version control | Every Storyblok schema change is pulled into git (`npm run schema:pull`) and reviewed as a diff. | Storyblok CLI docs; our own `schema:pull` |
 
-The 27 instances fall into a handful of recurring purposes:
+Four of Bryan's ten source links returned 404 (the React, Next.js and atomic-design tutorials, and the CLI-sync tutorial). Their guidance is covered by the other sources and by the schema properties already visible in `storyblok/schema/`.
 
-| Purpose | Today | Instances | Pages |
+## Target library at a glance
+
+**Four folders** (decided 2026-12-18), mapped to atomic levels:
+
+| Folder | Atomic level | Where its blocks can go |
+|---|---|---|
+| **Content types** | templates | creating stories |
+| **Sections** | organisms | the page body only |
+| **Elements** | atoms and molecules | inside sections, columns, cards |
+| **Globals** | site-wide organisms | the global-settings story, the SEO field |
+
+"Depreciated" stays as a holding folder (decided 2026-12-18) for the old templates until they're deleted.
+
+### Sections (organisms): what editors can add to a page
+
+| Display name | Technical name | Status | What it's for |
 |---|---|---|---|
-| **Two columns** | Section → Two columns (left and right column bloks) | 9 (+2 inside mixed sections) | doctors, Got Your Back, Insurance & Forms, Minimally Invasive, Before Your Visit, Contact, About, Home |
-| **Document text** (stacked text cards) | Section → 1–13 Basic cards | 6 | Legal Disclaimer, No Surprises Act, Privacy Policy, Notice of Privacy Practices, Section 1557, Accessibility Statement |
-| **Heading + card grid** | Section → Heading or Heading section (+ rich text) → Grid of one card type | 7 | Home ×3 (doctors, treatments, media), Common Diagnoses ×2, Our Doctors, About (locations) |
-| **Accordion list** | Section → Heading + Rich text → Grid of Accordion cards | 2 | Common Diagnoses |
-| **Logo strip** | Section (background image) → Heading section + Logo list | 1 | Home |
-| **Mixed** (several purposes in one section) | e.g. Two columns + card grid + featured card + Two columns + CTA banner | 2 | Disc Replacement (Shah), Spine 101 |
+| Hero | `hero` | unchanged | Home-page hero with background image and two calls to action |
+| Hero banner | `hero_banner` | unchanged | Title banner at the top of inner pages |
+| **Card grid** | `card_grid` | **new** | Optional header, then cards in 1–4 columns or a stack, then optional closing content |
+| Two columns | `two_columns` (renamed from `layout_2_columns`) | promoted to a section | Two columns of elements |
+| Logo list | `logo_list` | promoted to a section | Partner or affiliation logos |
+| Feature banner | `feature_banner` | promoted to a section | Header plus a row of icon-and-text features |
+| Featured card | `featured_card` | promoted to a section | One large image-and-text card with a button |
+| CTA banner | `cta_banner` | promoted to a section | Call-to-action panel with margin around it |
+| CTA section | `cta_section` (renamed from `mega_cta_banner`) | unchanged otherwise | Full-width call to action, no margin around it |
+| Conditions page | `conditions_page` | refiled | Listing of condition stories (legacy template) |
+| Procedures page | `procedures_page` | refiled | Listing of procedure stories (legacy template) |
 
-`cta_banner`, `feature_banner`, `featured_card` and `logo_list` are already purpose-built, but today they only appear *inside* a Section.
+**Every section gets the same "Style" tab:** background colour, background image, image opacity, width, vertical spacing, gap and text alignment, plus an editor-only `label`. These are Section's 7 fields today, copied with identical option values. Storyblok has no field inheritance, so a script copies them, and the schema check gains a rule that every section's Style tab matches.
 
-### 2. Usage
-- **In use (55 of 87):** see the inventory below.
-- **Unused, no React component (27):**
-  - 20 in the "depreciated" folder: old page templates and blocks (`about_page` … `youtube`); `card`, `column` and `columns` from that folder are counted in the next item
-  - plus `highlight`, `life_impact`, `list`, `location`, `physician`, `schedule_consultation` (no folder) and `accordian_list`
-- **Unused, but still mapped to code (5):** `info_card`, `banner`, `card`, `column`, `columns`.
-- **Mapped in code with no Storyblok component at all (5):** `section`, `section_1_col`, `section_2_col_uneven`, `services_grid`, `header_item_mobile`. Most of this is dead code.
-- **Misfiled:** `faq_item` sits in "depreciated" but is used 126 times (the FAQs on 28 procedure pages).
-- **Correction to the first draft:** the condition FAQs aren't orphaned. `condition` has a `faqs` field, but the template doesn't render it. See 2b.
+### Elements (atoms and molecules)
+
+| Group | Blocks (display name and technical name) |
+|---|---|
+| Atoms: text | Heading `heading`, Subheading `subheading`, Rich text `rich_text`, List item `list_item` |
+| Atoms: actions | Button `button`, Link `link` |
+| Atoms: media | Icon `icon`, Media block `media_block`, Map `map`, Table `table` |
+| Molecules: headers | Heading group `heading_group` |
+| Molecules: cards | Card `card`, Treatment card `treatment_card`, Featured doctor card `featured_doctor_card`, Simple doctor card `simple_doctor_card`, Thumbnail card `thumbnail_card`, Media card `media_card`, Audio card `audio_card`, Image card `image_card`, Link card `link_card`, Stat `stat`, Icon text `icon_text`, Accordion card `accordion_card` |
+| Molecules: layout | Grid `grid` (nested use only), Accordion group `accordion_group`, Accordion item `accordion_item`, Accordion content `accordion_content`, FAQ item `faq_item` |
+| Kept, unused | Location `location`, Physician `physician` (a content type; moves to Content types) |
+
+Renamed blocks are listed in change 12.
+
+### Globals
+Header `header`, Header item `header_item`, Sub menu item `sub_menu_item`, Footer `footer`, Footer link `footer_link`, Footer location `footer_location`, Social icon `social_icon`, SEO `seo`.
+
+### Content types
+Page, Condition, Procedure, Physician (kept, unused), and a new **Global settings** type `global_settings` (change 9, Phase 6).
+
+## Change list
+
+### New block
+
+**1. `card_grid` ("Card grid")** — replaces 15 of the 27 Sections.
+
+| Field | Type | Allowed blocks / options |
+|---|---|---|
+| `header` | blocks | Heading group |
+| `items` | blocks | the cards listed under Elements, plus Stat and Accordion card |
+| `layout` | option | grid / stack |
+| `columns_mobile`, `columns_tablet`, `columns_desktop` | option | 1–4 (the same breakpoints `grid` uses today, so the migration is one-to-one) |
+| `item_gap` | option | the values `grid.gap` has today |
+| `closing` | blocks | Rich text, Media block, Button |
+| Style tab | — | the shared section fields |
+
+It covers three patterns:
+- **Heading plus card grid:** 7 uses (Home ×3, Common Diagnoses ×2, Our Doctors, About).
+- **Policy pages as stacked cards:** 6 uses (`layout: stack`, 1 column).
+- **Accordion lists:** 2 uses (Common Diagnoses).
+
+**Atomic check:** the grid's look comes from its items. It knows nothing about doctors, policies or FAQs, and its only options are layout, column counts and the gap.
+
+### Existing blocks to change
+
+**2. `layout_2_columns` → section, renamed `two_columns` ("Two columns").**
+- Add the Style tab.
+- When placed in the page body, it renders through `SectionShell`. When nested in a card, it renders as now.
+- Replaces 9 Sections outright, plus parts of the 2 mixed sections.
+
+**3. `logo_list` → section ("Logo list").**
+- Add the Style tab.
+- Add a `header` field (Heading group, the same as Card grid). Home's Section holds a Heading group above the logos today.
+- Its existing `heading` text field stays for the small label above the logos.
+
+**4. `feature_banner`, `featured_card`, `cta_banner` → sections.**
+- Add the Style tab to each.
+- No other field changes.
+- `feature_banner.headings` is restricted to Heading group from now on. It's the only use today, and it matches the `header` convention.
+
+**5. `basic_card` absorbs `section_card` (consolidation).**
+- **Why:** the two schemas are identical (icon, heading, body, layout, background, shadow), and the code differs in only three spots:
+  - the heading is section-size, not card-size
+  - the icon is 24 px instead of 28 px
+  - the indented body has 4 px different padding
+- **Change:** `basic_card` gains `heading_size` (card / section), which drives all three spots, so each card keeps its exact look.
+- **Migration:** the 13 `section_card` instances on 5 pages become `basic_card` with `heading_size: section`.
+- **Then:** delete `section_card`.
+
+**5b. Dr. Shah's publication and presentation cards merge into Card too** (decided 2026-12-19).
+- **The 5 publication cards** become Cards with the default layout: heading plus a Rich text body.
+- **The 4 presentation cards** become Cards with an icon, the "indent body" layout, and a body of Rich text plus a Link block. "Watch Video" becomes an ordinary Link block, so its text and target are editable.
+- **Visible change** (approved from the comparison screenshots): the standard card look, meaning larger body text, roomier paragraphs and the tinted icon box.
+- **Then:** delete `card_publication` and `card_presentation`.
+
+**What the merges do to the editor's card choices.** Bryan's condition was that Card mustn't turn into a mega block.
+
+| | Today | After changes 5 and 5b |
+|---|---|---|
+| General-purpose card blocks in the "Add block" menu | 4 (`basic_card`, `section_card`, `card_publication`, `card_presentation`) | **1** (Card) |
+| Fields on Card | 6: icon, heading, body, layout, background colour, shadow | **7:** the same plus `heading_size` |
+| Choices inside those fields | layout 3, background 6 colours, shadow on/off | the same plus heading size 2 (card / section) |
+| New fields added by merging Dr. Shah's cards | — | **none:** both are expressed with fields Card already has |
+
+- **Why this isn't a mega block:** every field is independent (no field only matters when another has a certain value), each has 2–6 choices, and all 7 are already in use across the site's 138 cards.
+- **The comparison:** the warning sign of a mega block is a dozen-plus fields with switches that turn others on and off. Card stays well short of that.
+- **The trade-off:** one more field (`heading_size`) in exchange for three fewer blocks to choose between.
+
+**Card combinations actually in use** (116 Cards, 13 Section cards and Dr. Shah's 9, drafts included):
+- Cards: 91 default layout without an icon, 4 default with an icon, 14 indent body, 7 stack icon; Section cards: 12 default, 1 indent body
+- background: white for most, then light blue and gradient, and a few with none; 4 of the 6 values are used
+
+**6. `heading_section` becomes the one way to head a section ("Heading group").**
+- **Today:** loose Heading and Rich text blocks sit at the top of 5 Sections, in 3 different combinations.
+- **Change:** the migration wraps them into a Heading group: headings plus intro text. Card grid, Logo list and Feature banner all use it as their header.
+- **Spacing risk:** the Heading group's internal spacing may differ from the section gap. The screenshot comparison catches this, and the Heading group's `gap` option is tuned to match.
+
+**7. `page.body` allow-list.**
+- **Today:** it allows only 4 blocks, but stories bypass it.
+- **Change:** it becomes "the Sections folder".
+
+**8. Tighter allow-lists on the remaining open fields.**
+- `sub_section.body` accepts anything today. It's restricted to Rich text, Table, Card (which replaces the publication and presentation cards) and Grid.
+- `grid.items` and the column fields keep folder-based lists, set to Elements.
+- `faq_item` and `accordion_item` are kept out of general fields with a deny list. That gets tested on a scratch block before being relied on.
+
+**9. Global settings content type** (decided 2026-12-19: do it).
+- **Today:** the header and footer live in a `page` story's body, so the page body can't be strict without also allowing Header and Footer.
+- **Change:**
+  - add a `global_settings` content type with `header` and `footer` fields
+  - convert the one story
+  - adjust the few lines in `SiteShell.jsx` / `storyblok-server.js` that read it
+
+**10. Display names, preview fields, help text and thumbnails for every block.**
+- **Preview field:** the field shown in the block list, such as a card's heading or a section's `label`, so stacked blocks are recognisable without opening them.
+- **Help text:** a one-line description on the style fields.
+- **Thumbnails:** screenshots of each block as it actually appears on the site, uploaded to assets and linked to the block. Blocks with no live use (Location, Physician) get none (decided 2026-12-19).
+
+**11. Fix the datasource typo** (decided 2026-12-19). `headling-colors` becomes `heading-colors`.
+- **Why it's safe:** only Heading's `color` field uses it, and stories store the colour value rather than the datasource name, so no content changes.
+- **Steps:**
+  1. Create `heading-colors` with the same entries.
+  2. Point the field at it.
+  3. Check that the editor shows the same choices.
+  4. Delete the old datasource.
+
+**12. Renames so every name matches** (decided 2026-12-19: "one name everywhere").
+
+| Today | Becomes | React component |
+|---|---|---|
+| `layout_2_columns` | `two_columns` | `TwoColumns` |
+| `mega_cta_banner` | `cta_section` | `CtaSection` |
+| `heading_section` | `heading_group` | `HeadingGroup` |
+| `basic_card` | `card` (after the unused depreciated `card` is deleted) | `Card` |
+| `section_card` | merged into `card` (change 5) | — |
+| `card_treatment` | `treatment_card` | `TreatmentCard` |
+| `card_featured_image` | `image_card` | `ImageCard` |
+| `card_publication`, `card_presentation` | merged into `card` (change 5b) | — |
+| `sub_section` | `accordion_content` | `AccordionContent` |
+| `richtext` | `rich_text` | `RichText` |
+| `table_section` | `table` | `Table` |
+
+`cta_banner` keeps its name (decided 2026-12-19). React files that don't match today are renamed too: `AccordianGroup.jsx` (misspelled) becomes `AccordionGroup.jsx`, `CTABanner.jsx` becomes `CtaBanner.jsx`, and `MegaCTABanner.jsx` becomes `CtaSection.jsx`.
+
+**One unavoidable exception:** the `link` block's React component can't be called `Link`, because that's Next.js's own link component. It stays `LinkBlok`.
+
+**Renaming is tested before it's relied on.** Storyblok's docs say a technical-name change updates stories and takes a few minutes to spread. They don't say whether published versions are covered, so:
+1. **Test first:** rename a scratch block used in a published scratch story, then confirm through the API that both the draft and the published content carry the new name.
+2. **During the switch,** the code accepts both the old and new names, so the live site keeps working either way.
+3. **After each rename,** `npm run schema:pull` records it in git, and a script confirms no story still uses the old name.
+4. **Only then** is the old name removed from the code.
+
+**If published versions don't update,** the fallback is to republish the affected pages. The script lists them.
+
+**13. On phones, icons stack above their text** (decided 2026-12-19).
+- **Problem:** in several layouts the icon sits in a column beside the text, and the text keeps an indent to line up with it. On a phone, that indent takes 36–64 px from a column that's only about 310 px wide. The audio card had the same problem, fixed earlier.
+- **Change:** below the tablet breakpoint (768 px), each layout puts the icon above the heading and lets the heading and body fill the full width. Desktop and tablet stay exactly as they are. There's no new field: it's how these layouts behave on phones.
+
+| Layout | Uses | Pages |
+|---|---|---|
+| Card, "indent body" | 15, or 19 with Dr. Shah's presentation cards | Got Your Back, Insurance & Forms, Before Your Visit, Contact, Dr. Shah |
+| Icon text, "featured" | 9 | Contact, Home (the "Why Choose Our Center" banner) |
+| Icon text, "large" | 7 | Disc Replacement |
+| Icon text, "small" | 5 | About (a 36 px indent: included for consistency) |
+
+- **Verification:** before-and-after phone screenshots of each affected page for Bryan to review. It's the one intended visible change in Phase 1, so it ships as its own commit, separate from the identical-HTML work.
+
+### Consolidations considered
+
+| Candidates | Recommendation | Why |
+|---|---|---|
+| `section_card` + `basic_card` | **Merge** (change 5) | Same schema; a one-option difference |
+| `card_publication` + `card_presentation` → Card | **Merge** (change 5b, decided 2026-12-19) | Card expresses both with its existing fields; 2 fewer blocks |
+| `cta_banner` + `mega_cta_banner` | Keep both | Different organisms: a panel inside a section versus a full-width band. Merging needs a mode switch that changes almost everything, which is the mega-block pattern. Display names make the difference clear. |
+| `hero` + `hero_banner` | Keep both | Different layouts: the home hero has dark overlays, a pattern and two CTAs; the page banner is a title band. |
+| `accordion_card` + `accordion_group`/`accordion_item` | Keep both | Different behaviour: independent cards in a grid versus a one-open-at-a-time group with icons. |
+| `featured_doctor_card` + `simple_doctor_card` | Keep both | Different contexts (overview grid versus sidebar profile) and different fields. |
+| `link_card`, `thumbnail_card`, `stat`, `icon_text`, `list_item` | Keep | Each is a distinct, reused molecule or atom. |
+| `grid` | Keep, nested use only | Still needed inside columns and cards (8 pages). Card grid replaces it at section level. |
+| `hero` button fields (`button_1_*`, `button_2_*`) | **Later, optional** | The Button atom would be the atomic approach, but the hero's buttons are styled by hand. Converting means matching that style first. One use; low value now. |
+
+### Deletions (Phase 5, each confirmed first; deleted blocks go to the Trashcan)
+- `section_wrapper`: once 0 stories use it.
+- `section_card`: after change 5.
+- `card`, `column`, `columns`: depreciated, 0 uses (re-checked 2026-12-19). `card` goes first, so that `basic_card` can take the name.
+- `card_publication`, `card_presentation`: after change 5b.
+
+**Result:** 54 blocks sit outside the depreciated folder today, and 52 afterwards: `faq_item` moves out of depreciated and `card_grid` is added, while `section_wrapper`, `section_card`, `card_publication` and `card_presentation` go. The gain is clarity rather than count: every block is filed, named, previewed and scoped, and editors choose sections by purpose.
+
+### Deliberately not changed
+- **Field names that break the conventions:** for example `borderRadius`, `postOpCare`, and `heading` vs `title` vs `headline`. Unlike a block rename, a field rename doesn't carry existing values across, so each one is a content migration for no visible gain. New fields follow snake_case and use `heading` / `text` / `link`. A later pass is possible if you want it.
+- **Hidden condition and procedure fields** stay hidden (decided 2026-12-18).
+- **`appointment_page`** and its draft are kept (decided 2026-12-18).
+
+## How each of today's 27 Sections migrates
+
+| Page (Section #) | Today | Becomes |
+|---|---|---|
+| Home #1 | Heading group + Logo list, background image | **Logo list** (header = Heading group) |
+| Home #2, #3 | Heading group + Grid of doctor / treatment cards | **Card grid** |
+| Home #4 | Two columns | **Two columns** |
+| Home #5 | Heading group + Grid of media cards + Feature banner, one background image | **Card grid** (with the background image) followed by a **Feature banner** section on plain white: option B1, decided 2026-12-19. The extra ~140 px between them is tuned with the existing spacing options during the screenshot review. |
+| Common Diagnoses #1 | 2 Heading groups + Grid of cards | **Card grid** (header holds both) |
+| Common Diagnoses #2, #3 | Heading + Rich text + Grid of accordion cards | **Card grid** (header = Heading group with intro) |
+| Common Diagnoses #4 | Heading + Grid of cards | **Card grid** |
+| Our Doctors | Rich text + Grid of doctor cards + Rich text | **Card grid** (intro in header, closing text in `closing`) |
+| About #1 | Heading + Grid of location cards + Media | **Card grid** (Media block in `closing`) |
+| About #2, Contact, Got Your Back, Insurance & Forms, Minimally Invasive, Before Your Visit, both doctor pages | Two columns | **Two columns** |
+| Legal Disclaimer, No Surprises Act, Privacy Policy, Notice of Privacy Practices, Section 1557, Accessibility Statement | Stacked cards | **Card grid**, `layout: stack` |
+| Spine 101 | Two columns + a card of link buttons | **Two columns** + **Card grid** (1 column, one card) |
+| Disc Replacement | Two columns, Grid of 2 cards, Featured card, Two columns, CTA banner | 5 sections: **Two columns**, **Card grid**, **Featured card**, **Two columns**, **CTA banner**, all with the same background, spacing tuned to match |
+
+## Phases
+
+| Phase | What | Changes the live site? | Proof |
+|---|---|---|---|
+| **0** | This plan, reviewed and approved | no | — |
+| **1a** | Phone layouts: icons stack above text (change 13) | yes, phones only | before-and-after phone screenshots, reviewed by Bryan |
+| **1b** | Code only: `SectionShell`, section rendering for the promoted blocks, `CardGrid`, `basic_card.heading_size`, Logo list `header`. Old content keeps rendering as it does today. | no | identical HTML for all 87 pages before and after |
+| **2** | Naming: test a rename on a scratch block; code accepts old and new names; rename the blocks in change 12; fix the datasource typo (change 11); rename the React files | no | the API shows no story using an old name (draft and published); schema diff reviewed |
+| **3** | Storyblok schema by script (dry run first): create `card_grid`; add the Style tab and new fields; allow the new sections in the page body | no (schema only) | `npm run schema:pull` diff reviewed; schema check passes |
+| **4** | Content migration as **drafts**: 27 Sections, 13 Section cards, Dr. Shah's 9 publication and presentation cards, loose headings into Heading groups | only after publishing | page text unchanged; screenshots of the 19 pages at desktop and phone; accessibility and heading checks; Bryan's Visual Editor review; publish (pages with pending edits left as drafts and listed) |
+| **5** | Retire `section_wrapper`, `section_card`, `card_publication`, `card_presentation`, `card`, `column`, `columns` (confirmation first) | no | 0 uses; code removed; checks pass |
+| **6** | Four folders, allow-lists on every blocks field, display names, preview fields, help text, thumbnails; Global settings type | no | script confirms all existing content is allowed where it sits; schema diff reviewed |
+
+**Effort:** about 4 sessions (Phases 1–2, Phase 3, Phase 4, Phases 5–6).
+
+## Open questions
+None. Phase 0 is ready for sign-off.
+
+## Decided 2026-12-19 (Bryan's review)
+- **Dr. Shah's publication and presentation cards:** merge into Card (change 5b). Condition: Card mustn't become a mega block, so it gains one field and no others.
+- **Home #5:** option B1. Split into a Card grid and a Feature banner section on plain white.
+- **Icons stack above text on phones** wherever they sit beside it (change 13).
+- **`cta_banner` keeps its name;** the full-width one becomes `cta_section`.
+- **Global settings content type:** yes, in the folders phase (now Phase 6).
+- **Thumbnails:** none for blocks with no live use (Location, Physician).
+- **Datasource typo:** fix it (change 11).
+- **Card grid's `footer` becomes `closing`,** so it isn't confused with the site footer.
+- **Display names match technical names,** and React components and the component map use the same words (change 12).
+  - "Hero banner" stays, since "hero" tells editors where it goes on a page.
+  - "Heading group" and "Accordion content" are approved.
+
+## Findings behind the plan (from the 2026-12-17 audit, re-checked 2026-12-19)
+- **Section (`section_wrapper`)** is used 27 times on 19 pages, with 17 different child combinations. Its fields are visual settings only. Editors assemble every section from generic parts, and nothing names what kind of section it is.
+- **Promoted blocks** (`cta_banner`, `feature_banner`, `featured_card`, `logo_list`) are purpose-built but today appear only inside a Section.
+- **`section_card` duplicates `basic_card`** (see change 5).
+- **Loose headings:** Heading and Rich text sit loose at the top of 5 Sections in 3 combinations, while 5 others use a Heading group for the same job.
+- **The page body allow-list is bypassed** by the global-settings story (Header, Footer) and the two listing templates.
+- **`sub_section.body` accepts any block.**
+- **Unused depreciated blocks** `card`, `column` and `columns` are still in the code's component list. The schema check warns about this.
+- **Hidden content:** see 2b below (unchanged decision).
 
 ### 2b. Content entered but never shown (templates ignore these fields)
 | Field | Filled in | Rendered |
@@ -63,79 +314,18 @@ The 27 instances fall into a handful of recurring purposes:
 | Procedure: non-surgical options | 28 of 28 | no |
 | Procedure: recovery, post-op care | 12 of 28 | no |
 
-This predates the Next.js migration. Bryan's decision: keep hidden for now.
-- **`appointment_page`:** used only by the unpublished "appointment" draft, whose form is broken (see TODO.md).
-- **Page body rules are bypassed:** `page.body` only allows `hero`, `hero_banner`, `section_wrapper` and `mega_cta_banner`, but stories also contain `header`/`footer` (the global-settings story uses the `page` type) and `conditions_page`/`procedures_page`/`appointment_page`.
+## Done so far
+- **2026-12-18, deleted from the space (unused):** `accordian_list`, `highlight`, `schedule_consultation`, `list`, `info_card`, `banner`, `life_impact`, `services_grid`. Definitions are archived in `docs/storyblok-schema-archive/`.
+- **Removed from the code:** `Section`, `Section1Col`, `Section2ColAsym`, `InfoCard`, `Banner`, `ServicesGrid`.
+- **`location` and `physician`** moved to NestableBlocks. **`ruffle_player`** moved to depreciated (2026-12-18, after the Flash replacement).
+- **2026-12-19:** the schema is now in version control (`storyblok/schema/`, `npm run schema:pull` / `schema:check`). The dead `accordion_group` spacing lookup was removed.
 
-### 3. Folders and scoping
-- **5 folders today:** depreciated, GlobalBlocks, LayoutBlocks, NestableBlocks (46 blocks, mixed purposes) and PageTemplateBlocks.
-- **10 components have no folder.**
-- **Scoping is partly set up:** Section and Two-columns allow 2 folders, and Grid allows 1, but NestableBlocks mixes sections, cards and small elements, so a folder can't express "only cards here".
-
-## Plan
-
-### Phase 1: purpose-built sections that replace Section with an identical look
-**Shared rendering.** A `SectionShell` React component holds exactly what `SectionWrapper` renders today (background, image overlay, width, spacing, gap, text alignment, and the heading-level rules). Every new section block renders through it, so the look matches by construction.
-
-**Shared settings.** Each new section block gets the same 7 style fields as Section, with the same option values. Storyblok can't share fields between components, so they're defined once and copied in by script.
-
-**Proposed section blocks.** Names are working titles; editors will see friendlier display names.
-
-| New block | Replaces | Content fields |
-|---|---|---|
-| `two_column_section` | Section → Two columns | left column, right column (the same blocks allowed as today) |
-| `document_section` | Section → stacked Basic cards | cards (Basic card only) |
-| `card_grid_section` | Section → heading + intro + Grid of cards | heading section, intro rich text, cards (card types only), columns, optional closing block (media block or rich text) |
-| `accordion_section` | Section → heading + rich text + Grid of Accordion cards | heading, intro, accordion cards |
-| `logo_section` | Section → Heading section + Logo list | heading section, logo list |
-| Existing `cta_banner`, `feature_banner`, `featured_card` | allowed directly in the page body | gain the section style fields |
-
-**Migration.** A script turns each Section instance into its replacement, moving the same child blocks and copying the style values unchanged:
-- **Dry run first,** with the same publish rules as before (pages with pending edits get draft-only updates).
-- **The two mixed sections** become a sequence of sections. That changes spacing slightly where one section's internal gap becomes the gap between two sections; the dry run measures this and the spacing values are tuned to match.
-- **Verification:**
-  - page text unchanged
-  - **screenshot comparison** of every affected page, desktop and phone, before and after
-  - accessibility scan and heading checks pass
-
-**Retire Section** once no story uses it: remove it from the page body allow-list first, then delete it from the library.
-
-### Phase 2: clean up unused components
-- **Delete** the 32 unused components and their dead React code. Storyblok can't undo deleting a component, so the schema JSON for each one is exported to `docs/storyblok-schema-archive/` first.
-- **Delete the dead code mappings** (`section`, `section_1_col`, `section_2_col_uneven`, `header_item_mobile`, `services_grid`) unless one is revived.
-- **Clear the orphaned `faq_item` content** from the 11 condition pages, the same way as the hero H1s.
-- **Decide on `appointment_page`:** delete it with its unpublished draft, or keep it for a future booking feature.
-- **Optional:** give global settings their own content type (`global_settings`), so `page.body` can stay strict.
-
-### Phase 3: folders that scope what editors can add
-**Folders** (display names in brackets):
-
-| Folder | Contains | Allowed in |
-|---|---|---|
-| Content types | `page`, `condition`, `procedure`, (`global_settings`) | creating stories |
-| **Sections** | `hero`, `hero_banner`, the Phase 1 section blocks, `cta_banner`, `feature_banner`, `featured_card`, `mega_cta_banner` | **page body only** |
-| Elements | `heading`, `subheading`, `heading_section`, `richtext`, `button`, `link`, `icon`, `icon_text`, `list_item`, `media_block`, `map`, `table_section`, `audio_card`, `stat`, `grid` | section fields, columns |
-| Cards | `basic_card`, `section_card`, `thumbnail_card`, `media_card`, `card_treatment`, `card_publication`, `card_presentation`, `featured_doctor_card`, `simple_doctor_card`, `link_card`, `card_featured_image`, `accordion_card` | card fields in sections and grids |
-| Template parts | `faq_item`, `accordion_item`, `sub_section`, `accordion_group` | only their parent's field |
-| Global | `seo`, `header`, `footer`, `header_item`, `sub_menu_item`, `footer_link`, `footer_location`, `social_icon` | global settings, the SEO field |
-
-**Scoping:** every blocks field restricts by folder (Storyblok's folder allow-list) or by named components, so the "Add block" menu only offers what fits. Each blocks field gets an allow-list; none stays open (today `sub_section.body` accepts anything).
-
-**Verification:** a script lists every blocks field and its allow-list, and confirms that no existing content would break under the new rules: each nested block must be allowed where it sits.
-
-## Questions to settle before Phase 1
-1. **Section = `section_wrapper`?** This plan assumes "the Section component" means `section_wrapper` (shown as Section, in Layout blocks).
-2. **Free-form layout for editors?** Should editors still have `grid` and two columns for one-off layouts inside sections, or only purpose-built sections? Purpose-built only is clearer but less flexible.
-3. **Mixed sections:** OK to split Disc Replacement and Spine 101 into several sections, with spacing tuned to match?
-4. **`appointment_page`** and its unpublished draft: delete, or keep for a future booking feature?
-5. **Display names:** editor-facing names for the new blocks (for example "Two columns", "Text document", "Card grid", "FAQ / accordion list", "Logo strip").
-
-## Inventory: components in use (uses / pages, draft content included)
-Content types: condition 36/36, procedure 28/28, page 23/23.
-Global: seo 86/86, footer_link 10, sub_menu_item 8, header_item 5, footer_location 3, header 1, footer 1.
-Layout: grid 30/13, section_wrapper 27/19, layout_2_columns 13/11, sub_section 9/2.
-Elements and cards:
-- 100+ uses: list_item 167/39, richtext 149/19, basic_card 116/17, faq_item 126/39
-- 10–99: button 45/13, heading 38/19, subheading 30/19, accordion_card 23/1, icon_text 21/4, hero_banner 18/18, link 17/7, section_card 13/5, heading_section 11/4, thumbnail_card 10/3
-- 2–9: ruffle_player 9/1, card_treatment 8/1, accordion_item 7/2, media_card 6/2, card_publication 5/1, audio_card 4/1, card_presentation 4/1, featured_doctor_card 4/2, map 4/2, table_section 4/1, icon 3/3, link_card 3/1, media_block 3/2, stat 3/1, accordion_group 2/2, simple_doctor_card 2/2, social_icon 2/1
-- 1 use: card_featured_image, cta_banner, feature_banner, featured_card, hero, logo_list, mega_cta_banner, conditions_page, procedures_page, appointment_page (draft only)
+## Inventory: blocks in use (uses, drafts included, 2026-12-19)
+- **Content types:** condition 36, procedure 28, page 23.
+- **Global:** seo 86, footer_link 10, sub_menu_item 8, header_item 5, footer_location 3, header 1, footer 1, social_icon 2.
+- **Layout:** grid 30, section_wrapper 27, layout_2_columns 13, sub_section 9.
+- **Elements and cards:**
+  - list_item 167, richtext 149, faq_item 126, basic_card 116
+  - button 45, heading 38, subheading 30, accordion_card 23, icon_text 21, hero_banner 18, link 14, section_card 13, media_block 12, heading_section 11, thumbnail_card 10
+  - card_treatment 8, accordion_item 7, media_card 6, card_publication 5, audio_card 4, card_presentation 4, featured_doctor_card 4, map 4, table_section 4, icon 3, link_card 3, stat 3, accordion_group 2, simple_doctor_card 2
+  - 1 use each: card_featured_image, cta_banner, feature_banner, featured_card, hero, logo_list, mega_cta_banner, conditions_page, procedures_page, appointment_page (draft only)
