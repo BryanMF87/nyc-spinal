@@ -21,6 +21,7 @@ const EXCEPTIONS = {
   // in the code map, but not a Storyblok component
   codeOnly: {
     header_item_mobile: "React-only: Header.jsx renders HeaderItemMobile itself from header_item data",
+    card_grid: "TEMPORARY: code is ready (content model Phase 1); the Storyblok block is created in Phase 3, which removes this line",
   },
   // Storyblok components with no entry in the code map
   noReactComponent: {
@@ -50,7 +51,8 @@ const deprecated = (name) => schema[name]?.folder === "depreciated";
 // The code map: `name: Component,` entries plus the import path of each component.
 const mapSrc = fs.readFileSync(MAP_FILE, "utf8");
 const imports = Object.fromEntries([...mapSrc.matchAll(/^import\s+(\w+)\s+from\s+"@\/([^"]+)";/gm)].map((m) => [m[1], m[2]]));
-const mapped = Object.fromEntries([...mapSrc.matchAll(/^\s+([a-z0-9_]+):\s*([A-Z]\w*),/gm)].map((m) => [m[1], m[2]]));
+// Accepts `name: Component,` and `name: asSection(Component),` (blocks that can also be sections).
+const mapped = Object.fromEntries([...mapSrc.matchAll(/^\s+([a-z0-9_]+):\s*(?:asSection\()?([A-Z]\w*)(?:,\s*\{[^}]*\})?\)?,/gm)].map((m) => [m[1], m[2]]));
 
 // 1) code map -> Storyblok
 for (const name of Object.keys(mapped)) {

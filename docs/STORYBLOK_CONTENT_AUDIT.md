@@ -1,6 +1,6 @@
 # Storyblok content model: audit and target model
 
-**Status:** Phase 0 (planning). Target model drafted 2026-12-19; Bryan's first review folded in the same day. Bryan's second review folded in the same day; no questions are open. Nothing in Storyblok or the code has changed for Phases 1–6 yet.
+**Status:** Phase 1 done (2026-12-20); Phase 0 signed off. Target model drafted 2026-12-19; Bryan's first review folded in the same day. Bryan's second review folded in the same day; no questions are open. Nothing in Storyblok or the code has changed for Phases 1–6 yet.
 
 **Data:** working space 296154492299094; the committed schema snapshot in `storyblok/schema/` (80 components, 5 folders); all 87 stories, drafts included, read 2026-12-19.
 
@@ -51,6 +51,8 @@ Four of Bryan's ten source links returned 404 (the React, Next.js and atomic-des
 | Procedures page | `procedures_page` | refiled | Listing of procedure stories (legacy template) |
 
 **Every section gets the same "Style" tab:** background colour, background image, image opacity, width, vertical spacing, gap and text alignment, plus an editor-only `label`. These are Section's 7 fields today, copied with identical option values. Storyblok has no field inheritance, so a script copies them, and the schema check gains a rule that every section's Style tab matches.
+
+**Exception, found in Phase 1 (2026-12-20):** sections that hold a single block (Two columns, Feature banner, Featured card, CTA banner) leave out `gap`. There's nothing for it to space apart, and Two columns already has a `gap` field of its own (the space between its columns), so the names would clash. Card grid and Logo list keep it, because they stack a header and content. Editors see 6 style fields on single-block sections and 7 on the others.
 
 ### Elements (atoms and molecules)
 

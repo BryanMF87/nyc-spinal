@@ -61,6 +61,8 @@ import FeatureBanner from "@/storyblok/FeatureBanner";
 import ListItem from "@/storyblok/ListItem";
 import MediaBlock from "@/storyblok/MediaBlock";
 import SectionCard from "@/storyblok/SectionCard";
+import CardGrid from "@/storyblok/CardGrid";
+import { asSection } from "@/storyblok/SectionShell";
 
 const rawComponents = {
 
@@ -85,13 +87,14 @@ const rawComponents = {
 
       // Sections
         section_wrapper: SectionWrapper,
+        card_grid: CardGrid,
         sub_section: SubSection, // deprecated
 
       // Layouts
         column: Column, // deprecated
         columns: Columns, // deprecated
         grid: Grid,
-        layout_2_columns: Layout2Columns,
+        layout_2_columns: asSection(Layout2Columns), // also a section when placed in a page body
 
         hero: Hero,
 
@@ -106,9 +109,9 @@ const rawComponents = {
         card_presentation: CardPresentation,
         card_publication: CardPublication,
         card_treatment: CardTreatment,
-        cta_banner: CtaBanner,
-        feature_banner: FeatureBanner,
-        featured_card: FeaturedCard,
+        cta_banner: asSection(CtaBanner),
+        feature_banner: asSection(FeatureBanner),
+        featured_card: asSection(FeaturedCard),
         featured_doctor_card: FeaturedDoctorCard,
         heading: Heading,
         heading_section: HeadingSection,
@@ -118,7 +121,7 @@ const rawComponents = {
         icon_text: IconText,
         link: LinkBlok,
         list_item: ListItem,
-        logo_list: LogoList,
+        logo_list: asSection(LogoList, { gap: true }),
         map: Map,
         media_block: MediaBlock,
         media_card: MediaCard,

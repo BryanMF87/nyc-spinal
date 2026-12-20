@@ -12,20 +12,27 @@ export function BasicCard({ blok }) {
     layout,
     background_color,
     shadow,
+    heading_size,
   } = blok;
+
+  // "section" gives the larger section-style heading (what Section card had);
+  // empty or "card" keeps the card heading.
+  const isSection = heading_size === "section";
 
   const themeClass = getThemeClass(background_color);
 
   const shadowClass = shadow ? "shadow-lg" : "";
 
   const CardHeading = heading && (
-    <Heading title={heading} kind="item" variant="card" />
+    isSection
+      ? <Heading title={heading} kind="title" variant="section" />
+      : <Heading title={heading} kind="item" variant="card" />
   );
 
   const Icon = icon.icon && (
     <IconifyIcon
       blok={icon}
-      size={layout === "stack icon" ? "h-10 w-auto" : "h-7 w-7"}
+      size={layout === "stack icon" ? "h-10 w-auto" : isSection ? "h-6 w-6" : "h-7 w-7"}
     />
   );
 
@@ -72,7 +79,7 @@ export function BasicCard({ blok }) {
             {CardHeading}
           </div>
 
-          <div className="pl-16 ml-1">
+          <div className={isSection ? "mt-2 pl-16" : "pl-16 ml-1"}>
             {Body}
           </div>
         </div>
