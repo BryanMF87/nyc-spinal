@@ -206,18 +206,7 @@ It covers three patterns:
 
 **If published versions don't update,** the fallback is to republish the affected pages. The script lists them.
 
-**13. On phones, icons stack above their text** (decided 2026-12-19).
-- **Problem:** in several layouts the icon sits in a column beside the text, and the text keeps an indent to line up with it. On a phone, that indent takes 36–64 px from a column that's only about 310 px wide. The audio card had the same problem, fixed earlier.
-- **Change:** below the tablet breakpoint (768 px), each layout puts the icon above the heading and lets the heading and body fill the full width. Desktop and tablet stay exactly as they are. There's no new field: it's how these layouts behave on phones.
-
-| Layout | Uses | Pages |
-|---|---|---|
-| Card, "indent body" | 15, or 19 with Dr. Shah's presentation cards | Got Your Back, Insurance & Forms, Before Your Visit, Contact, Dr. Shah |
-| Icon text, "featured" | 9 | Contact, Home (the "Why Choose Our Center" banner) |
-| Icon text, "large" | 7 | Disc Replacement |
-| Icon text, "small" | 5 | About (a 36 px indent: included for consistency) |
-
-- **Verification:** before-and-after phone screenshots of each affected page for Bryan to review. It's the one intended visible change in Phase 1, so it ships as its own commit, separate from the identical-HTML work.
+**13. Icons on phones: tried and dropped** (2026-12-20). Stacking icons above their text below 768 px (Card's "indent body" and the three icon-text styles) was built and compared in screenshots. Bryan judged that it created more visual problems than it solved, so the layouts keep the icon beside the text.
 
 ### Consolidations considered
 
@@ -269,8 +258,7 @@ It covers three patterns:
 | Phase | What | Changes the live site? | Proof |
 |---|---|---|---|
 | **0** | This plan, reviewed and approved | no | — |
-| **1a** | Phone layouts: icons stack above text (change 13) | yes, phones only | before-and-after phone screenshots, reviewed by Bryan |
-| **1b** | Code only: `SectionShell`, section rendering for the promoted blocks, `CardGrid`, `basic_card.heading_size`, Logo list `header`. Old content keeps rendering as it does today. | no | identical HTML for all 87 pages before and after |
+| **1** | Code only: `SectionShell`, section rendering for the promoted blocks, `CardGrid`, `basic_card.heading_size`, Logo list `header`. Old content keeps rendering as it does today. | no | identical HTML for all 87 pages before and after |
 | **2** | Naming: test a rename on a scratch block; code accepts old and new names; rename the blocks in change 12; fix the datasource typo (change 11); rename the React files | no | the API shows no story using an old name (draft and published); schema diff reviewed |
 | **3** | Storyblok schema by script (dry run first): create `card_grid`; add the Style tab and new fields; allow the new sections in the page body | no (schema only) | `npm run schema:pull` diff reviewed; schema check passes |
 | **4** | Content migration as **drafts**: 27 Sections, 13 Section cards, Dr. Shah's 9 publication and presentation cards, loose headings into Heading groups | only after publishing | page text unchanged; screenshots of the 19 pages at desktop and phone; accessibility and heading checks; Bryan's Visual Editor review; publish (pages with pending edits left as drafts and listed) |
@@ -285,7 +273,7 @@ None. Phase 0 is ready for sign-off.
 ## Decided 2026-12-19 (Bryan's review)
 - **Dr. Shah's publication and presentation cards:** merge into Card (change 5b). Condition: Card mustn't become a mega block, so it gains one field and no others.
 - **Home #5:** option B1. Split into a Card grid and a Feature banner section on plain white.
-- **Icons stack above text on phones** wherever they sit beside it (change 13).
+- **Icons stack above text on phones** (change 13): decided 2026-12-19, then dropped on 2026-12-20 after the screenshot review.
 - **`cta_banner` keeps its name;** the full-width one becomes `cta_section`.
 - **Global settings content type:** yes, in the folders phase (now Phase 6).
 - **Thumbnails:** none for blocks with no live use (Location, Physician).
