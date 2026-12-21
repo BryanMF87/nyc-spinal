@@ -21,7 +21,6 @@ const EXCEPTIONS = {
   // in the code map, but not a Storyblok component
   codeOnly: {
     header_item_mobile: "React-only: Header.jsx renders HeaderItemMobile itself from header_item data",
-    card_grid: "TEMPORARY: code is ready (content model Phase 1); the Storyblok block is created in Phase 3, which removes this line",
     two_columns: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
     cta_section: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
     heading_group: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",

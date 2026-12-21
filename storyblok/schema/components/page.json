@@ -22,7 +22,13 @@
         "hero",
         "hero_banner",
         "section_wrapper",
-        "mega_cta_banner"
+        "mega_cta_banner",
+        "card_grid",
+        "layout_2_columns",
+        "logo_list",
+        "feature_banner",
+        "featured_card",
+        "cta_banner"
       ],
       "id": "5ulUJSgxT3SlYdeBmYnFBg",
       "pos": 1,

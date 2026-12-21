@@ -50,6 +50,24 @@
       "translatable": true,
       "type": "text"
     },
+    "heading_size": {
+      "default_value": "card",
+      "display_name": "Heading size",
+      "id": "W2-7-OFURXmkroYpmSt0cg",
+      "options": [
+        {
+          "name": "card",
+          "value": "card"
+        },
+        {
+          "name": "section",
+          "value": "section"
+        }
+      ],
+      "pos": 8,
+      "type": "option",
+      "use_uuid": true
+    },
     "icon": {
       "component_denylist": [],
       "component_whitelist": [
@@ -101,7 +119,8 @@
       "keys": [
         "layout",
         "shadow",
-        "background_color"
+        "background_color",
+        "heading_size"
       ],
       "pos": 7,
       "type": "tab"

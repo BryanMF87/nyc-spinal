@@ -13,7 +13,7 @@
   "preview_tmpl": null,
   "schema": {
     "color": {
-      "datasource_slug": "headling-colors",
+      "datasource_slug": "heading-colors",
       "default_value": "text-primary",
       "id": "GGf-2Y3gQrKnaP2dlNpunA",
       "pos": 2,
