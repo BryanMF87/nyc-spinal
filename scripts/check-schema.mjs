@@ -21,14 +21,6 @@ const EXCEPTIONS = {
   // in the code map, but not a Storyblok component
   codeOnly: {
     header_item_mobile: "React-only: Header.jsx renders HeaderItemMobile itself from header_item data",
-    two_columns: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
-    cta_section: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
-    heading_group: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
-    treatment_card: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
-    image_card: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
-    accordion_content: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
-    rich_text: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
-    table: "TEMPORARY: new name, mapped before the Storyblok rename (content model Phase 2); remove once renamed",
   },
   // Storyblok components with no entry in the code map
   noReactComponent: {

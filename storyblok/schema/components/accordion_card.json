@@ -17,8 +17,8 @@
       "component_group_whitelist": [],
       "component_whitelist": [
         "button",
-        "richtext",
-        "media_block"
+        "media_block",
+        "rich_text"
       ],
       "id": "nGkmUElsQd-UWzx_RimIbQ",
       "pos": 1,

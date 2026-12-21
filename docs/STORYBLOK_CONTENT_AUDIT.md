@@ -269,6 +269,12 @@ It covers three patterns:
 
 **Effort:** about 4 sessions (Phases 1–2, Phase 3, Phase 4, Phases 5–6).
 
+### Progress
+
+- **Phase 1** done 2026-12-20 (`739baab`): 87/87 pages identical.
+- **Phase 2** done 2026-12-21. A rename through the Management API only updates content with `?update_content=true`; without it, stories and allow-lists keep the old name. With it, drafts, published versions and allow-lists switch within 30 seconds, and pending drafts stay unpublished (tested on throwaway items). The code accepted both names during the switch and was merged to `main` before the renames. 8 blocks renamed (196 uses in drafts, 196 published, 9 allow-list entries; 0 old names left). `basic_card` → `card` waits for Phase 5. 87/87 pages identical.
+- **Phase 3** done 2026-12-21 (`c59d708`): `card_grid` created; Style tab on the 5 promoted blocks (Two columns' "Styling" tab renamed "Columns"; CTA banner's `background` labelled "Box background" next to the new "Section background"); Logo list `header` and `gap`; `basic_card.heading_size`; page body allows the 6 new sections; `heading.color` uses `heading-colors` (`headling-colors` deleted in Phase 5). All additive.
+
 ## Open questions
 None. Phase 0 is ready for sign-off.
 

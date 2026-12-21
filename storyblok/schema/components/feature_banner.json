@@ -73,9 +73,9 @@
     "headings": {
       "component_denylist": [],
       "component_whitelist": [
-        "heading_section",
         "heading",
-        "subheading"
+        "subheading",
+        "heading_group"
       ],
       "id": "5S14J8MIT0yBU_BO3GxzbQ",
       "pos": 0,

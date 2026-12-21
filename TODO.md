@@ -59,5 +59,5 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
   - Untrack `.DS_Store`.
   - Delete the stale `readme.txt`, which describes dragging the build folder onto an FTP host.
   - Fix the README's reference to `StoryblokPage.js`.
-  - Rename the `FeaturedDoctorCard.jsx/` folder and `AccordianGroup.jsx`, and fix "depreciating" to "deprecated".
+  - Rename the `FeaturedDoctorCard.jsx/` folder (`AccordianGroup.jsx` is now `AccordionGroup.jsx`), and fix "depreciating" to "deprecated".
   - Set a proper `theme_color` and `short_name` in `manifest.json`.

@@ -137,16 +137,6 @@ const rawComponents = {
         thumbnail_card: ThumbnailCard,
         treatment_card: TreatmentCard,
 
-    // TEMPORARY: old technical names, kept while Storyblok renames them (content model
-    // Phase 2). Remove once `npm run schema:pull` shows the new names.
-        layout_2_columns: asSection(TwoColumns),
-        mega_cta_banner: CtaSection,
-        heading_section: HeadingGroup,
-        card_treatment: TreatmentCard,
-        card_featured_image: ImageCard,
-        sub_section: AccordionContent,
-        richtext: RichText,
-        table_section: Table,
 };
 
 // Every blok gets its own error boundary: one broken blok can't blank the page.

@@ -96,7 +96,7 @@
     },
     "header": {
       "component_whitelist": [
-        "heading_section"
+        "heading_group"
       ],
       "display_name": "Header",
       "id": "qEXIjbEnRoKlaqse4KjRUQ",

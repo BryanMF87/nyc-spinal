@@ -60,9 +60,9 @@
     },
     "closing": {
       "component_whitelist": [
-        "richtext",
         "media_block",
-        "button"
+        "button",
+        "rich_text"
       ],
       "description": "Optional content below the cards",
       "display_name": "Closing",
@@ -139,7 +139,7 @@
     },
     "header": {
       "component_whitelist": [
-        "heading_section"
+        "heading_group"
       ],
       "display_name": "Header",
       "id": "-vCmXgHrSKCMVKikVlX_3Q",
@@ -185,16 +185,16 @@
     "items": {
       "component_whitelist": [
         "basic_card",
-        "card_treatment",
         "featured_doctor_card",
         "simple_doctor_card",
         "thumbnail_card",
         "media_card",
         "audio_card",
-        "card_featured_image",
         "link_card",
         "stat",
-        "accordion_card"
+        "accordion_card",
+        "treatment_card",
+        "image_card"
       ],
       "display_name": "Items",
       "id": "8recBDQASA-aTaYhGijaxw",

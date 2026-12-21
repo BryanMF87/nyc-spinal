@@ -7,7 +7,7 @@
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
-  "name": "card_featured_image",
+  "name": "image_card",
   "preview_field": null,
   "preview_image": null,
   "preview_tmpl": null,

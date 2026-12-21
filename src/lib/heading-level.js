@@ -61,7 +61,7 @@ export function firstHeadingUid(bloks) {
 }
 
 // True if a list of bloks contains a Heading blok anywhere (e.g. directly, or
-// inside a heading_section or a column layout).
+// inside a heading_group or a column layout).
 export function containsHeading(bloks) {
   const walk = (x) => {
     if (Array.isArray(x)) return x.some(walk);
