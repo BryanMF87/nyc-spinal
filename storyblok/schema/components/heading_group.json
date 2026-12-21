@@ -59,7 +59,8 @@
       "component_denylist": [],
       "component_whitelist": [
         "heading",
-        "subheading"
+        "subheading",
+        "rich_text"
       ],
       "id": "4XN0E1UwSM2M2bdSkyHltA",
       "minimum": 1,

@@ -29,7 +29,7 @@
           "value": "[]"
         }
       ],
-      "pos": 8,
+      "pos": 9,
       "source": "internal",
       "type": "option",
       "use_uuid": true
@@ -41,7 +41,7 @@
         "images"
       ],
       "id": "nM2v_dCJS_O3yGU4EdaJgw",
-      "pos": 9,
+      "pos": 10,
       "translatable": true,
       "type": "asset"
     },
@@ -53,7 +53,7 @@
       "id": "9-kDbdYxSvygAyKMUW6DXA",
       "max_value": 100,
       "min_value": 0,
-      "pos": 10,
+      "pos": 11,
       "steps": 10,
       "type": "number",
       "use_uuid": true
@@ -83,9 +83,18 @@
           "value": "lg"
         }
       ],
-      "pos": 1,
+      "pos": 2,
       "type": "option",
       "use_uuid": true
+    },
+    "label": {
+      "description": "Only used to give a description of this section",
+      "display_name": "Label",
+      "id": "xgoxCL3hRJ6asd8sk3ySww",
+      "pos": 0,
+      "tooltip": true,
+      "translatable": true,
+      "type": "text"
     },
     "left_column": {
       "component_group_denylist": [],
@@ -96,7 +105,7 @@
       "component_tag_denylist": [],
       "component_tag_whitelist": [],
       "id": "qlqU1IiCTlS5tu-ob1VUZg",
-      "pos": 5,
+      "pos": 6,
       "restrict_components": true,
       "restrict_type": "groups",
       "type": "bloks"
@@ -126,7 +135,7 @@
           "value": "lg"
         }
       ],
-      "pos": 2,
+      "pos": 3,
       "type": "option",
       "use_uuid": true
     },
@@ -151,14 +160,14 @@
           "value": "70/30"
         }
       ],
-      "pos": 0,
+      "pos": 1,
       "type": "option",
       "use_uuid": true
     },
     "reverse_column": {
       "description": "Reverse column order when elements stack on small screens",
       "id": "wOYcSajgR-6sommvC9eLTg",
-      "pos": 4,
+      "pos": 5,
       "type": "boolean",
       "use_uuid": true
     },
@@ -171,7 +180,7 @@
       "component_tag_denylist": [],
       "component_tag_whitelist": [],
       "id": "rH5ehNrmSh-jsG6R6gN0iw",
-      "pos": 7,
+      "pos": 8,
       "restrict_components": true,
       "restrict_type": "groups",
       "type": "bloks"
@@ -201,7 +210,7 @@
           "value": "lg"
         }
       ],
-      "pos": 3,
+      "pos": 4,
       "type": "option",
       "use_uuid": true
     },
@@ -242,7 +251,7 @@
           "value": "py-24"
         }
       ],
-      "pos": 13,
+      "pos": 14,
       "tooltip": false,
       "type": "option",
       "use_uuid": true
@@ -257,7 +266,7 @@
         "reverse_column",
         "right_column_spacing"
       ],
-      "pos": 6,
+      "pos": 7,
       "type": "tab"
     },
     "tab-9836fd57-524f-467b-b544-4f6a5449d92b": {
@@ -271,7 +280,7 @@
         "width",
         "spacing_vertical"
       ],
-      "pos": 14,
+      "pos": 15,
       "type": "tab"
     },
     "text_align": {
@@ -295,7 +304,7 @@
           "value": "text-right"
         }
       ],
-      "pos": 11,
+      "pos": 12,
       "type": "option",
       "use_uuid": true
     },
@@ -331,7 +340,7 @@
           "value": "full"
         }
       ],
-      "pos": 12,
+      "pos": 13,
       "type": "option",
       "use_uuid": true
     }

@@ -29,7 +29,7 @@
           "value": "[]"
         }
       ],
-      "pos": 4,
+      "pos": 5,
       "source": "internal",
       "type": "option",
       "use_uuid": true
@@ -41,7 +41,7 @@
         "images"
       ],
       "id": "iLKl5rqtQA-MYaRTNaqyqQ",
-      "pos": 5,
+      "pos": 6,
       "translatable": true,
       "type": "asset"
     },
@@ -53,7 +53,7 @@
       "id": "D7gEaL5XShW7RPn2qXNM1g",
       "max_value": 100,
       "min_value": 0,
-      "pos": 6,
+      "pos": 7,
       "steps": 10,
       "type": "number",
       "use_uuid": true
@@ -66,28 +66,37 @@
       "id": "IK5f2Ij-SZ6JM4mZ0hTcmw",
       "maximum": 1,
       "minimum": 0,
-      "pos": 3,
+      "pos": 4,
       "restrict_components": true,
       "restrict_type": "",
       "type": "bloks"
     },
     "description": {
       "id": "3Gsbtm9bQw2VhKtez9KS9w",
-      "pos": 2,
+      "pos": 3,
       "translatable": true,
       "type": "textarea"
     },
     "heading": {
       "id": "PINyU4n9Q5WTRt3p9CSERQ",
-      "pos": 1,
+      "pos": 2,
       "translatable": true,
       "type": "text"
     },
     "image": {
       "id": "b8cD2FZBT8i2YTlXRorfsw",
-      "pos": 0,
+      "pos": 1,
       "translatable": true,
       "type": "asset"
+    },
+    "label": {
+      "description": "Only used to give a description of this section",
+      "display_name": "Label",
+      "id": "xyIEAKzKRwmtTJKa54GRag",
+      "pos": 0,
+      "tooltip": true,
+      "translatable": true,
+      "type": "text"
     },
     "spacing_vertical": {
       "default_value": "py-24",
@@ -126,7 +135,7 @@
           "value": "py-24"
         }
       ],
-      "pos": 9,
+      "pos": 10,
       "tooltip": false,
       "type": "option",
       "use_uuid": true
@@ -142,7 +151,7 @@
         "width",
         "spacing_vertical"
       ],
-      "pos": 10,
+      "pos": 11,
       "type": "tab"
     },
     "text_align": {
@@ -166,7 +175,7 @@
           "value": "text-right"
         }
       ],
-      "pos": 7,
+      "pos": 8,
       "type": "option",
       "use_uuid": true
     },
@@ -202,7 +211,7 @@
           "value": "full"
         }
       ],
-      "pos": 8,
+      "pos": 9,
       "type": "option",
       "use_uuid": true
     }

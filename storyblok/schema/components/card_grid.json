@@ -29,7 +29,7 @@
           "value": "[]"
         }
       ],
-      "pos": 9,
+      "pos": 10,
       "source": "internal",
       "type": "option",
       "use_uuid": true
@@ -41,7 +41,7 @@
         "images"
       ],
       "id": "cGx-inazSCSYNkOppmArVA",
-      "pos": 10,
+      "pos": 11,
       "translatable": true,
       "type": "asset"
     },
@@ -53,7 +53,7 @@
       "id": "vV-TdqHTTJKopRnfiM9sqw",
       "max_value": 100,
       "min_value": 0,
-      "pos": 11,
+      "pos": 12,
       "steps": 10,
       "type": "number",
       "use_uuid": true
@@ -67,7 +67,7 @@
       "description": "Optional content below the cards",
       "display_name": "Closing",
       "id": "usic0p45Stm8azB2TnHLUg",
-      "pos": 2,
+      "pos": 3,
       "restrict_components": true,
       "type": "bloks"
     },
@@ -77,7 +77,7 @@
       "id": "BwSTbJDVRsmVpqqgtNC0jg",
       "max_value": 4,
       "min_value": 1,
-      "pos": 6,
+      "pos": 7,
       "steps": 1,
       "type": "number"
     },
@@ -87,7 +87,7 @@
       "id": "vUrKOxEAR-2rjMSxLl-UKw",
       "max_value": 4,
       "min_value": 1,
-      "pos": 4,
+      "pos": 5,
       "steps": 1,
       "type": "number"
     },
@@ -97,7 +97,7 @@
       "id": "tqoo6514RpmRAHIOuL0vRg",
       "max_value": 4,
       "min_value": 1,
-      "pos": 5,
+      "pos": 6,
       "steps": 1,
       "type": "number"
     },
@@ -133,7 +133,7 @@
           "value": "xl"
         }
       ],
-      "pos": 15,
+      "pos": 16,
       "type": "option",
       "use_uuid": true
     },
@@ -143,8 +143,7 @@
       ],
       "display_name": "Header",
       "id": "-vCmXgHrSKCMVKikVlX_3Q",
-      "maximum": 1,
-      "pos": 0,
+      "pos": 1,
       "restrict_components": true,
       "type": "bloks"
     },
@@ -178,7 +177,7 @@
           "value": "gap-12"
         }
       ],
-      "pos": 7,
+      "pos": 8,
       "type": "option",
       "use_uuid": true
     },
@@ -198,9 +197,18 @@
       ],
       "display_name": "Items",
       "id": "8recBDQASA-aTaYhGijaxw",
-      "pos": 1,
+      "pos": 2,
       "restrict_components": true,
       "type": "bloks"
+    },
+    "label": {
+      "description": "Only used to give a description of this section",
+      "display_name": "Label",
+      "id": "uJOYS_e4RRWyjWLr2wxzUw",
+      "pos": 0,
+      "tooltip": true,
+      "translatable": true,
+      "type": "text"
     },
     "layout": {
       "default_value": "grid",
@@ -216,7 +224,7 @@
           "value": "stack"
         }
       ],
-      "pos": 3,
+      "pos": 4,
       "type": "option",
       "use_uuid": true
     },
@@ -257,7 +265,7 @@
           "value": "py-24"
         }
       ],
-      "pos": 14,
+      "pos": 15,
       "tooltip": false,
       "type": "option",
       "use_uuid": true
@@ -272,7 +280,7 @@
         "columns_desktop",
         "item_gap"
       ],
-      "pos": 8,
+      "pos": 9,
       "type": "tab"
     },
     "tab-fe9b9170-6aa0-4d4e-884d-eb27a23398af": {
@@ -287,7 +295,7 @@
         "spacing_vertical",
         "gap"
       ],
-      "pos": 16,
+      "pos": 17,
       "type": "tab"
     },
     "text_align": {
@@ -311,7 +319,7 @@
           "value": "text-right"
         }
       ],
-      "pos": 12,
+      "pos": 13,
       "type": "option",
       "use_uuid": true
     },
@@ -347,7 +355,7 @@
           "value": "full"
         }
       ],
-      "pos": 13,
+      "pos": 14,
       "type": "option",
       "use_uuid": true
     }

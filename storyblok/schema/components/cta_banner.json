@@ -17,7 +17,7 @@
       "default_value": "white",
       "display_name": "Box background",
       "id": "kd6iK7kdTBCsdN-w_cyFxg",
-      "pos": 0,
+      "pos": 1,
       "source": "internal",
       "type": "option",
       "use_uuid": true
@@ -39,7 +39,7 @@
           "value": "[]"
         }
       ],
-      "pos": 6,
+      "pos": 7,
       "source": "internal",
       "type": "option",
       "use_uuid": true
@@ -51,7 +51,7 @@
         "images"
       ],
       "id": "0ZaOb4j3T_yJHk0VQNhgVQ",
-      "pos": 7,
+      "pos": 8,
       "translatable": true,
       "type": "asset"
     },
@@ -63,7 +63,7 @@
       "id": "9jIQdLJMQeWFuKmiCezKNA",
       "max_value": 100,
       "min_value": 0,
-      "pos": 8,
+      "pos": 9,
       "steps": 10,
       "type": "number",
       "use_uuid": true
@@ -76,14 +76,23 @@
       "id": "dCg2g6xTSmSFolpJ5wZ8Ag",
       "maximum": 2,
       "minimum": 0,
-      "pos": 3,
+      "pos": 4,
       "restrict_components": true,
       "restrict_type": "",
       "type": "bloks"
     },
     "heading": {
       "id": "er12lJKmSCupe0goDlQ7Pg",
-      "pos": 1,
+      "pos": 2,
+      "translatable": true,
+      "type": "text"
+    },
+    "label": {
+      "description": "Only used to give a description of this section",
+      "display_name": "Label",
+      "id": "jCsC3BIsT1GLMlDdH-AzgQ",
+      "pos": 0,
+      "tooltip": true,
       "translatable": true,
       "type": "text"
     },
@@ -102,7 +111,7 @@
           "value": "centered"
         }
       ],
-      "pos": 4,
+      "pos": 5,
       "type": "option",
       "use_uuid": true
     },
@@ -143,7 +152,7 @@
           "value": "py-24"
         }
       ],
-      "pos": 11,
+      "pos": 12,
       "tooltip": false,
       "type": "option",
       "use_uuid": true
@@ -155,7 +164,7 @@
         "variant",
         "background"
       ],
-      "pos": 5,
+      "pos": 6,
       "type": "tab"
     },
     "tab-bb8f7ef7-b887-42c4-bd06-e37861ce5646": {
@@ -169,12 +178,12 @@
         "width",
         "spacing_vertical"
       ],
-      "pos": 12,
+      "pos": 13,
       "type": "tab"
     },
     "text": {
       "id": "3uPeJBnaRquSzIlyA--YHg",
-      "pos": 2,
+      "pos": 3,
       "translatable": true,
       "type": "textarea"
     },
@@ -199,7 +208,7 @@
           "value": "text-right"
         }
       ],
-      "pos": 9,
+      "pos": 10,
       "type": "option",
       "use_uuid": true
     },
@@ -235,7 +244,7 @@
           "value": "full"
         }
       ],
-      "pos": 10,
+      "pos": 11,
       "type": "option",
       "use_uuid": true
     }
