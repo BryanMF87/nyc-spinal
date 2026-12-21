@@ -2,7 +2,7 @@ import { storyblokEditable, StoryblokComponent } from "@storyblok/react";
 import { render } from "storyblok-rich-text-react-renderer";
 
 
-const HeadingSection = ({ blok }) => {
+const HeadingGroup = ({ blok }) => {
   const {
     headings = [],
     intro,
@@ -43,4 +43,4 @@ const HeadingSection = ({ blok }) => {
   );
 };
 
-export default HeadingSection;
+export default HeadingGroup;

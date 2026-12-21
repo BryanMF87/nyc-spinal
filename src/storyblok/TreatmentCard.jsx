@@ -3,7 +3,7 @@ import { storyblokEditable } from "@storyblok/react";
 import { sbImage } from "@/lib/sb-image";
 import { useHeadingTag } from "@/lib/heading-level";
 
-const CardTreatment = ({blok}) => {
+const TreatmentCard = ({blok}) => {
   const H = useHeadingTag("item"); // level follows the page structure
 
     const {
@@ -75,4 +75,4 @@ const CardTreatment = ({blok}) => {
 
 }
 
-export default CardTreatment;
+export default TreatmentCard;

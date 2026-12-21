@@ -2,7 +2,7 @@ import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
 import Heading from "./Heading";
 import { ContentBelow, useHeadingLevel } from "@/lib/heading-level";
 
-export default function SubSection({ blok }) {
+export default function AccordionContent({ blok }) {
 
   const {
     heading,

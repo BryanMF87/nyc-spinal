@@ -1,7 +1,7 @@
 import { storyblokEditable, StoryblokComponent } from "@storyblok/react";
 import { useHeadingTag } from "@/lib/heading-level";
 
-export default function MegaCTABanner({ blok }) {
+export default function CtaSection({ blok }) {
   const H = useHeadingTag("item"); // level follows the page structure
   const {
     heading,

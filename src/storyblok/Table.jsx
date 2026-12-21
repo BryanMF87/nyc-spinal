@@ -1,6 +1,6 @@
 import { storyblokEditable } from "@storyblok/react";
 
-const TableSection = ({ blok }) => {
+const Table = ({ blok }) => {
   const headers = (blok.table?.thead ?? []).map((head) => head.value).filter(Boolean);
   const label = headers.length ? `Table: ${headers.join(", ")}` : "Table";
 
@@ -48,4 +48,4 @@ const TableSection = ({ blok }) => {
   );
 };
 
-export default TableSection;
+export default Table;

@@ -1,7 +1,7 @@
 import { storyblokEditable, StoryblokComponent } from "@storyblok/react";
 
 
-export default function Layout2Columns ({ blok }) {
+export default function TwoColumns ({ blok }) {
 
     const {
         left_column,

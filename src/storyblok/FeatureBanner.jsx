@@ -1,5 +1,5 @@
 import { storyblokEditable, StoryblokComponent } from "@storyblok/react";
-import HeadingSection from "./HeadingSection";
+import HeadingGroup from "./HeadingGroup";
 
 export default function FeatureBanner({ blok }) {
   const { headings = [], features } = blok;
@@ -10,7 +10,7 @@ export default function FeatureBanner({ blok }) {
       className="bg-gradient rounded-3xl p-12 theme-dark surface-gradient"
     >
       {headings.length > 0 && (
-        <HeadingSection
+        <HeadingGroup
           blok={{
             headings: headings,
             alignment: "center",

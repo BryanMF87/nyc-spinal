@@ -3,7 +3,7 @@ import { storyblokEditable } from "@storyblok/react";
 import { sbImage } from "@/lib/sb-image";
 import { useHeadingTag } from "@/lib/heading-level";
 
-export default function CardFeaturedImage({ blok }) {
+export default function ImageCard({ blok }) {
   const H = useHeadingTag("item"); // level follows the page structure
   const { heading, text, image, decor } = blok;
 
