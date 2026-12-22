@@ -9,6 +9,10 @@ import { useHeadingTag } from "@/lib/heading-level";
 // <h1>, whatever its variant: variants only change how a heading looks.
 export const PageTitleContext = createContext(null);
 
+// True inside a Hero banner. Its titles and subtitles are one step larger on
+// phones; the same variants elsewhere keep their sizes. Tablet and up unchanged.
+export const HeroBannerContext = createContext(false);
+
 export default function Heading({
   blok,
   title,
@@ -28,6 +32,7 @@ export default function Heading({
   const resolvedColor = blok?.color || color || "inherit";
 
   const pageTitleUid = useContext(PageTitleContext);
+  const inHeroBanner = useContext(HeroBannerContext);
   const structuralTag = useHeadingTag(kind);
   // The hero's first Heading blok -> h1; every other heading follows the page structure.
   const isPageTitle = !!blok && !!pageTitleUid && blok._uid === pageTitleUid;
@@ -40,6 +45,7 @@ export default function Heading({
     "card": "text-xl font-bold leading-[135%]",
     "label": "text-base font-semibold leading-[135%] md:text-lg md:leading-[125%]",
   };
+  if (inHeroBanner) variants["section-hero"] = "text-4xl font-bold leading-[135%] md:text-5xl md:leading-[125%]";
 
   return (
     <Tag

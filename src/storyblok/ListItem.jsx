@@ -10,10 +10,10 @@ const ListItem = ({blok}) => {
     } = blok;
 
     return (
-        <div className={`flex items-center gap-3 text-left`}>
+        <div className={`flex items-start gap-3 text-left`}>
             <Icon 
                 icon={icon.icon}
-                className={`${icon_color} w-6 h-6`} 
+                className={`${icon_color} w-6 h-6 shrink-0`} 
             />
             <p className={text_color}>{label}</p>
         </div>

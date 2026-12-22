@@ -71,7 +71,7 @@ const ProcedureTemplate = ({blok}) => {
                     {blok?.procedure_info?.map((procedure) => (
                       <li key={procedure._uid} className="flex items-start gap-2">
                         <span className="text-blue-600 font-bold">•</span>
-                        <span className="text-gray-700">{procedure.text}</span>
+                        <span className="text-gray-700">{procedure.label || procedure.text}</span>
                       </li>
                     ))}
                   </ul>

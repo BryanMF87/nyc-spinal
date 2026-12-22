@@ -24,6 +24,7 @@
       "type": "bloks"
     },
     "for_who": {
+      "description": "Who is this procedure for?",
       "id": "aV84RX70S2-A65RWWLxS9Q",
       "pos": 6,
       "translatable": true,

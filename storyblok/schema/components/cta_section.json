@@ -31,15 +31,6 @@
       "translatable": true,
       "type": "text"
     },
-    "tab-390cb4ac-d93d-438e-9e06-dd64cda7437d": {
-      "display_name": "Style",
-      "id": "OQy0rNk9Q46eBt1kzadDfQ",
-      "keys": [
-        "variant"
-      ],
-      "pos": 5,
-      "type": "tab"
-    },
     "text": {
       "id": "3uPeJBnaRquSzIlyA--YHg",
       "pos": 2,

@@ -106,6 +106,8 @@
       "type": "bloks"
     },
     "heading": {
+      "description": "Short line shown just above the logos",
+      "display_name": "Logos caption",
       "id": "YmJe8u9SQyOBSjc53Wk6TQ",
       "pos": 1,
       "required": true,

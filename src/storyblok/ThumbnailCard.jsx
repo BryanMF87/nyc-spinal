@@ -10,7 +10,7 @@ const ThumbnailCard = ({ blok }) => {
           {...sbImage(blok.image.filename, { sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" })}
           loading="lazy"
           alt={blok.image.alt || ""}
-          className="w-full h-auto object-contain p-2 md:p-4 max-h-48 md:max-h-none rounded-[40px]"
+          className="w-full h-auto object-contain p-2 md:p-4 rounded-[40px]"
         />
 
         {blok.title && (

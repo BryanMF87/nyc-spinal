@@ -14,7 +14,7 @@ const LogoList = ({ blok }) => (
     <div {...storyblokEditable(blok)} className="mx-auto w-full">
       <Heading title={blok.heading} kind="item" variant="label" />
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 place-items-center gap-6 mt-4">
+      <div className="flex flex-col items-center gap-6 mt-4 sm:flex-row sm:flex-wrap sm:justify-center">
         {(blok.logos || []).map((logo) => (
           <div
             key={logo.id}
