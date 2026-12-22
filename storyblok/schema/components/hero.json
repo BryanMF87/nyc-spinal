@@ -10,13 +10,13 @@
   "is_nestable": true,
   "is_root": false,
   "name": "hero",
-  "preview_field": null,
+  "preview_field": "label",
   "preview_image": "//a.storyblok.com/f/286588373298994/x/8d947d83bf/hero-thumbnail.png",
   "preview_tmpl": null,
   "schema": {
     "background_image": {
       "id": "FxJfidSqRMmHPzQxnUeW4Q",
-      "pos": 0,
+      "pos": 1,
       "required": true,
       "translatable": true,
       "type": "asset"
@@ -29,32 +29,32 @@
       "component_tag_denylist": [],
       "component_tag_whitelist": [],
       "id": "HWetRlrlQ02Wxpd5p1q7kw",
-      "pos": 1,
+      "pos": 2,
       "restrict_components": true,
       "restrict_type": "groups",
       "type": "bloks"
     },
     "button_1_link": {
       "id": "3NWBbllNRfyqCxZ5xz8oNg",
-      "pos": 4,
+      "pos": 5,
       "translatable": true,
       "type": "multilink"
     },
     "button_1_text": {
       "id": "JSf2z0xHR1CM6_wHIAuFPw",
-      "pos": 3,
+      "pos": 4,
       "translatable": true,
       "type": "text"
     },
     "button_2_link": {
       "id": "04GsmQvLT8-Dmtypv1-VgA",
-      "pos": 6,
+      "pos": 7,
       "translatable": true,
       "type": "multilink"
     },
     "button_2_text": {
       "id": "99TLQqboRiqZ0BndIt8lLQ",
-      "pos": 5,
+      "pos": 6,
       "translatable": true,
       "type": "text"
     },
@@ -66,8 +66,17 @@
         "button_2_text",
         "button_2_link"
       ],
-      "pos": 2,
+      "pos": 3,
       "type": "section"
+    },
+    "label": {
+      "description": "Note for editors, shown under the block name in the layout; not shown on the page. Usually the section's heading.",
+      "display_name": "Label",
+      "id": "FNn78MU_SaCoztP8T5l3-A",
+      "pos": 0,
+      "required": false,
+      "translatable": false,
+      "type": "text"
     }
   }
 }

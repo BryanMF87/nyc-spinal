@@ -8,7 +8,7 @@
   "is_nestable": true,
   "is_root": false,
   "name": "logo_list",
-  "preview_field": null,
+  "preview_field": "label",
   "preview_image": null,
   "preview_tmpl": null,
   "schema": {
@@ -29,7 +29,7 @@
           "value": "[]"
         }
       ],
-      "pos": 3,
+      "pos": 4,
       "source": "internal",
       "type": "option",
       "use_uuid": true
@@ -41,7 +41,7 @@
         "images"
       ],
       "id": "snucznaMSmet8-GU1eaRdA",
-      "pos": 4,
+      "pos": 5,
       "translatable": true,
       "type": "asset"
     },
@@ -53,7 +53,7 @@
       "id": "Txirds3EQfqyX9rx_5ykwg",
       "max_value": 100,
       "min_value": 0,
-      "pos": 5,
+      "pos": 6,
       "steps": 10,
       "type": "number",
       "use_uuid": true
@@ -90,7 +90,7 @@
           "value": "xl"
         }
       ],
-      "pos": 9,
+      "pos": 10,
       "type": "option",
       "use_uuid": true
     },
@@ -101,7 +101,7 @@
       "display_name": "Header",
       "id": "qEXIjbEnRoKlaqse4KjRUQ",
       "maximum": 1,
-      "pos": 0,
+      "pos": 1,
       "restrict_components": true,
       "type": "bloks"
     },
@@ -109,23 +109,24 @@
       "description": "Short line shown just above the logos",
       "display_name": "Logos caption",
       "id": "YmJe8u9SQyOBSjc53Wk6TQ",
-      "pos": 1,
+      "pos": 2,
       "required": true,
       "translatable": true,
       "type": "text"
     },
     "label": {
-      "description": "Only used to give a description of this section",
+      "description": "Note for editors, shown under the block name in the layout; not shown on the page. Usually the section's heading.",
       "display_name": "Label",
       "id": "SYpuEwMpTBazQtBDeJv12Q",
       "pos": 0,
+      "required": false,
       "tooltip": true,
       "translatable": true,
       "type": "text"
     },
     "logos": {
       "id": "GbdK0yP7TXeQo4zlFdUQZA",
-      "pos": 2,
+      "pos": 3,
       "required": true,
       "translatable": true,
       "type": "multiasset"
@@ -167,7 +168,7 @@
           "value": "py-24"
         }
       ],
-      "pos": 8,
+      "pos": 9,
       "tooltip": false,
       "type": "option",
       "use_uuid": true
@@ -184,7 +185,7 @@
         "spacing_vertical",
         "gap"
       ],
-      "pos": 10,
+      "pos": 11,
       "type": "tab"
     },
     "text_align": {
@@ -208,7 +209,7 @@
           "value": "text-right"
         }
       ],
-      "pos": 6,
+      "pos": 7,
       "type": "option",
       "use_uuid": true
     },
@@ -244,7 +245,7 @@
           "value": "full"
         }
       ],
-      "pos": 7,
+      "pos": 8,
       "type": "option",
       "use_uuid": true
     }

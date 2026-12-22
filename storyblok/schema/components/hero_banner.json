@@ -8,7 +8,7 @@
   "is_nestable": true,
   "is_root": false,
   "name": "hero_banner",
-  "preview_field": null,
+  "preview_field": "label",
   "preview_image": "//a.storyblok.com/f/286588373298994/x/80015294a9/screenshot-2026-02-26-143746.png",
   "preview_tmpl": null,
   "schema": {
@@ -19,17 +19,26 @@
         "subheading"
       ],
       "id": "qHP-bgVmRGKojI3BmN_2kg",
-      "pos": 2,
+      "pos": 3,
       "restrict_components": true,
       "restrict_type": "",
       "type": "bloks"
     },
     "image": {
       "id": "maXGIaP7SAmKN_3TmrGvGA",
-      "pos": 0,
+      "pos": 1,
       "required": false,
       "translatable": true,
       "type": "asset"
+    },
+    "label": {
+      "description": "Note for editors, shown under the block name in the layout; not shown on the page. Usually the section's heading.",
+      "display_name": "Label",
+      "id": "nGu7pdMuQTKbJLi3WKbq-w",
+      "pos": 0,
+      "required": false,
+      "translatable": false,
+      "type": "text"
     },
     "opacity": {
       "decimals": 0,
@@ -70,7 +79,7 @@
           "value": "100"
         }
       ],
-      "pos": 1,
+      "pos": 2,
       "steps": 10,
       "type": "option",
       "use_uuid": true
@@ -82,7 +91,7 @@
         "image",
         "opacity"
       ],
-      "pos": 3,
+      "pos": 4,
       "type": "tab"
     }
   }

@@ -88,10 +88,11 @@
       "use_uuid": true
     },
     "label": {
-      "description": "Only used to give a description of this section",
+      "description": "Note for editors, shown under the block name in the layout; not shown on the page. Usually the section's heading.",
       "display_name": "Label",
       "id": "xgoxCL3hRJ6asd8sk3ySww",
       "pos": 0,
+      "required": false,
       "tooltip": true,
       "translatable": true,
       "type": "text"

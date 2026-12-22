@@ -8,7 +8,7 @@
   "is_nestable": true,
   "is_root": false,
   "name": "cta_banner",
-  "preview_field": null,
+  "preview_field": "label",
   "preview_image": null,
   "preview_tmpl": null,
   "schema": {
@@ -88,10 +88,11 @@
       "type": "text"
     },
     "label": {
-      "description": "Only used to give a description of this section",
+      "description": "Note for editors, shown under the block name in the layout; not shown on the page. Usually the section's heading.",
       "display_name": "Label",
       "id": "jCsC3BIsT1GLMlDdH-AzgQ",
       "pos": 0,
+      "required": false,
       "tooltip": true,
       "translatable": true,
       "type": "text"

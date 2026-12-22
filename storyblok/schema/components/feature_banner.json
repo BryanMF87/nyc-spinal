@@ -8,7 +8,7 @@
   "is_nestable": true,
   "is_root": false,
   "name": "feature_banner",
-  "preview_field": null,
+  "preview_field": "label",
   "preview_image": null,
   "preview_tmpl": null,
   "schema": {
@@ -29,7 +29,7 @@
           "value": "[]"
         }
       ],
-      "pos": 5,
+      "pos": 3,
       "source": "internal",
       "type": "option",
       "use_uuid": true
@@ -41,7 +41,7 @@
         "images"
       ],
       "id": "DWFOWfCiQAWtc5KMZx9Fxg",
-      "pos": 6,
+      "pos": 4,
       "translatable": true,
       "type": "asset"
     },
@@ -53,7 +53,7 @@
       "id": "I-WI0g8SR1GrGuUQy3xRWw",
       "max_value": 100,
       "min_value": 0,
-      "pos": 7,
+      "pos": 5,
       "steps": 10,
       "type": "number",
       "use_uuid": true
@@ -65,7 +65,7 @@
       ],
       "id": "o2OspdUmS4GbAoPmVC5Jsw",
       "maximum": 3,
-      "pos": 4,
+      "pos": 2,
       "restrict_components": true,
       "restrict_type": "",
       "type": "bloks"
@@ -84,10 +84,11 @@
       "type": "bloks"
     },
     "label": {
-      "description": "Only used to give a description of this section",
+      "description": "Note for editors, shown under the block name in the layout; not shown on the page. Usually the section's heading.",
       "display_name": "Label",
       "id": "0qsm0wT1TNyVTlEj8xhcaA",
       "pos": 0,
+      "required": false,
       "tooltip": true,
       "translatable": true,
       "type": "text"
@@ -129,7 +130,7 @@
           "value": "py-24"
         }
       ],
-      "pos": 10,
+      "pos": 8,
       "tooltip": false,
       "type": "option",
       "use_uuid": true
@@ -145,7 +146,7 @@
         "width",
         "spacing_vertical"
       ],
-      "pos": 11,
+      "pos": 9,
       "type": "tab"
     },
     "text_align": {
@@ -169,7 +170,7 @@
           "value": "text-right"
         }
       ],
-      "pos": 8,
+      "pos": 6,
       "type": "option",
       "use_uuid": true
     },
@@ -205,7 +206,7 @@
           "value": "full"
         }
       ],
-      "pos": 9,
+      "pos": 7,
       "type": "option",
       "use_uuid": true
     }
