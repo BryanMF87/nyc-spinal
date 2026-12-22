@@ -16,7 +16,6 @@ import Column from "@/storyblok/Column";
 import Columns from "@/storyblok/Columns";
 import Header from "@/storyblok/Header";
 import HeaderItem from "@/storyblok/HeaderItem";
-import Card from "@/storyblok/Card";
 import RichText from "@/storyblok/RichText";
 import Button from "@/storyblok/Button";
 import IconifyIcon from "@/storyblok/IconifyIcon";
@@ -104,7 +103,7 @@ const rawComponents = {
         audio_card: AudioCard,
         basic_card: BasicCard,
         button: Button,
-        card: Card,
+        card: BasicCard, // Phase 5: basic_card is renamed to card; both names work during the switch
         card_presentation: CardPresentation,
         card_publication: CardPublication,
         cta_banner: asSection(CtaBanner),
