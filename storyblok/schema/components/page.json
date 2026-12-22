@@ -21,7 +21,6 @@
       "component_whitelist": [
         "hero",
         "hero_banner",
-        "section_wrapper",
         "card_grid",
         "logo_list",
         "feature_banner",

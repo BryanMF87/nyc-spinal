@@ -55,18 +55,6 @@
       "type": "option",
       "use_uuid": true
     },
-    "meta_description": {
-      "id": "xS0iK6t4Q3CqQ5k2uRYLow",
-      "pos": 3,
-      "translatable": true,
-      "type": "textarea"
-    },
-    "meta_keywords": {
-      "id": "YTizVnmqSYWjsHX14bEVNg",
-      "pos": 4,
-      "translatable": true,
-      "type": "textarea"
-    },
     "non_surgical_options": {
       "description": "This is old data from the previous website, currently not displayed",
       "id": "qEqYD1X-RrOMxTLdxaQUAw",

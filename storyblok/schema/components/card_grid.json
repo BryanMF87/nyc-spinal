@@ -183,7 +183,6 @@
     },
     "items": {
       "component_whitelist": [
-        "basic_card",
         "featured_doctor_card",
         "simple_doctor_card",
         "thumbnail_card",
@@ -193,7 +192,8 @@
         "stat",
         "accordion_card",
         "treatment_card",
-        "image_card"
+        "image_card",
+        "card"
       ],
       "display_name": "Items",
       "id": "8recBDQASA-aTaYhGijaxw",

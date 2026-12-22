@@ -6,8 +6,8 @@ import { SectionLevel } from "@/lib/heading-level";
 
 // What every section looks like: background colour or image, width, vertical
 // spacing, gap and text alignment (the shared "Style" fields), plus the
-// heading-level rules. Section (section_wrapper) and every block that can sit
-// directly in a page body render through it, so they all look alike.
+// heading-level rules. Every block that can sit directly in a page body renders
+// through it, so they all look alike.
 
 // True inside a section, so a block that can be a section knows not to wrap
 // itself a second time.

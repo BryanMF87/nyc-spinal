@@ -1,212 +1,128 @@
 {
   "color": null,
-  "description": "A basic card component",
+  "description": "The most common card type to build with",
   "display_name": null,
-  "folder": "depreciated",
+  "folder": "NestableBlocks",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "card",
-  "preview_field": null,
-  "preview_image": null,
-  "preview_tmpl": null,
+  "preview_field": "heading",
+  "preview_image": "//a.storyblok.com/f/286588373298994/x/fccdb3773f/screenshot-2026-02-26-145359.png",
+  "preview_tmpl": "",
   "schema": {
     "background_color": {
       "datasource_slug": "background-colors",
       "default_value": "bg-white",
-      "id": "jLDxE6hBS-SuLjifKxGdCg",
-      "options": [
-        {
-          "_uid": "1ad540e0-45b6-4c90-b904-1781d36b2854",
-          "name": "none",
-          "value": "none"
-        },
-        {
-          "_uid": "85c2d175-df8c-425a-950b-515a1a569f81",
-          "name": "white",
-          "value": "white"
-        },
-        {
-          "_uid": "3ca20751-d611-466d-bc95-423886c03ef2",
-          "name": "light-blue",
-          "value": "lightBlue"
-        },
-        {
-          "_uid": "74e7a538-44c3-4178-9557-314db0fe6ced",
-          "name": "blue-gradient",
-          "value": "blueGradient"
-        }
-      ],
+      "id": "MEhoTZXpS_W1NFxA2G_9jg",
       "pos": 0,
-      "required": false,
       "source": "internal",
       "type": "option",
       "use_uuid": true
     },
     "body": {
-      "id": "xsvY9dwEQiWgYSE8l3zJzQ",
+      "component_group_denylist": [],
+      "component_group_whitelist": [
+        "9425d90e-1760-4e41-8e19-2347e9ba2889",
+        "28e61d71-7742-4ac5-a3b5-6336797a7acc"
+      ],
+      "component_tag_denylist": [],
+      "component_tag_whitelist": [],
+      "id": "2U-NV52gRNixLxPcfmQiMw",
       "pos": 6,
+      "restrict_components": true,
+      "restrict_type": "groups",
       "type": "bloks"
     },
-    "image": {
-      "description": "",
-      "filetypes": [
-        "images",
-        "videos"
+    "heading": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "heading"
       ],
-      "id": "PpdwKAcHRreQeQ5C6WgOhA",
+      "id": "WOMpfUTbSj-2Mh0fgyA4mQ",
+      "maximum": 1,
+      "minimum": 0,
       "pos": 5,
+      "required": false,
+      "restrict_components": true,
+      "restrict_type": "",
       "translatable": true,
-      "type": "asset"
+      "type": "text"
     },
-    "image_height": {
-      "default_value": "lg",
-      "id": "f8eM6se0TBy1WyliFnh4fQ",
+    "heading_size": {
+      "default_value": "card",
+      "display_name": "Heading size",
+      "id": "W2-7-OFURXmkroYpmSt0cg",
       "options": [
         {
-          "_uid": "dbfeea61-5531-4fc6-8c01-ed0412e3826c",
-          "name": "sm",
-          "value": "sm"
+          "name": "card",
+          "value": "card"
         },
         {
-          "_uid": "ef4efea6-9d10-40bd-b72e-1d7b576796bc",
-          "name": "lg",
-          "value": "lg"
+          "name": "section",
+          "value": "section"
         }
       ],
-      "pos": 9,
+      "pos": 8,
       "type": "option",
       "use_uuid": true
     },
-    "padding": {
-      "default_value": "p-6",
-      "description": "The spacing around your content",
-      "id": "96X_LQPCRsWnaEXuctiZ2g",
+    "icon": {
+      "component_denylist": [],
+      "component_whitelist": [
+        "icon"
+      ],
+      "field_type": "Iconify-plugin",
+      "id": "Xl_EtL17So6mh0zQ-ivNWw",
+      "maximum": 1,
+      "minimum": 0,
+      "options": [],
+      "pos": 4,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "custom"
+    },
+    "layout": {
+      "default_value": "default",
+      "id": "DnMiG_lATb66xx7w8L-fdA",
       "options": [
         {
-          "_uid": "8247a227-508c-4d0a-b4c1-67301d11460b",
-          "name": "none",
-          "value": "p-0"
+          "_uid": "4675b8c5-357a-4703-9cb3-a6ca36283b5f",
+          "name": "default",
+          "value": "default"
         },
         {
-          "_uid": "db869d0a-8587-4c4b-8519-e135e2eceeca",
-          "name": "small",
-          "value": "p-4"
+          "_uid": "9b0f1fd6-5cad-4197-9e30-f01bb3f51c1d",
+          "name": "stack icon",
+          "value": "stack icon"
         },
         {
-          "_uid": "6c18819a-781b-44f7-8620-dded4cfa648c",
-          "name": "medium",
-          "value": "p-6"
-        },
-        {
-          "_uid": "59d5ea23-bd5f-49d7-a69e-0bad00e84cff",
-          "name": "large",
-          "value": "p-8"
+          "_uid": "6c1bece3-5d0f-4c14-89af-762dd1b9c36d",
+          "name": "indent body",
+          "value": "indent body"
         }
       ],
       "pos": 1,
-      "required": false,
-      "type": "option",
-      "use_uuid": true
-    },
-    "rounding": {
-      "default_value": "xxl",
-      "id": "vrwIYiT_RX2JLXGV6LFPSg",
-      "options": [
-        {
-          "_uid": "7e907aba-f7bd-4218-9f0f-5e7cf299005b",
-          "name": "none",
-          "value": "none"
-        },
-        {
-          "_uid": "0063bb85-03ab-4549-9aa6-aab04a1f233e",
-          "name": "sm",
-          "value": "sm"
-        },
-        {
-          "_uid": "2b1551f6-9a8c-4a44-b62a-3ff650c70bb1",
-          "name": "md",
-          "value": "md"
-        },
-        {
-          "_uid": "cb4efc04-a0f3-40fa-baae-7e24bd1624fb",
-          "name": "lg",
-          "value": "lg"
-        },
-        {
-          "_uid": "b040b82b-9efa-4b79-84a1-d1172dcad54d",
-          "name": "xxl",
-          "value": "xxl"
-        }
-      ],
-      "pos": 3,
       "type": "option",
       "use_uuid": true
     },
     "shadow": {
       "default_value": true,
-      "description": "Choose if your card has a border shadow or not",
-      "id": "2yQQ-ukiRMaUMwDXJgpNmw",
-      "pos": 4,
+      "id": "8xaInX5gRS6I_S01wBpQtA",
+      "pos": 2,
       "type": "boolean"
     },
-    "spacing": {
-      "default_value": "xs",
-      "description": "Internal spacing between elements",
-      "id": "8sx5_tVqSVu8W_5U9KVINA",
-      "options": [
-        {
-          "_uid": "d274b5d1-224a-49fe-95fb-9d02b80886ec",
-          "name": "none",
-          "value": "none"
-        },
-        {
-          "_uid": "1eb05d65-18ad-423f-8d86-9dd0b8cadbb8",
-          "name": "xs",
-          "value": "xs"
-        },
-        {
-          "_uid": "5da4fc6d-3ff4-4d2c-8fb7-53bc6414352d",
-          "name": "sm",
-          "value": "sm"
-        },
-        {
-          "_uid": "d1a11ce6-1683-4f6c-9058-5c90267b6e0b",
-          "name": "md",
-          "value": "md"
-        },
-        {
-          "_uid": "9eb7a2af-c34b-4294-b86f-6a7cb27da9c6",
-          "name": "lg",
-          "value": "lg"
-        }
-      ],
-      "pos": 2,
-      "type": "option",
-      "use_uuid": true
-    },
-    "tab-4a16967e-544c-432b-9867-b6b642548a15": {
-      "display_name": "Image",
-      "id": "ShaWflRMQyuYZ7a2QlSKFQ",
+    "tab-b929b4da-5042-48fe-a3cd-c3db8ba3cabc": {
+      "display_name": "Style",
+      "id": "uSm02lBCSP6jzcPbi6PKvA",
       "keys": [
-        "image",
-        "image_height"
+        "layout",
+        "shadow",
+        "background_color",
+        "heading_size"
       ],
       "pos": 7,
-      "type": "tab"
-    },
-    "tab-5fb9fb82-5a6b-4a52-be50-27121a61fd08": {
-      "display_name": "Styling",
-      "id": "X7n7glprSlK-UCcSGmH9CA",
-      "keys": [
-        "background_color",
-        "padding",
-        "shadow",
-        "rounding",
-        "spacing"
-      ],
-      "pos": 8,
       "type": "tab"
     }
   }

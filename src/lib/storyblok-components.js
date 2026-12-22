@@ -12,8 +12,6 @@ import AppointmentPage from "@/templates/Appointment";
 import ConditionTemplate from "@/storyblok/ConditionTemplate";
 import ProcedureTemplate from "@/storyblok/ProcedureTemplate";
 import Page from "@/storyblok/Page";
-import Column from "@/storyblok/Column";
-import Columns from "@/storyblok/Columns";
 import Header from "@/storyblok/Header";
 import HeaderItem from "@/storyblok/HeaderItem";
 import RichText from "@/storyblok/RichText";
@@ -28,7 +26,6 @@ import AudioCard from "@/storyblok/AudioCard";
 import Table from "@/storyblok/Table";
 import AccordionCard from "@/storyblok/AccordionCard";
 import FeaturedCard from "@/storyblok/FeaturedCard";
-import SectionWrapper from "@/storyblok/SectionWrapper";
 import SubMenuItem from "@/storyblok/SubMenuItem";
 import Footer from "@/storyblok/Footer";
 import FooterLocation from "@/storyblok/FooterLocation";
@@ -39,8 +36,6 @@ import TreatmentCard from "@/storyblok/TreatmentCard";
 import TwoColumns from "@/storyblok/TwoColumns";
 import ImageCard from "@/storyblok/ImageCard";
 import StatItem from "@/storyblok/StatItem";
-import CardPresentation from "@/storyblok/CardPresentation";
-import CardPublication from "@/storyblok/CardPublication";
 import SEO from "@/storyblok/SEO";
 import Map from "@/storyblok/Map";
 import Heading from "@/storyblok/Heading";
@@ -59,7 +54,6 @@ import CtaSection from "@/storyblok/CtaSection";
 import FeatureBanner from "@/storyblok/FeatureBanner";
 import ListItem from "@/storyblok/ListItem";
 import MediaBlock from "@/storyblok/MediaBlock";
-import SectionCard from "@/storyblok/SectionCard";
 import CardGrid from "@/storyblok/CardGrid";
 import { asSection } from "@/storyblok/SectionShell";
 
@@ -85,13 +79,10 @@ const rawComponents = {
     // Page building components
 
       // Sections
-        section_wrapper: SectionWrapper,
         card_grid: CardGrid,
         accordion_content: AccordionContent,
 
       // Layouts
-        column: Column, // deprecated
-        columns: Columns, // deprecated
         grid: Grid,
         two_columns: asSection(TwoColumns), // also a section when placed in a page body
 
@@ -101,11 +92,8 @@ const rawComponents = {
         accordion_card: AccordionCard,
         accordion_group: AccordionGroup,
         audio_card: AudioCard,
-        basic_card: BasicCard,
         button: Button,
-        card: BasicCard, // Phase 5: basic_card is renamed to card; both names work during the switch
-        card_presentation: CardPresentation,
-        card_publication: CardPublication,
+        card: BasicCard, // the Card block (technical name `card`; was basic_card until 2026-12-22)
         cta_banner: asSection(CtaBanner),
         feature_banner: asSection(FeatureBanner),
         featured_card: asSection(FeaturedCard),
@@ -126,7 +114,6 @@ const rawComponents = {
         cta_section: CtaSection,
         link_card: LinkCard,
         rich_text: RichText,
-        section_card: SectionCard,
         seo: SEO,
         simple_doctor_card: SimpleDoctorCard,
         social_icon: SocialIcon,

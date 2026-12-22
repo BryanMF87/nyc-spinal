@@ -34,11 +34,13 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 - [x] **Footer "Sitemap" link** pointed to `nyspinaldisorders.com/api/sitemap.xml` (404); now `/sitemap.xml` (published 2026-12-18).
 - [ ] **Accessibility statement:** do not change without the client's law team. See docs/handoff/ACCESSIBILITY_STATEMENT_REVIEW.md and the handoff checklist in docs/NEXTJS_MIGRATION_PLAN.md.
 
-- [ ] **Storyblok content model audit and clean-up (paused).** Unused components deleted 2026-12-18; plan, decisions and findings in docs/STORYBLOK_CONTENT_AUDIT.md:
-  - replace the general Section block (`section_wrapper`, 27 uses on 19 pages) with purpose-built section blocks that look identical, then retire it
-  - delete the 32 unused components (and their dead React code)
-  - put every block in a folder that scopes where editors can add it
-  - 5 questions to settle first
+- [ ] **Storyblok content model audit and clean-up (Phases 1–5 done 2026-12-22).** Plan, decisions and progress in docs/STORYBLOK_CONTENT_AUDIT.md:
+  - [x] the general Section block (`section_wrapper`) replaced by purpose-built section blocks on all 19 pages, then deleted
+  - [x] unused and merged blocks deleted; `basic_card` renamed to `card`
+  - [ ] Phase 6: a label as the first field of every section block; folders that scope where editors can add each block; display names, preview text, help text and thumbnails
+  - [ ] decide whether to flatten section headers (one nesting level less)
+
+- [ ] **Condition and procedure pages can't be clicked in the Visual Editor.** Their templates (`ConditionTemplate.jsx`, `ProcedureTemplate.jsx`) render the content type's fields directly and have no `storyblokEditable` markers, so clicking the preview selects nothing on these 64 pages (editing in the side panel works). Add the markers to the template's root and field areas.
 
 - [x] **Images served at full upload size.** Done in the Next.js migration (Phase 3): `src/lib/sb-image.js` resizes Storyblok images through Storyblok's image service, with `srcset`/`sizes` and lazy loading. Home went from 9.2 MB of images to 586 KB, About from 4.9 MB to 531 KB. It also fixed `../images/` paths that broke on the new trailing-slash URLs (condition pages and All Procedures).
 - [ ] **`@storyblok/react` 5.4.4 → 5.4.23: tried and rolled back (2026-12-16).** It fixes no audit finding (the 3 remaining all come from the `postcss` copy inside Next 15), and its newer `@storyblok/js` adds a moderate `css-what` chain through `@storyblok/richtext`, which this site doesn't use. Revisit with the SDK v8 / Next 16 upgrade.

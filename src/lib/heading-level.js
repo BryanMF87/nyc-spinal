@@ -4,8 +4,8 @@
 //
 // Two levels are tracked at every point of the page:
 //   title: section titles: the Heading blok an editor places, and components
-//          whose heading uses the "section" style (SectionCard, CTABanner,
-//          SubSection), which sit side by side with Heading bloks in layouts
+//          whose heading uses the "section" style (a Card set to the section
+//          heading size, CTA banner, Accordion content), which sit side by side with Heading bloks in layouts
 //   item:  headings of things listed in a section (cards, accordion items)
 // At the top of a page both are 2 (the page title in the hero is the only h1).
 //   <SectionLevel bloks={body}>   a section: if its body has a Heading blok,
@@ -33,7 +33,7 @@ export function useHeadingTag(kind = "title") {
 
 const levelsFor = (title, bloks) => ({ title: clamp(title), item: clamp(containsHeading(bloks) ? title + 1 : title) });
 
-// A section (e.g. section_wrapper) in the parent's flow.
+// A section (e.g. a Card grid in a page body) in the parent's flow.
 export function SectionLevel({ bloks, children }) {
   const parent = useContext(HeadingLevelContext);
   return <HeadingLevelContext.Provider value={levelsFor(parent.item, bloks)}>{children}</HeadingLevelContext.Provider>;
