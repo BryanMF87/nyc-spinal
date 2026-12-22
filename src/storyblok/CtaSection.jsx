@@ -16,7 +16,7 @@ export default function CtaSection({ blok }) {
     >
       <div className="absolute inset-0 bg-gradient-to-r from-[#003666] via-[#0062B1] to-sky-800 opacity-90" />
 
-      <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
+      <div className="relative max-w-4xl mx-auto px-4 text-left md:text-center text-white">
         {heading && (
           <H className="text-white text-4xl md:text-5xl font-bold mb-8">
             {heading}

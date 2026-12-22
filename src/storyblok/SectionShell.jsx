@@ -46,13 +46,17 @@ export default function SectionShell({ blok, bloks, children, useGap = true }) {
   } = blok;
 
   const themeClass = getThemeClass(background_color);
+  // Centred text is centred from tablet up and left-aligned on phones (below 768px),
+  // where long centred lines are hard to read. Captions that belong to a centred
+  // picture or logo row stay centred at every size.
+  const alignClass = text_align === "text-center" ? "text-left md:text-center" : text_align;
   const widthClass = widthOptions[width];
   const gapClass = useGap ? gapOptions[gap] : "";
 
   return (
     <section
         {...storyblokEditable(blok)}
-        className={`relative w-full overflow-hidden ${background_color} ${themeClass} ${text_align}`}
+        className={`relative w-full overflow-hidden ${background_color} ${themeClass} ${alignClass}`}
     >
 
       {/* Background layer */}

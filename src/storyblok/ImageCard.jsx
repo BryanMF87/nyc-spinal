@@ -26,7 +26,7 @@ export default function ImageCard({ blok }) {
 
             <div className="absolute inset-0 bg-gradient-to-t from-[#003666]/50 to-transparent rounded-2xl" />
 
-            <div className="darkmode absolute bottom-0 left-0 right-0 p-8 text-center">
+            <div className="darkmode absolute bottom-0 left-0 right-0 p-8 text-left md:text-center">
               <H className="text-3xl md:text-4xl font-bold text-white mb-4">{heading}</H>
               <div className="text-white">{render(text)}</div>
             </div>

@@ -13,7 +13,7 @@ const HeadingGroup = ({ blok }) => {
 
   const alignmentClasses = {
     left: "text-left",
-    center: "text-center max-w-4xl mx-auto",
+    center: "text-left md:text-center max-w-4xl mx-auto", // left on phones
   };
 
   const gapClass = {

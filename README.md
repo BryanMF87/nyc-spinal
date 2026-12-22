@@ -165,6 +165,9 @@ To add an icon in Storyblok, add an `iconBlok` to any blocks field and pick an i
 
 # Design
 
+## Text alignment on phones
+"Centred" means centred from tablet width up (768 px) and left-aligned on phones, where long centred lines are hard to read. Editors keep the same options; the code maps them: the section Text alignment setting (`SectionShell`), Heading group and Rich text alignment, CTA section, Image card, and the CTA boxes in the condition and procedure templates (their buttons follow the text). **Always centred:** captions that belong to a centred picture or logo row (Media block caption, Thumbnail card title, Logo list caption) and the CTA banner box. Treatment cards are left-aligned at every size. Decided 2026-12-22.
+
 ## Color design tokens
 - Storyblok holds color datasources for text and background options, which map to custom CSS colors.
 - `src/globals.css` holds the custom colors in `@layer utilities` (brand-specific, not Tailwind-native).

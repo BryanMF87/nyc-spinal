@@ -68,12 +68,12 @@ const ConditionTemplate = ({blok}) => {
         }
 
 
-        <div className="bg-gradient-to-r from-[#003666] to-[#0062B1] rounded-xl shadow-lg p-12 text-center">
+        <div className="bg-gradient-to-r from-[#003666] to-[#0062B1] rounded-xl shadow-lg p-12 text-left md:text-center">
           <h2 className="text-3xl font-bold text-white mb-6">Patient-Centered Approach</h2>
           <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
             Our dedicated team of board-certified orthopedic spine physicians at New York Center for Spinal Disorders works together to guide you every step of the way, always prioritizing your comfort and well-being.
           </p>
-          <div className="flex flex-col sm:flex-row justify-center gap-4">
+          <div className="flex flex-col sm:flex-row md:justify-center gap-4">
             <a href="tel:+12122493840" className="inline-flex items-center justify-center px-8 py-4 bg-white text-blue-900 rounded-full font-bold hover:bg-blue-100 transition duration-300">
               <Phone className="w-5 h-5 mr-2" />
               Call Now

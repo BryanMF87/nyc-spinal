@@ -118,12 +118,12 @@ const ProcedureTemplate = ({blok}) => {
 
 
         
-        <div className="bg-gradient-to-r from-[#003666] to-[#0062B1] rounded-xl shadow-lg p-12 text-center">
+        <div className="bg-gradient-to-r from-[#003666] to-[#0062B1] rounded-xl shadow-lg p-12 text-left md:text-center">
             <h2 className="text-3xl font-bold text-white mb-6">Ready to Take the Next Step?</h2>
             <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
                 Let our board-certified orthopedic spine physicians guide you through your treatment journey.
             </p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
+            <div className="flex flex-col sm:flex-row md:justify-center gap-4">
             <a href="tel:+12122493840" className="inline-flex items-center justify-center px-8 py-4 bg-white text-blue-900 rounded-full font-bold hover:bg-blue-100 transition duration-300">
                 <Phone className="w-5 h-5 mr-2" />
                 Call Now

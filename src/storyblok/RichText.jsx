@@ -43,7 +43,7 @@ const RichText = ({ blok }) => {
 
    const alignClass =
     text_align === "text-center"
-      ? "text-center mx-auto"
+      ? "text-left md:text-center mx-auto" // left on phones
       : text_align || "text-left";
 
   return (

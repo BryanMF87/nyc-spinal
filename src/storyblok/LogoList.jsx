@@ -11,7 +11,7 @@ const LogoList = ({ blok }) => (
       <StoryblokComponent blok={h} key={h._uid} />
     ))}
 
-    <div {...storyblokEditable(blok)} className="mx-auto w-full">
+    <div {...storyblokEditable(blok)} className="mx-auto w-full text-center">
       <Heading title={blok.heading} kind="item" variant="label" />
 
       <div className="flex flex-col items-center gap-6 mt-4 sm:flex-row sm:flex-wrap sm:justify-center">
