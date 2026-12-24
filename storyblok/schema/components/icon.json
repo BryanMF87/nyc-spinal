@@ -1,8 +1,8 @@
 {
   "color": null,
   "description": "Your basic icon component",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Icon",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,

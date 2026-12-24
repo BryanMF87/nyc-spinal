@@ -1,15 +1,15 @@
 {
   "color": "var(--sb-color-accent-background-pink-lace)",
   "description": "Create up to 4 columns of content that wrap",
-  "display_name": null,
-  "folder": "LayoutBlocks",
+  "display_name": "Grid",
+  "folder": "Elements",
   "icon": "layout-panel-top",
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "grid",
   "preview_field": null,
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/9593317277/grid-thumbnail.png",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/d45e665fc5/block-grid.png",
   "preview_tmpl": null,
   "schema": {
     "columns_desktop": {

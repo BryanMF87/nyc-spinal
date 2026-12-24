@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A page listing all conditions treated",
-  "display_name": null,
-  "folder": "PageTemplateBlocks",
+  "display_name": "Conditions page",
+  "folder": "Sections",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "conditions_page",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "headline",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/0632dc519f/block-conditions-page.png",
   "preview_tmpl": null,
   "schema": {
     "button_text": {

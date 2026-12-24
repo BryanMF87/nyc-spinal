@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A huge call to action banner",
-  "display_name": "Mega CTA Banner",
-  "folder": "NestableBlocks",
+  "display_name": "CTA section",
+  "folder": "Sections",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "cta_section",
   "preview_field": "label",
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/f539e11a27/screenshot-2026-02-26-145605.png",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/99f9ac5094/block-cta-section.png",
   "preview_tmpl": null,
   "schema": {
     "buttons": {

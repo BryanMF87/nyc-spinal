@@ -1,3 +1,5 @@
+import { storyblokEditable } from "@storyblok/react";
+
 export default function Map({ blok }) {
     
   const heightMap = {
@@ -13,6 +15,7 @@ export default function Map({ blok }) {
 
   return (
     <div
+      {...storyblokEditable(blok)}
       className={`bg-white rounded-2xl shadow-lg ${paddingClass} ${heightClass} focus-within:ring-2 focus-within:ring-[#0062B1] focus-within:ring-offset-2`}
     >
       <iframe

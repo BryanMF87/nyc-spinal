@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A card detailing a condition or service",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Treatment card",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "treatment_card",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "title",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/734bc13611/block-treatment-card.png",
   "preview_tmpl": null,
   "schema": {
     "image": {

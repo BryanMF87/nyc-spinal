@@ -1,20 +1,29 @@
 {
   "color": null,
   "description": "Groups of content inside of a section component",
-  "display_name": null,
-  "folder": "LayoutBlocks",
+  "display_name": "Accordion content",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "accordion_content",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "heading",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/754d59e096/block-accordion-content.png",
   "preview_tmpl": null,
   "schema": {
     "body": {
+      "component_group_whitelist": [],
+      "component_whitelist": [
+        "rich_text",
+        "table",
+        "card",
+        "grid"
+      ],
       "id": "TJhxbujwSveVKN-fH3cSqQ",
       "pos": 1,
+      "restrict_components": true,
+      "restrict_type": "",
       "type": "bloks"
     },
     "heading": {

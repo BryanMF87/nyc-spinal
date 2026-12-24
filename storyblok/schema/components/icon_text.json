@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A card list component that displays an icon with text",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Icon text",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "icon_text",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "heading",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/c63a8dae8c/block-icon-text.png",
   "preview_tmpl": null,
   "schema": {
     "heading": {

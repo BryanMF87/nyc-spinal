@@ -1,8 +1,8 @@
 {
   "color": null,
   "description": "A template for all procedures",
-  "display_name": null,
-  "folder": null,
+  "display_name": "Procedure",
+  "folder": "Content types",
   "icon": null,
   "internal_tags": [],
   "is_nestable": false,

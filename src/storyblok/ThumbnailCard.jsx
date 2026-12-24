@@ -1,8 +1,11 @@
+import { storyblokEditable } from "@storyblok/react";
+
 import { sbImage } from "@/lib/sb-image";
 const ThumbnailCard = ({ blok }) => {
   if (blok.card_background) {
     return (
       <div
+        {...storyblokEditable(blok)}
         key={blok._uid}
         className="bg-white rounded-2xl shadow-lg overflow-hidden"
       >
@@ -27,6 +30,7 @@ const ThumbnailCard = ({ blok }) => {
   // default / simple thumbnail
   return (
     <div
+      {...storyblokEditable(blok)}
       key={blok._uid}
       className="flex flex-col items-center"
     >

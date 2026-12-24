@@ -1,3 +1,4 @@
+import { storyblokEditable } from "@storyblok/react";
 import { useState } from 'react';
 import Link from "next/link";
 import { Search, ChevronRight } from 'lucide-react';
@@ -47,7 +48,7 @@ const AllProcedures = ({ blok }) => {
   );
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white overflow-x-hidden">
+    <div {...storyblokEditable(blok)} className="min-h-screen bg-gradient-to-b from-blue-50 to-white overflow-x-hidden">
       <div className="relative h-[40vh] bg-gradient-to-r from-[#003666] to-[#0062B1]">
         <div className="absolute inset-0">
           <img

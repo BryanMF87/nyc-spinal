@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "Multiple accordion tabs but only one content body shown",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Accordion group",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "accordion_group",
   "preview_field": null,
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/ba9c19a86d/accordion-group.png",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/f810e6e3ea/block-accordion-group.png",
   "preview_tmpl": null,
   "schema": {
     "body": {

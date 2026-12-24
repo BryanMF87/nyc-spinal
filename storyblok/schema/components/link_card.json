@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A card that acts as a clickable link",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Link card",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "link_card",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "heading",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/710403f27d/block-link-card.png",
   "preview_tmpl": null,
   "schema": {
     "heading": {

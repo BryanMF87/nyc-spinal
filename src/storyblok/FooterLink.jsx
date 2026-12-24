@@ -1,3 +1,4 @@
+import { storyblokEditable } from "@storyblok/react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { storyHref } from "@/lib/links";
@@ -23,7 +24,7 @@ const FooterLink = ({ blok }) => {
     const href = storyHref(link.cached_url);
 
     return (
-      <Link href={href} className={baseClasses}>
+      <Link {...storyblokEditable(blok)} href={href} className={baseClasses}>
         {content}
       </Link>
     );
@@ -35,6 +36,7 @@ const FooterLink = ({ blok }) => {
 
     return (
       <a
+        {...storyblokEditable(blok)}
         href={href}
         target={link.target || "_blank"}
         rel="noopener noreferrer"

@@ -1,20 +1,21 @@
 {
   "color": null,
   "description": "",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Featured card",
+  "folder": "Sections",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "featured_card",
   "preview_field": "label",
-  "preview_image": null,
+  "preview_image": "https://a.storyblok.com/f/296154492299094/11aac4b381/block-featured-card.png",
   "preview_tmpl": null,
   "schema": {
     "background_color": {
       "datasource_slug": "background-colors",
       "default_value": "bg-light-gray",
+      "description": "Colour behind the whole section.",
       "display_name": "Section background",
       "id": "BfJJwBVHSCeEYLs1-p5OIg",
       "options": [
@@ -35,7 +36,7 @@
       "use_uuid": true
     },
     "background_image": {
-      "description": "optional",
+      "description": "Optional image behind the whole section, over the background colour.",
       "display_name": "Section background image",
       "filetypes": [
         "images"
@@ -48,7 +49,7 @@
     "background_image_opacity": {
       "decimals": 0,
       "default_value": "100",
-      "description": "Adjust opacity to blend the background image into the background",
+      "description": "How strongly the background image shows (0–100). Lower values blend it into the background colour.",
       "display_name": "Background image opacity",
       "id": "D7gEaL5XShW7RPn2qXNM1g",
       "max_value": 100,
@@ -101,7 +102,7 @@
     },
     "spacing_vertical": {
       "default_value": "py-24",
-      "description": "Control spacing size on the top/bottom",
+      "description": "Space above and below the section.",
       "display_name": "Vertical spacing",
       "id": "D5sncFdpQWCRL8KUUHoouA",
       "options": [
@@ -157,6 +158,7 @@
     },
     "text_align": {
       "default_value": "text-center",
+      "description": "Alignment of the section's text. Centred text is left-aligned on phones.",
       "display_name": "Text alignment",
       "id": "CiFJaUXPRZCmqQzB6iuGNQ",
       "options": [
@@ -182,7 +184,7 @@
     },
     "width": {
       "default_value": "default",
-      "description": "Control the max width of this content",
+      "description": "Maximum width of the section's content.",
       "display_name": "Width",
       "id": "opC1-mj-STyHt6KhHiXAdQ",
       "options": [

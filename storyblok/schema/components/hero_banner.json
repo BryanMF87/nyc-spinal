@@ -2,14 +2,14 @@
   "color": null,
   "description": "Add a main banner to the top of your page with this block",
   "display_name": "Hero banner",
-  "folder": "NestableBlocks",
+  "folder": "Sections",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "hero_banner",
   "preview_field": "label",
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/80015294a9/screenshot-2026-02-26-143746.png",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/73a58da62e/block-hero-banner.png",
   "preview_tmpl": null,
   "schema": {
     "body": {

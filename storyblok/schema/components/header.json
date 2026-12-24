@@ -2,14 +2,14 @@
   "color": null,
   "description": "The nav bar at the top of the website",
   "display_name": "Header",
-  "folder": "GlobalBlocks",
+  "folder": "Globals",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": true,
   "name": "header",
   "preview_field": null,
-  "preview_image": null,
+  "preview_image": "https://a.storyblok.com/f/296154492299094/cc6a46103a/block-header.png",
   "preview_tmpl": null,
   "schema": {
     "logo": {

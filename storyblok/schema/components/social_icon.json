@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A social media icon that links to an external site",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Social icon",
+  "folder": "Globals",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "social_icon",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "label",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/d9eed0ceb2/block-social-icon.png",
   "preview_tmpl": null,
   "schema": {
     "color": {

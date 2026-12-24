@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A card to display an audio file",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Audio card",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "audio_card",
-  "preview_field": null,
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/e5c17ee20d/audio-card.png",
+  "preview_field": "heading",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/22288815a9/block-audio-card.png",
   "preview_tmpl": null,
   "schema": {
     "audio_file": {

@@ -1,20 +1,21 @@
 {
   "color": null,
   "description": "A list of logos",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Logo list",
+  "folder": "Sections",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "logo_list",
   "preview_field": "label",
-  "preview_image": null,
+  "preview_image": "https://a.storyblok.com/f/296154492299094/9ef7d02ad6/block-logo-list.png",
   "preview_tmpl": null,
   "schema": {
     "background_color": {
       "datasource_slug": "background-colors",
       "default_value": "bg-light-gray",
+      "description": "Colour behind the whole section.",
       "display_name": "Section background",
       "id": "2wJAabOGSSK6qU8f0RDjpw",
       "options": [
@@ -35,7 +36,7 @@
       "use_uuid": true
     },
     "background_image": {
-      "description": "optional",
+      "description": "Optional image behind the whole section, over the background colour.",
       "display_name": "Section background image",
       "filetypes": [
         "images"
@@ -48,7 +49,7 @@
     "background_image_opacity": {
       "decimals": 0,
       "default_value": "100",
-      "description": "Adjust opacity to blend the background image into the background",
+      "description": "How strongly the background image shows (0–100). Lower values blend it into the background colour.",
       "display_name": "Background image opacity",
       "id": "Txirds3EQfqyX9rx_5ykwg",
       "max_value": 100,
@@ -60,7 +61,7 @@
     },
     "gap": {
       "default_value": "md",
-      "description": "The spacing between elements inside this section",
+      "description": "Space between the parts of this section (header, content, closing).",
       "display_name": "Gap",
       "id": "7vH4U7WEQVSgDwPfX4JrpQ",
       "options": [
@@ -133,7 +134,7 @@
     },
     "spacing_vertical": {
       "default_value": "py-24",
-      "description": "Control spacing size on the top/bottom",
+      "description": "Space above and below the section.",
       "display_name": "Vertical spacing",
       "id": "iGETJEFLTU2rML5SOJZkyA",
       "options": [
@@ -190,6 +191,7 @@
     },
     "text_align": {
       "default_value": "text-center",
+      "description": "Alignment of the section's text. Centred text is left-aligned on phones.",
       "display_name": "Text alignment",
       "id": "2AlYQEDVQ4C34d6Sro0mJA",
       "options": [
@@ -215,7 +217,7 @@
     },
     "width": {
       "default_value": "default",
-      "description": "Control the max width of this content",
+      "description": "Maximum width of the section's content.",
       "display_name": "Width",
       "id": "G8UVgVIYQh-HNI_uuY0j5w",
       "options": [

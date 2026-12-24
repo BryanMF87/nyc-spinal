@@ -1,3 +1,4 @@
+import { storyblokEditable } from "@storyblok/react";
 import { Icon } from "@iconify/react/dist/iconify.js";
 
 const ListItem = ({blok}) => {
@@ -10,7 +11,7 @@ const ListItem = ({blok}) => {
     } = blok;
 
     return (
-        <div className={`flex items-start gap-3 text-left`}>
+        <div {...storyblokEditable(blok)} className={`flex items-start gap-3 text-left`}>
             <Icon 
                 icon={icon.icon}
                 className={`${icon_color} w-6 h-6 shrink-0`} 

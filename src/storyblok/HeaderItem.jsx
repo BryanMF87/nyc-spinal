@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
-import { StoryblokComponent } from "@storyblok/react";
+import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
 import { storyHref } from "@/lib/links";
 
 const HeaderItem = ({ blok }) => {
   return (
-    <div className="relative group focus-within">
+    <div {...storyblokEditable(blok)} className="relative group focus-within">
       <Link
         href={storyHref(blok.link?.cached_url)}
         className="flex items-center space-x-1 text-default hover:text-secondary"

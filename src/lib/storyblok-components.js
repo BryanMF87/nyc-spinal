@@ -12,6 +12,7 @@ import AppointmentPage from "@/templates/Appointment";
 import ConditionTemplate from "@/storyblok/ConditionTemplate";
 import ProcedureTemplate from "@/storyblok/ProcedureTemplate";
 import Page from "@/storyblok/Page";
+import GlobalSettings from "@/storyblok/GlobalSettings";
 import Header from "@/storyblok/Header";
 import HeaderItem from "@/storyblok/HeaderItem";
 import RichText from "@/storyblok/RichText";
@@ -67,6 +68,7 @@ const rawComponents = {
       header_item: HeaderItem,
       sub_menu_item: SubMenuItem,
       page: Page,
+      global_settings: GlobalSettings,
 
     // legacy page templates still used by stories (conditions/procedures lists; the draft "appointment" story)
       appointment_page: AppointmentPage,

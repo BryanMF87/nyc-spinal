@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A page listing all procedures available",
-  "display_name": null,
-  "folder": "PageTemplateBlocks",
+  "display_name": "Procedures page",
+  "folder": "Sections",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "procedures_page",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "headline",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/af5370c97f/block-procedures-page.png",
   "preview_tmpl": null,
   "schema": {
     "button_text": {

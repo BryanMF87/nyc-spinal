@@ -1,14 +1,14 @@
 {
   "color": null,
   "description": "",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Location",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "location",
-  "preview_field": null,
+  "preview_field": "headline",
   "preview_image": null,
   "preview_tmpl": null,
   "schema": {

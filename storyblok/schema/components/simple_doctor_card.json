@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "Display doctor information in a card",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Simple doctor card",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "simple_doctor_card",
   "preview_field": "name",
-  "preview_image": null,
+  "preview_image": "https://a.storyblok.com/f/296154492299094/9e9f92c7cd/block-simple-doctor-card.png",
   "preview_tmpl": null,
   "schema": {
     "image": {

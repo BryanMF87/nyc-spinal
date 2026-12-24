@@ -1,7 +1,7 @@
 import { useId, useState } from "react";
 import { Icon } from "@iconify/react/dist/iconify.js";
 import { ChevronUp, ChevronDown } from "lucide-react";
-import { StoryblokComponent } from "@storyblok/react";
+import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
 
 const AccordionGroup = ({ blok }) => {
   const [activeId, setActiveId] = useState(blok.body[0]?._uid);
@@ -15,7 +15,7 @@ const AccordionGroup = ({ blok }) => {
   };
 
   return (
-    <div>
+    <div {...storyblokEditable(blok)}>
       <div className="flex flex-col gap-2.5 flex-wrap">
         {blok.body.map((item) => {
           const isActive = activeId === item._uid;

@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": null,
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Button",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "button",
-  "preview_field": null,
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/8d0f61ea4d/screenshot-2026-02-26-145443.png",
+  "preview_field": "text",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/50ee144473/block-button.png",
   "preview_tmpl": null,
   "schema": {
     "arrow_icon": {

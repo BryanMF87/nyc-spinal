@@ -4,10 +4,13 @@ import { StoryblokComponent } from "@storyblok/react";
 import { EditorContext } from "@/storyblok/BlokErrorBoundary";
 
 // Header + footer from the global-settings story around any page content.
+// The story is a Global settings content type (`header` and `footer` fields); the
+// fallback reads the older shape, a Page whose body holds both, until it's converted.
 export default function SiteShell({ globals, isEditor = false, hideGlobals = false, children }) {
-  const body = globals?.content?.body ?? [];
-  const header = body.find((blok) => blok.component === "header");
-  const footer = body.find((blok) => blok.component === "footer");
+  const content = globals?.content ?? {};
+  const body = content.body ?? [];
+  const header = content.header?.[0] ?? body.find((blok) => blok.component === "header");
+  const footer = content.footer?.[0] ?? body.find((blok) => blok.component === "footer");
 
   return (
     <EditorContext.Provider value={isEditor}>

@@ -1,20 +1,21 @@
 {
   "color": "var(--sb-color-accent-background-pink-lace)",
   "description": "A 2 column layout",
-  "display_name": null,
-  "folder": "LayoutBlocks",
+  "display_name": "Two columns",
+  "folder": "Sections",
   "icon": "layout-panel-top",
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "two_columns",
   "preview_field": "label",
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/03c5941fb7/2-column-layout.png",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/68da4debbd/block-two-columns.png",
   "preview_tmpl": null,
   "schema": {
     "background_color": {
       "datasource_slug": "background-colors",
       "default_value": "bg-light-gray",
+      "description": "Colour behind the whole section.",
       "display_name": "Section background",
       "id": "hDAmhkHwRoGfe1GkbkBP_g",
       "options": [
@@ -35,7 +36,7 @@
       "use_uuid": true
     },
     "background_image": {
-      "description": "optional",
+      "description": "Optional image behind the whole section, over the background colour.",
       "display_name": "Section background image",
       "filetypes": [
         "images"
@@ -48,7 +49,7 @@
     "background_image_opacity": {
       "decimals": 0,
       "default_value": "100",
-      "description": "Adjust opacity to blend the background image into the background",
+      "description": "How strongly the background image shows (0–100). Lower values blend it into the background colour.",
       "display_name": "Background image opacity",
       "id": "9-kDbdYxSvygAyKMUW6DXA",
       "max_value": 100,
@@ -60,6 +61,7 @@
     },
     "gap": {
       "default_value": "md",
+      "description": "Space between the two columns.",
       "id": "yqpfy6YCSwuY_OwrBLs2ZQ",
       "options": [
         {
@@ -100,7 +102,6 @@
     "left_column": {
       "component_group_denylist": [],
       "component_group_whitelist": [
-        "28e61d71-7742-4ac5-a3b5-6336797a7acc",
         "9425d90e-1760-4e41-8e19-2347e9ba2889"
       ],
       "component_tag_denylist": [],
@@ -175,7 +176,6 @@
     "right_column": {
       "component_group_denylist": [],
       "component_group_whitelist": [
-        "28e61d71-7742-4ac5-a3b5-6336797a7acc",
         "9425d90e-1760-4e41-8e19-2347e9ba2889"
       ],
       "component_tag_denylist": [],
@@ -217,7 +217,7 @@
     },
     "spacing_vertical": {
       "default_value": "py-24",
-      "description": "Control spacing size on the top/bottom",
+      "description": "Space above and below the section.",
       "display_name": "Vertical spacing",
       "id": "ulStF2TARtWHwHsHYalLsQ",
       "options": [
@@ -286,6 +286,7 @@
     },
     "text_align": {
       "default_value": "text-center",
+      "description": "Alignment of the section's text. Centred text is left-aligned on phones.",
       "display_name": "Text alignment",
       "id": "lj_m3HyxS8WEwMlH3ind3w",
       "options": [
@@ -311,7 +312,7 @@
     },
     "width": {
       "default_value": "default",
-      "description": "Control the max width of this content",
+      "description": "Maximum width of the section's content.",
       "display_name": "Width",
       "id": "AZtoCITuREu746NpOWMZ7w",
       "options": [

@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "The most common card type to build with",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Card",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "card",
   "preview_field": "heading",
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/fccdb3773f/screenshot-2026-02-26-145359.png",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/21fa3b4b38/block-card.png",
   "preview_tmpl": "",
   "schema": {
     "background_color": {
@@ -24,8 +24,7 @@
     "body": {
       "component_group_denylist": [],
       "component_group_whitelist": [
-        "9425d90e-1760-4e41-8e19-2347e9ba2889",
-        "28e61d71-7742-4ac5-a3b5-6336797a7acc"
+        "9425d90e-1760-4e41-8e19-2347e9ba2889"
       ],
       "component_tag_denylist": [],
       "component_tag_whitelist": [],

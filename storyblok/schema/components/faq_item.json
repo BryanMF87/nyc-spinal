@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "Goes inside faq section",
-  "display_name": null,
-  "folder": "depreciated",
+  "display_name": "FAQ item",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "faq_item",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "question",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/2a24baa517/block-faq-item.png",
   "preview_tmpl": null,
   "schema": {
     "answer": {

@@ -1,8 +1,8 @@
 {
   "color": null,
   "description": "",
-  "display_name": null,
-  "folder": null,
+  "display_name": "Condition",
+  "folder": "Content types",
   "icon": null,
   "internal_tags": [],
   "is_nestable": false,

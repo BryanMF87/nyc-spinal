@@ -1,10 +1,10 @@
-import { StoryblokComponent } from "@storyblok/react";
+import { StoryblokComponent, storyblokEditable } from "@storyblok/react";
 import Heading from "./Heading";
 import { sbImage } from "@/lib/sb-image";
 
 export default function SimpleDoctorCard({ blok }) {
   return (
-    <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+    <div {...storyblokEditable(blok)} className="bg-white rounded-2xl shadow-lg overflow-hidden">
       
       {/* Doctor Image */}
       {blok.image?.filename && (

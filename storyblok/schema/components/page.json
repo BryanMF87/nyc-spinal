@@ -1,8 +1,8 @@
 {
   "color": "var(--sb-color-accent-background-pale-lavender)",
   "description": null,
-  "display_name": null,
-  "folder": null,
+  "display_name": "Page",
+  "folder": "Content types",
   "icon": "layout-panel-top",
   "internal_tags": [],
   "is_nestable": false,
@@ -13,27 +13,17 @@
   "preview_tmpl": null,
   "schema": {
     "body": {
-      "component_denylist": [],
       "component_group_denylist": [],
-      "component_group_whitelist": [],
+      "component_group_whitelist": [
+        "28e61d71-7742-4ac5-a3b5-6336797a7acc"
+      ],
       "component_tag_denylist": [],
       "component_tag_whitelist": [],
-      "component_whitelist": [
-        "hero",
-        "hero_banner",
-        "card_grid",
-        "logo_list",
-        "feature_banner",
-        "featured_card",
-        "cta_banner",
-        "two_columns",
-        "cta_section"
-      ],
       "id": "5ulUJSgxT3SlYdeBmYnFBg",
       "pos": 1,
       "required": true,
       "restrict_components": true,
-      "restrict_type": "",
+      "restrict_type": "groups",
       "type": "bloks"
     },
     "seo": {

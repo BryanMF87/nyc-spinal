@@ -1,15 +1,15 @@
 {
   "color": "var(--sb-color-accent-background-light-red)",
   "description": "Use this for h1-h6 heading texts",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Heading",
+  "folder": "Elements",
   "icon": "align-left",
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "heading",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "title",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/004491f3f9/block-heading.png",
   "preview_tmpl": null,
   "schema": {
     "color": {

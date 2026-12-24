@@ -1,0 +1,44 @@
+{
+  "color": null,
+  "description": "Site-wide header and footer. One story only (global-settings).",
+  "display_name": "Global settings",
+  "folder": "Content types",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": false,
+  "is_root": true,
+  "name": "global_settings",
+  "preview_field": null,
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "footer": {
+      "component_whitelist": [
+        "footer"
+      ],
+      "description": "The site footer: locations, links and contact details.",
+      "display_name": "Footer",
+      "id": "AzXw7RfyQHGaBcjuAu1Nww",
+      "maximum": 1,
+      "pos": 1,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    },
+    "header": {
+      "component_whitelist": [
+        "header"
+      ],
+      "description": "The site header: logo and main navigation.",
+      "display_name": "Header",
+      "id": "g2Bi6EgTQIChjGxx5VrXZg",
+      "maximum": 1,
+      "pos": 0,
+      "required": true,
+      "restrict_components": true,
+      "restrict_type": "",
+      "type": "bloks"
+    }
+  }
+}

@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A card with an image/video asset on top",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Media card",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "media_card",
-  "preview_field": null,
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/d0484ceffb/media-card-thumbnail.png",
+  "preview_field": "heading",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/1f1135f857/block-media-card.png",
   "preview_tmpl": null,
   "schema": {
     "asset": {

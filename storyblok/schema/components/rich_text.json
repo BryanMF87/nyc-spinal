@@ -1,17 +1,26 @@
 {
   "color": null,
   "description": "A blok of stylized text",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Rich text",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "rich_text",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "label",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/d2870251a5/block-rich-text.png",
   "preview_tmpl": null,
   "schema": {
+    "label": {
+      "description": "Note for editors, shown under the block name in the layout; not shown on the page.",
+      "display_name": "Label",
+      "id": "LbrY0vH8TfKzXBBDTZ-7jg",
+      "pos": 0,
+      "required": false,
+      "translatable": false,
+      "type": "text"
+    },
     "max_width": {
       "default_value": "max-w-none",
       "id": "L5pVVuSmRuOMRjYc5rYlTA",
@@ -37,7 +46,7 @@
           "value": "lg"
         }
       ],
-      "pos": 0,
+      "pos": 1,
       "type": "option",
       "use_uuid": true
     },
@@ -48,12 +57,12 @@
         "text_align",
         "max_width"
       ],
-      "pos": 2,
+      "pos": 3,
       "type": "tab"
     },
     "text": {
       "id": "AmpTpAaqTDuVjknjwKa_cQ",
-      "pos": 1,
+      "pos": 2,
       "required": true,
       "style_options": [
         {
@@ -85,7 +94,7 @@
           "value": "text-right"
         }
       ],
-      "pos": 3,
+      "pos": 4,
       "type": "option",
       "use_uuid": true
     }

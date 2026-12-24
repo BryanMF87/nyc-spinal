@@ -25,6 +25,7 @@ const EXCEPTIONS = {
   // Storyblok components with no entry in the code map
   noReactComponent: {
     accordion_item: "rendered by its parent, AccordionGroup",
+    faq_item: "rendered by its parent, ProcedureTemplate (procedure.faqs)",
     location: "unused; kept for possible future use (decision 2026-12-18)",
     physician: "unused content type; kept for possible future use (decision 2026-12-18)",
   },

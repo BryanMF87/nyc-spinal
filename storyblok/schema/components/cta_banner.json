@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A call to action banner",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "CTA banner",
+  "folder": "Sections",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "cta_banner",
   "preview_field": "label",
-  "preview_image": null,
+  "preview_image": "https://a.storyblok.com/f/296154492299094/514f77cf41/block-cta-banner.png",
   "preview_tmpl": null,
   "schema": {
     "background": {
@@ -25,6 +25,7 @@
     "background_color": {
       "datasource_slug": "background-colors",
       "default_value": "bg-light-gray",
+      "description": "Colour behind the whole section.",
       "display_name": "Section background",
       "id": "mKP4kcgMTKWDVnjRru2zDw",
       "options": [
@@ -45,7 +46,7 @@
       "use_uuid": true
     },
     "background_image": {
-      "description": "optional",
+      "description": "Optional image behind the whole section, over the background colour.",
       "display_name": "Section background image",
       "filetypes": [
         "images"
@@ -58,7 +59,7 @@
     "background_image_opacity": {
       "decimals": 0,
       "default_value": "100",
-      "description": "Adjust opacity to blend the background image into the background",
+      "description": "How strongly the background image shows (0–100). Lower values blend it into the background colour.",
       "display_name": "Background image opacity",
       "id": "9jIQdLJMQeWFuKmiCezKNA",
       "max_value": 100,
@@ -118,7 +119,7 @@
     },
     "spacing_vertical": {
       "default_value": "py-24",
-      "description": "Control spacing size on the top/bottom",
+      "description": "Space above and below the section.",
       "display_name": "Vertical spacing",
       "id": "y2vSj1w5RT-1wtDoWrA6qw",
       "options": [
@@ -190,6 +191,7 @@
     },
     "text_align": {
       "default_value": "text-center",
+      "description": "Alignment of the section's text. Centred text is left-aligned on phones.",
       "display_name": "Text alignment",
       "id": "RMvNfNmWSFSsEtRcVOLk1w",
       "options": [
@@ -215,7 +217,7 @@
     },
     "width": {
       "default_value": "default",
-      "description": "Control the max width of this content",
+      "description": "Maximum width of the section's content.",
       "display_name": "Width",
       "id": "X5VihgL2Qva3B7nWBorXdw",
       "options": [

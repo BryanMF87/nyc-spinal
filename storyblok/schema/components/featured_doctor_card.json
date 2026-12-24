@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A fancy version of the simple doctor card",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Featured doctor card",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "featured_doctor_card",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "name",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/40633555a1/block-featured-doctor-card.png",
   "preview_tmpl": null,
   "schema": {
     "buttons": {

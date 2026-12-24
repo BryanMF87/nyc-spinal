@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "Subtext for a heading component",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Subheading",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "subheading",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "title",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/c718eb6a9a/block-subheading.png",
   "preview_tmpl": null,
   "schema": {
     "color": {

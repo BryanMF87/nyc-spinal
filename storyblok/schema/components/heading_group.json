@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "Groups together multiple headings / subheadings",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Heading group",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "heading_group",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "label",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/47fff0d582/block-heading-group.png",
   "preview_tmpl": null,
   "schema": {
     "alignment": {
@@ -27,7 +27,7 @@
           "value": "center"
         }
       ],
-      "pos": 3,
+      "pos": 4,
       "type": "option",
       "use_uuid": true
     },
@@ -51,7 +51,7 @@
           "value": "sm"
         }
       ],
-      "pos": 4,
+      "pos": 5,
       "type": "option",
       "use_uuid": true
     },
@@ -64,7 +64,7 @@
       ],
       "id": "4XN0E1UwSM2M2bdSkyHltA",
       "minimum": 1,
-      "pos": 0,
+      "pos": 1,
       "required": true,
       "restrict_components": true,
       "restrict_type": "",
@@ -72,9 +72,18 @@
     },
     "intro": {
       "id": "h0PFcMHZQ529GxN0fk2oRg",
-      "pos": 1,
+      "pos": 3,
       "translatable": true,
       "type": "richtext"
+    },
+    "label": {
+      "description": "Note for editors, shown under the block name in the layout; not shown on the page.",
+      "display_name": "Label",
+      "id": "tHkYvjTJR7iUMWzUIUK7OA",
+      "pos": 0,
+      "required": false,
+      "translatable": false,
+      "type": "text"
     },
     "tab-6d738676-d0c2-4786-9f3b-25d377709108": {
       "display_name": "Style",
@@ -83,7 +92,7 @@
         "alignment",
         "gap"
       ],
-      "pos": 0,
+      "pos": 2,
       "type": "tab"
     }
   }

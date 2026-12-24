@@ -1,10 +1,11 @@
+import { storyblokEditable } from "@storyblok/react";
 import { Icon } from "@iconify/react/dist/iconify.js";
 
 const FooterLocation = ({ blok }) => {
   const isPhone = blok.google_map_link?.url?.startsWith("tel:");
 
   return (
-    <div className="relative flex">
+    <div {...storyblokEditable(blok)} className="relative flex">
       <div className="flex items-start space-x-4 bg-gray-800/50 p-6 rounded-lg backdrop-blur-sm border border-gray-800 w-full">
         <Icon icon={blok.icon?.icon} className="w-6 h-6 text-blue-400 flex-shrink-0" />
         <div className="space-y-2">

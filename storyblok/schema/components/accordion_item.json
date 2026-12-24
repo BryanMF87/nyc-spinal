@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "The basic building blok for all accordian group bloks",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Accordion item",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "accordion_item",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "title",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/d7c13b9a1a/block-accordion-item.png",
   "preview_tmpl": null,
   "schema": {
     "content": {

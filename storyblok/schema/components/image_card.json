@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A featured image with text overlay",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Image card",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "image_card",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "heading",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/2766848c90/block-image-card.png",
   "preview_tmpl": null,
   "schema": {
     "decor": {

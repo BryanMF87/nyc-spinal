@@ -121,11 +121,22 @@ The static export runs on GoDaddy unchanged: `out/` plus `public/.htaccess` (red
 
 Documentation: https://www.storyblok.com/docs/guide/introduction
 
-## Important bloks
-- **Page:** the foundation of about 90% of the site. Added automatically when you create a story.
-- **Condition / Procedure template:** the foundation for reusable condition and procedure pages. These don't use Page.
-- **Section:** used directly on content types to start a new section of content. It holds all other bloks.
-- **Layout:** bloks such as `layout_2_col` and `grid` organise smaller bloks, and are used directly inside Section bloks.
+## How the block library is organised
+Four folders, following atomic design (decisions and history in [docs/STORYBLOK_CONTENT_AUDIT.md](docs/STORYBLOK_CONTENT_AUDIT.md)):
+
+| Folder | What's in it | Where editors can add it |
+|---|---|---|
+| **Content types** | Page, Condition, Procedure, Global settings (and Physician, unused) | when creating a story |
+| **Sections** | Hero, Hero banner, Card grid, Two columns, Logo list, Feature banner, Featured card, CTA banner, CTA section, and the two listing pages | a Page's body only |
+| **Elements** | headings, text, buttons, media, cards, grids, accordions | inside sections, columns and cards |
+| **Globals** | Header, Footer and their parts; SEO | the Global settings story; a page's SEO field |
+
+"depreciated" holds old templates until they're deleted.
+
+- **Allow-lists follow the folders:** a Page body accepts the Sections folder; columns, cards, grids and accordion panels accept the Elements folder. A few fields name their blocks (Card grid's items, a CTA's buttons). Allow-lists only limit what editors can add; existing content always renders.
+- **Every section has a Label** as its first field: a note for editors, shown under the block name in the layout and never on the page. It's usually the section's heading. Elements show their own heading or title instead (Heading group and Rich text have a Label for this).
+- **Display names, help text and thumbnails:** every block in use has a display name and a screenshot of itself as its preview image (asset folder "Block thumbnails"). Give a new block both.
+- **Header and footer** live in the `global-settings` story. The site reads them from a Global settings content type (`header` and `footer` fields) and still accepts the older shape, a Page whose body holds both.
 
 ## The content model in git
 `storyblok/schema/` holds the block library as JSON: one file per component, plus the folders, the colour datasources (`datasources/`) and the languages. It's the record of the content model and its history.

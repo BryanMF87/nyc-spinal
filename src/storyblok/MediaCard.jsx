@@ -1,3 +1,5 @@
+import { storyblokEditable } from "@storyblok/react";
+
 import { useEffect, useState } from "react";
 import Heading from "./Heading";
 import TranscriptToggle, { hasRichText } from "@/components/TranscriptToggle";
@@ -22,7 +24,7 @@ const MediaCard = ({ blok }) => {
   const roundTop = asset?.filename ? "rounded-t-none" : "rounded-t-xl";
 
   return (
-    <div className="flex flex-col h-fit overflow-hidden shadow-lg bg-white rounded-xl theme-light">
+    <div {...storyblokEditable(blok)} className="flex flex-col h-fit overflow-hidden shadow-lg bg-white rounded-xl theme-light">
       {/* Media */}
       {asset?.filename?.trim() && (
         <div className="relative bg-gray-100 w-full h-48 rounded-t-xl">

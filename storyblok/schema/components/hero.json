@@ -1,8 +1,8 @@
 {
   "color": null,
   "description": "The main hero component on the home page",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Hero",
+  "folder": "Sections",
   "icon": null,
   "internal_tags": [
     "Home page"
@@ -11,7 +11,7 @@
   "is_root": false,
   "name": "hero",
   "preview_field": "label",
-  "preview_image": "//a.storyblok.com/f/286588373298994/x/8d947d83bf/hero-thumbnail.png",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/1d1ffb5797/block-hero.png",
   "preview_tmpl": null,
   "schema": {
     "background_image": {

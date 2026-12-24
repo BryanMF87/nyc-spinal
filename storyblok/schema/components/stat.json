@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "Display data as a statistic",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Stat",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "stat",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "statistic",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/5e4567940e/block-stat.png",
   "preview_tmpl": null,
   "schema": {
     "statistic": {

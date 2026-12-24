@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "",
-  "display_name": null,
-  "folder": "GlobalBlocks",
+  "display_name": "Footer",
+  "folder": "Globals",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": true,
   "name": "footer",
   "preview_field": null,
-  "preview_image": null,
+  "preview_image": "https://a.storyblok.com/f/296154492299094/f6a4d2365e/block-footer.png",
   "preview_tmpl": null,
   "schema": {
     "copyright_text": {

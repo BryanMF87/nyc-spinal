@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "A single card that acts like a drop-down accordion menu",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "Accordion card",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "accordion_card",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "title",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/f87fb8149b/block-accordion-card.png",
   "preview_tmpl": null,
   "schema": {
     "body": {

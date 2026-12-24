@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "for the submenu of the main header navigation",
-  "display_name": "Submenu Item",
-  "folder": "GlobalBlocks",
+  "display_name": "Sub menu item",
+  "folder": "Globals",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "sub_menu_item",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "title",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/c370e99275/block-sub-menu-item.png",
   "preview_tmpl": null,
   "schema": {
     "link": {

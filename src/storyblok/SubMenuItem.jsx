@@ -1,3 +1,4 @@
+import { storyblokEditable } from "@storyblok/react";
 import Link from "next/link";
 import { storyHref } from "@/lib/links";
 
@@ -6,6 +7,7 @@ const SubMenuItem = ({blok}) => {
     
     return (
         <Link
+            {...storyblokEditable(blok)}
             href={storyHref(blok.link?.cached_url)}
             onClick={(e) => {
                 e.currentTarget.blur(); // removes mouse hover focus context

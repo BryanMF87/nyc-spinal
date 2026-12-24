@@ -1,8 +1,8 @@
 {
   "color": null,
   "description": "Where you put metadata for SEO purposes",
-  "display_name": null,
-  "folder": "GlobalBlocks",
+  "display_name": "SEO",
+  "folder": "Globals",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,

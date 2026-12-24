@@ -1,15 +1,15 @@
 {
   "color": null,
   "description": "a simple text item that helps create a list of texts",
-  "display_name": null,
-  "folder": "NestableBlocks",
+  "display_name": "List item",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,
   "is_root": false,
   "name": "list_item",
-  "preview_field": null,
-  "preview_image": null,
+  "preview_field": "label",
+  "preview_image": "https://a.storyblok.com/f/296154492299094/133ce2d925/block-list-item.png",
   "preview_tmpl": null,
   "schema": {
     "icon": {
