@@ -38,7 +38,7 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
   - [x] the general Section block (`section_wrapper`) replaced by purpose-built section blocks on all 19 pages, then deleted
   - [x] unused and merged blocks deleted; `basic_card` renamed to `card`
   - [x] Phase 6: labels on every section, four folders with allow-lists, display names, preview text, help text, thumbnails, Global settings content type
-  - [ ] convert the `global-settings` story to the Global settings type (after `main` has the code)
+  - [x] `global-settings` story converted to the Global settings type (2026-12-24)
   - [ ] decide whether to flatten section headers (one nesting level less)
 
 - [ ] **Condition and procedure pages can't be clicked in the Visual Editor.** Their templates (`ConditionTemplate.jsx`, `ProcedureTemplate.jsx`) render the content type's fields directly and have no `storyblokEditable` markers, so clicking the preview selects nothing on these 64 pages (editing in the side panel works). Add the markers to the template's root and field areas.
