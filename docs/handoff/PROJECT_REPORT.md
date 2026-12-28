@@ -1,6 +1,6 @@
 # New website: project report
 
-**For:** New York Center for Spinal Disorders · **Date:** 28 December 2026 · **Status:** built, tested and ready to install on the practice's current GoDaddy hosting (see `INSTALL.md`).
+**For:** New York Center for Spinal Disorders · **Date:** 28 December 2026 · **Status:** built, tested and ready to install on the practice's current GoDaddy hosting (see the install guide, `INSTALL.pdf`).
 
 ## Summary
 
@@ -26,7 +26,7 @@ The new site uses **Next.js**, a widely used, actively maintained framework, in 
 - **Every page is built in advance as a complete HTML file.** Search engines see the full content, and pages load quickly.
 - **No keys are in the site.** Content is fetched while the site is built, never by visitors' browsers.
 - **It runs on the existing GoDaddy hosting** as plain files, with no server software or database to maintain or patch.
-- **Known security findings dropped from 67 to 3.** Those 3 are in a tool used only while building the site, not in the files visitors receive, and a planned Next.js upgrade removes them.
+- **Known security findings dropped from 67 to 4.** All 4 are in tools used only while building the site, not in the files visitors receive. Routine updates, including a planned Next.js upgrade, remove them.
 - **The trade-off:** because pages are built in advance, a change published in Storyblok appears on the live site a few minutes later rather than instantly.
 
 ### Hosting: stays on GoDaddy
@@ -141,20 +141,22 @@ Other possible improvements are small, under 0.2 seconds each:
 
 | # | Item | Who |
 |---|---|---|
-| 1 | **Confirm the 23 old addresses** in the appendix of `INSTALL.md`. | The practice |
+| 1 | **Confirm the 23 old addresses** in the appendix of the install guide. | The practice |
 | 2 | **Choose `www` or no `www`** (the package uses no `www`). | The practice |
 | 3 | **Ownership of the Storyblok account:** all text, images, videos and documents live there, and the site loads its images and media from it. Agree who owns the account and its plan, and add the editors who need access. | The practice and the developer |
-| 4 | **Automatic publishing:** the practice adds the GoDaddy SFTP login, and optionally a Sucuri API key, as secrets in GitHub (see `INSTALL.md`). Without them, each update is uploaded by hand. | The practice |
+| 4 | **Automatic publishing:** the practice adds the GoDaddy SFTP login, and optionally a Sucuri API key, as secrets in GitHub (see the install guide). Without them, each update is uploaded by hand. | The practice |
 | 5 | **Hosting for the editor's live preview:** the preview runs on Vercel's free plan, which is for non-commercial use. For a live practice site, either move it to a free host that allows commercial use, or use Vercel's paid plan. | The practice and the developer |
 | 6 | **Legal review** of the accessibility statement and the Section 1557 page (section 2). | The practice's counsel |
 | 7 | **Online booking (optional):** if wanted, a HIPAA-compliant scheduling service, embedded in the site. | The practice |
 | 8 | **Analytics (optional):** if wanted, a privacy-safe tool chosen with health-privacy rules in mind. | The practice and counsel |
 | 9 | **GoDaddy's monitoring script:** ask GoDaddy hosting support to switch it off (section 1). | The practice |
-| 10 | **Small content touch-ups (optional), in Storyblok:** | Editors |
-|   | - the two "Learn more" links on Our Doctors | |
-|   | - the About page's social-sharing title, which shows the old domain name | |
-|   | - three condition names written in lowercase or with hyphens ("cervical myelopathy", "cervical fracture", "Cervical-Facet Syndrome") | |
-|   | - short descriptions for four conditions whose list card opens with background rather than a definition (Sacroiliac Joint Dysfunction, Post-Laminectomy Syndrome, Lumbar Facet Joint Syndrome and Lumbar Kyphosis) | |
+| 10 | **Small content touch-ups (optional),** listed below. | Editors, in Storyblok |
+
+The content touch-ups:
+- the two "Learn more" links on Our Doctors
+- the About page's social-sharing title, which shows the old domain name
+- three condition names written in lowercase or with hyphens ("cervical myelopathy", "cervical fracture", "Cervical-Facet Syndrome")
+- short descriptions for four conditions whose list card opens with background rather than a definition (Sacroiliac Joint Dysfunction, Post-Laminectomy Syndrome, Lumbar Facet Joint Syndrome and Lumbar Kyphosis)
 
 ## 5. Services the site relies on
 

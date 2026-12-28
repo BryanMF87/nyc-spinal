@@ -12,8 +12,9 @@ Allow about an hour, including the backup and the checks.
 |---|---|
 | `site/` | The website: every file that goes into `public_html`, including the hidden `.htaccess` file. |
 | `site.zip` | The same files as `site/`, zipped, for uploading through GoDaddy's cPanel File Manager. |
-| `INSTALL.md` | This guide. |
-| `PROJECT_REPORT.md` | What was built and why, the performance results and the accessibility results. |
+| `INSTALL.pdf` | This guide. |
+| `PROJECT_REPORT.pdf` | The project report: what was built and why, the performance results and the accessibility results. |
+| `INSTALL.md`, `PROJECT_REPORT.md` | The same two documents as plain text (Markdown), for developers. |
 | `ACCESSIBILITY_SCAN.txt` | The automated accessibility scan of these exact files. |
 | `BUILD_INFO.txt` | When the files were built, from which version of the code, and which checks they passed. |
 
@@ -86,14 +87,14 @@ curl -I https://nyspinaldisorders.com/this-does-not-exist/
 ```
 The first line should show `404`, and the list should include `strict-transport-security` and `x-content-type-options: nosniff`.
 
-**Expected console messages.** If you open the browser's developer console, you may see "Report Only" messages that mention `img1.wsimg.com`. GoDaddy adds its own monitoring script to every page it hosts, and the site's security policy reports it without blocking anything. They're harmless. To remove the script, ask GoDaddy hosting support to switch it off; `PROJECT_REPORT.md` recommends this.
+**Expected console messages.** If you open the browser's developer console, you may see "Report Only" messages that mention `img1.wsimg.com`. GoDaddy adds its own monitoring script to every page it hosts, and the site's security policy reports it without blocking anything. They're harmless. To remove the script, ask GoDaddy hosting support to switch it off; the project report recommends this.
 
 ## Step 6: Tell Google
 
 1. Open [Google Search Console](https://search.google.com/search-console) for nyspinaldisorders.com. If the practice hasn't set it up yet, add the domain and follow Google's verification steps.
 2. Under **Sitemaps**, submit `https://nyspinaldisorders.com/sitemap.xml`.
 3. For two weeks, check **Pages** for addresses Google can't find, and send them to the developer.
-4. After about a month, **Core Web Vitals** shows the speed real visitors experience. The test results in `PROJECT_REPORT.md` are lab measurements.
+4. After about a month, **Core Web Vitals** shows the speed real visitors experience. The test results in the project report are lab measurements.
 
 ## If something goes wrong: undo
 

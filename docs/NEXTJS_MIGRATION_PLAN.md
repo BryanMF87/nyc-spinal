@@ -283,6 +283,7 @@ The repo is fully usable without this. Everything in "Ready now" is built and te
   - `site/` and `site.zip`
   - the install guide `docs/handoff/INSTALL.md`, for manual cPanel or SFTP upload: backup, `.htaccess` merge, Sucuri, checks, Search Console and rollback
   - `docs/handoff/PROJECT_REPORT.md`: decisions, Core Web Vitals and accessibility, plus the decisions the client must make
+  - both documents as tagged PDFs as well as Markdown
   - the accessibility scan of that build, and build info
 - [x] **Found 2026-12-28:** GoDaddy's cPanel hosting injects a monitoring script (`img1.wsimg.com`) into every HTML page. It's documented for the client, with a recommendation to opt out through GoDaddy support. It must be settled before CSP enforcement (docs/CSP.md, risk 8).
 

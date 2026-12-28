@@ -8,8 +8,9 @@
 // Output (git-ignored): handoff/nyc-spinal-website-<date>/
 //   site/                   the files for the web root (public_html), including .htaccess
 //   site.zip                the same files, for cPanel's upload-and-extract
-//   INSTALL.md              from docs/handoff/INSTALL.md
-//   PROJECT_REPORT.md       from docs/handoff/PROJECT_REPORT.md
+//   INSTALL.pdf / .md       from docs/handoff/INSTALL.md
+//   PROJECT_REPORT.pdf / .md  from docs/handoff/PROJECT_REPORT.md
+//                           (PDFs printed by Chrome: tagged for screen readers, with bookmarks)
 //   ACCESSIBILITY_SCAN.txt  the axe-core scan of this exact build
 //   BUILD_INFO.txt          when, which commit, what was checked
 //
@@ -19,10 +20,70 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawn, spawnSync } from "node:child_process";
+import { marked } from "marked";
+import puppeteer from "puppeteer-core";
 
 const OUT = "out";
 const DOMAIN = "https://nyspinaldisorders.com";
 const DOCS = ["INSTALL.md", "PROJECT_REPORT.md"];
+const CHROME = [
+  process.env.CHROME_PATH,
+  "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "/usr/bin/google-chrome",
+  "/usr/bin/google-chrome-stable",
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+].find((p) => p && fs.existsSync(p));
+
+// Print styles for the PDFs: brand blues for headings and links, dark body text.
+const PDF_CSS = `
+  html { font-family: "Segoe UI", Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #1f2937; }
+  body { margin: 0; }
+  h1 { font-size: 20pt; line-height: 1.2; color: #003666; margin: 0 0 8pt; }
+  h2 { font-size: 14pt; color: #003666; margin: 18pt 0 6pt; padding-bottom: 3pt; border-bottom: 1px solid #c9d6e3; break-after: avoid; }
+  h3 { font-size: 11.5pt; color: #003666; margin: 12pt 0 4pt; break-after: avoid; }
+  p, ul, ol { margin: 0 0 7pt; }
+  ul, ol { padding-left: 18pt; }
+  li { margin: 2pt 0; }
+  a { color: #0062b1; }
+  strong { color: #111827; }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 9pt; background: #f1f4f8; padding: 0 2pt; border-radius: 2pt; overflow-wrap: anywhere; }
+  pre { background: #f1f4f8; padding: 6pt 8pt; border-radius: 3pt; white-space: pre-wrap; }
+  pre code { background: none; padding: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 4pt 0 10pt; font-size: 9pt; }
+  th, td { border: 1px solid #c9d6e3; padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  th { background: #eaf0f6; color: #003666; }
+  tr { break-inside: avoid; }
+`;
+const escapeHtml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+async function writePdfs(dir) {
+  if (!CHROME) throw new Error("Chrome not found for the PDFs. Set CHROME_PATH to your Chrome executable.");
+  const browser = await puppeteer.launch({ executablePath: CHROME, headless: true });
+  try {
+    const page = await browser.newPage();
+    for (const doc of DOCS) {
+      const md = fs.readFileSync(path.join("docs", "handoff", doc), "utf8");
+      const title = escapeHtml((md.match(/^# (.+)$/m) || [, doc])[1]);
+      await page.setContent(
+        `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${title}</title><style>${PDF_CSS}</style></head><body>${marked.parse(md)}</body></html>`,
+        { waitUntil: "load" },
+      );
+      await page.pdf({
+        path: path.join(dir, doc.replace(/\.md$/, ".pdf")),
+        format: "Letter",
+        margin: { top: "0.7in", bottom: "0.8in", left: "0.75in", right: "0.75in" },
+        printBackground: true,
+        tagged: true, // accessible PDF: headings, lists and tables are marked up for screen readers
+        outline: true, // bookmarks from the headings
+        displayHeaderFooter: true,
+        headerTemplate: "<span></span>",
+        footerTemplate: `<div style="font-family: Arial, sans-serif; font-size: 8px; color: #4b5563; width: 100%; text-align: center;">${title} · page <span class="pageNumber"></span> of <span class="totalPages"></span></div>`,
+      });
+    }
+  } finally {
+    await browser.close();
+  }
+}
 const allowDirty = process.argv.includes("--allow-dirty");
 
 const fail = (msg) => {
@@ -99,7 +160,7 @@ fs.writeFileSync(
     "Automated accessibility scan of the files in site/",
     `Run: ${date} ${time} (local time), with axe-core, WCAG 2.0 and 2.1 Level A and AA rules plus best practices.`,
     "Every page is scanned at desktop (1366 px) and phone (390 px) width, then again with each menu and accordion opened.",
-    "Automated tools find only part of all accessibility problems; see PROJECT_REPORT.md for the manual checks and limits.",
+    "Automated tools find only part of all accessibility problems; see the project report (PROJECT_REPORT.pdf) for the manual checks and limits.",
     "",
     scanText
       .split(/\r?\n/)
@@ -115,6 +176,12 @@ fs.writeFileSync(
 const site = path.join(dest, "site");
 fs.cpSync(OUT, site, { recursive: true }); // includes .htaccess
 for (const doc of DOCS) fs.copyFileSync(path.join("docs", "handoff", doc), path.join(dest, doc));
+try {
+  await writePdfs(dest);
+} catch (e) {
+  fs.rmSync(dest, { recursive: true, force: true });
+  fail(`making the PDFs failed: ${e.message}`);
+}
 
 let files = 0;
 let bytes = 0;
@@ -156,7 +223,7 @@ fs.writeFileSync(
     `Pages:              ${pages}, plus the 404 page`,
     `Domain:             ${DOMAIN} (canonical URLs and sitemap)`,
     "Search indexing:    allowed (robots.txt allows crawling and lists sitemap.xml)",
-    `Redirects:          ${redirects.active.length} active, ${redirects.awaiting.length} awaiting confirmation (see INSTALL.md)`,
+    `Redirects:          ${redirects.active.length} active, ${redirects.awaiting.length} awaiting confirmation (see the install guide)`,
     `Files:              ${files} files, ${(bytes / 1024 / 1024).toFixed(1)} MB (site/ and site.zip hold the same files)`,
     "",
     "Checks passed on this build:",
@@ -169,5 +236,5 @@ fs.writeFileSync(
 
 console.log(`\nPackage ready: ${path.resolve(dest)}`);
 console.log(`  site/ and site.zip: ${files} files, ${(bytes / 1024 / 1024).toFixed(1)} MB`);
-console.log(`  ${[...DOCS, "ACCESSIBILITY_SCAN.txt", "BUILD_INFO.txt"].join(", ")}`);
+console.log(`  ${[...DOCS.map((d) => d.replace(/\.md$/, ".pdf")), ...DOCS, "ACCESSIBILITY_SCAN.txt", "BUILD_INFO.txt"].join(", ")}`);
 if (dirty) console.log("  Trial build: made with uncommitted changes. Commit and run again before giving it to the client.");

@@ -126,7 +126,7 @@ The static export runs on GoDaddy unchanged: `out/` plus `public/.htaccess` (red
 
 The result goes to `handoff/nyc-spinal-website-<date>/` (git-ignored) and contains:
 - `site/` and `site.zip`, the same files
-- `INSTALL.md` and `PROJECT_REPORT.md`, copied from [docs/handoff/](docs/handoff/). These are the client-facing install guide and the decisions, Core Web Vitals and accessibility report. Edit them there.
+- `INSTALL` and `PROJECT_REPORT`, each as PDF and Markdown, made from [docs/handoff/](docs/handoff/). These are the client-facing install guide and the decisions, Core Web Vitals and accessibility report. Edit them there. Chrome prints the PDFs (through `marked` and `puppeteer-core`) as tagged, accessible PDFs with bookmarks.
 - `ACCESSIBILITY_SCAN.txt`, the scan of that exact build
 - `BUILD_INFO.txt`, the commit and the checks
 
