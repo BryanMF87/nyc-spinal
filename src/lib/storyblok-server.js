@@ -4,12 +4,6 @@ import crypto from "crypto";
 import { cache } from "react";
 import { apiPlugin } from "@storyblok/js"; // same version @storyblok/react 5.4.4 uses
 
-// 'component.field' pairs whose story references Storyblok should resolve
-export const RELATIONS = [
-  "conditions_page.conditions",
-  "procedures_page.procedures",
-];
-
 const SPACE_ID = "296154492299094";
 export const isExport = process.env.BUILD_MODE === "export";
 
@@ -69,7 +63,6 @@ export const getStory = cache(async (slug, draft = false) => {
   try {
     const { data } = await api.get(`cdn/stories/${slug}`, {
       version: draft ? "draft" : "published",
-      resolve_relations: RELATIONS.join(","),
       ...(draft ? { cv: Date.now() } : EXPORT_CV && { cv: EXPORT_CV }),
     });
     return data.story;

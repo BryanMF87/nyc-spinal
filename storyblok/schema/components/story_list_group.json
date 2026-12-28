@@ -9,7 +9,7 @@
   "is_root": false,
   "name": "story_list_group",
   "preview_field": "heading",
-  "preview_image": null,
+  "preview_image": "https://a.storyblok.com/f/296154492299094/6b29206491/block-story-list-group.png",
   "preview_tmpl": null,
   "schema": {
     "filter": {

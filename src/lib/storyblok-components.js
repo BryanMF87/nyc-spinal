@@ -6,8 +6,6 @@
 import { storyblokInit } from "@storyblok/react";
 import { withBlokBoundary, MissingBlok } from "@/storyblok/BlokErrorBoundary";
 import Hero from "@/storyblok/Hero";
-import AllConditions from "@/templates/AllConditions";
-import AllProcedures from "@/templates/AllProcedures";
 import AppointmentPage from "@/templates/Appointment";
 import ConditionTemplate from "@/storyblok/ConditionTemplate";
 import ProcedureTemplate from "@/storyblok/ProcedureTemplate";
@@ -71,12 +69,10 @@ const rawComponents = {
       page: Page,
       global_settings: GlobalSettings,
 
-    // legacy page templates still used by stories (conditions/procedures lists; the draft "appointment" story)
+    // content types with their own templates; appointment_page is a legacy template kept for the draft "appointment" story
       appointment_page: AppointmentPage,
       condition: ConditionTemplate,
-      conditions_page: AllConditions,
       procedure: ProcedureTemplate,
-      procedures_page: AllProcedures,
 
 
     // Page building components
