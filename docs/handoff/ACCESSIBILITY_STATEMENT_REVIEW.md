@@ -168,7 +168,7 @@ Heading: **About this statement**
 ## 6. Side findings (outside the statement, noticed while checking)
 - **Home page `<title>`** is "Meet Dr. Neel Shah – Board-Certified Orthopedic Spine Surgeon | NY Spinal Disorders". The `home` story's SEO title appears to have been copied from Dr. Shah's page.
 - The **footer "sitemap" link** points to `https://nyspinaldisorders.com/api/sitemap.xml`, which returns 404 on the current live site.
-- `feeschedule.zip` lives in another Storyblok space (286588373298994). Relevant to the "move heavy media" TODO.
+- `feeschedule.zip` lived in another Storyblok space (286588373298994). Resolved 2026-12-28: it's now copied into this space and the link points there.
 
 
 ---

@@ -158,7 +158,7 @@ It covers three patterns:
 **8. Tighter allow-lists on the remaining open fields.**
 - `sub_section.body` accepts anything today. It's restricted to Rich text, Table, Card (which replaces the publication and presentation cards) and Grid.
 - `grid.items` and the column fields keep folder-based lists, set to Elements.
-- `faq_item` and `accordion_item` are kept out of general fields with a deny list. That gets tested on a scratch block before being relied on.
+- `faq_item` and `accordion_item` are kept out of general fields by a folder of their own, Child blocks (decided 2026-12-28 instead of a deny list; done, see Progress).
 
 **9. Global settings content type** (decided 2026-12-19: do it).
 - **Today:** the header and footer live in a `page` story's body, so the page body can't be strict without also allowing Header and Footer.
@@ -286,10 +286,14 @@ It covers three patterns:
   - **Global settings** content type `global_settings` (`header`, `footer`, one each). Code reads it and still accepts the old Page shape; the two render identically. The `global-settings` story was converted on 2026-12-24, after `main` had the code (`6d42429`): its one Header and one Footer moved unchanged into the new fields (the Page's empty `seo` list was dropped), published in English only. The stand-in rebuilt, and Home, About and Contact are identical to before apart from the build id.
   - **Editor markers** added to 12 components that had none (List item, Map, Thumbnail card, Media card, Simple doctor card, Accordion group, Header item, Sub menu item, Footer link, Footer location, Conditions and Procedures pages): clicking them in the Visual Editor now selects them. Editor mode only; the export is identical on 87/87 pages.
   - **Thumbnails:** screenshots of 45 blocks as they appear on the site (local server build in editor mode), uploaded to the asset folder "Block thumbnails" and set as each block's preview image. None for Location, Physician, Icon (only stored in Card's icon field) or SEO. The capture script isn't in the repo.
+- **Child blocks folder** done 2026-12-28 (Bryan's decision): a new top-level folder, Child blocks, holds FAQ item and Accordion item. No folder allow-list includes it, so they're offered only where a field names them: FAQ item in Condition and Procedure FAQs (and the depreciated FAQ section), Accordion item in Accordion group. Before the move they also appeared in every Elements field (Hero body, columns, Card body, Grid items, Accordion item content). All 39 stories with FAQ items and both stories with accordion items already use them only in those fields, so nothing is left outside the lists. Only the folder changed on the two blocks (checked field by field). The folder is top-level because Storyblok doesn't document whether a folder allow-list covers subfolders.
 
 ## Open questions
-- **Deny lists:** test in the editor whether a deny list can keep FAQ item and Accordion item out of the general Elements menus.
-- **Flatter section headers:** let a section's Header field take Heading, Subheading and Rich text directly instead of a Heading group (one level less; unwraps 11 Heading groups in Card grid and Logo list). Bryan has no preferred fix yet.
+- **Listing pages:** `conditions_page` and `procedures_page` each bundle a hero, a search box and a hand-picked story list into one block, with hard-coded headings. All Conditions lists only 8 of the 36 published conditions; 28 are reachable only from the sitemap or, for 3 of them, from Home. Proposal (2026-12-28, not yet approved): the existing Hero plus one shared list section that fills itself from published stories of a chosen type, replacing both blocks.
+- **Rich-text fields can embed any block:** fields with no block restriction (Rich text's text, Condition description, overview and patient info, Heading group intro, the transcripts, Image card text) probably offer every block through the editor's insert-block button, and the site's rich-text renderer has no resolver, so an embedded block wouldn't show. No content does this today. Not yet tested in the editor.
+
+## Decided 2026-12-28
+- **Section headers stay as they are** (no flattening): a section's Header field keeps taking a Heading group.
 
 ## Decided 2026-12-19 (Bryan's review)
 - **Dr. Shah's publication and presentation cards:** merge into Card (change 5b). Condition: Card mustn't become a mega block, so it gains one field and no others.
