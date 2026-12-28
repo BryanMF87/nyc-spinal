@@ -17,7 +17,7 @@ One codebase builds in two modes:
 
 Key files:
 - `src/app/[[...slug]]/page.js`: one route for every page; it fetches the story and builds the page's metadata from its `seo` blok.
-- `src/lib/storyblok-server.js`: the server-only Storyblok client (tokens, `getStory`, `getAllPages`, editor-signature check, `RELATIONS`).
+- `src/lib/storyblok-server.js`: the server-only Storyblok client (tokens, `getStory`, `getAllPages`, `getStoriesByType`, editor-signature check).
 - `src/lib/storyblok-components.js`: the map of Storyblok component names to React components. **Register every new blok here.**
 - `src/storyblok/`: the blok components. `BlokErrorBoundary.jsx` wraps each one, so a broken blok shows a notice in the editor and nothing to visitors, instead of breaking the page.
 - `src/app/sitemap.js`, `src/app/robots.js`, `src/app/not-found.js`, `src/app/error.js`.
@@ -38,6 +38,7 @@ Key files:
 | `npm run schema:pull` | Save the Storyblok content model (components, folders, colour datasources, languages) to `storyblok/schema/`. Needs `STORYBLOK_MANAGEMENT_TOKEN`. Run it after changing anything in Storyblok's block library, then commit. |
 | `npm run schema:check` | Check the code against `storyblok/schema/`: every mapped component exists, every usable component has React code, allowed blocks exist, and fields read in code exist (warnings). Runs in CI. |
 | `npm run htaccess` | Regenerate `public/.htaccess` (from `docs/REDIRECT_MAP.md` and `security-headers.mjs`) and the security headers in `vercel.json` |
+| `npm.cmd run handoff` | Build the **client handoff package**: the production export (indexing on), smoke test, production checks, accessibility scan, then `handoff/nyc-spinal-website-<date>/` with `site/`, `site.zip`, the install guide and the project report. See [Going live on GoDaddy](#going-live-on-godaddy). |
 
 ## Local development
 
@@ -116,6 +117,20 @@ In Vercel → Deployments, open the last good deployment → **Instant Rollback*
 
 ## Going live on GoDaddy
 The static export runs on GoDaddy unchanged: `out/` plus `public/.htaccess` (redirects from the old site's URLs, HTTPS, the bare domain, the 404 page, security and cache headers). The full checklist is in [docs/NEXTJS_MIGRATION_PLAN.md](docs/NEXTJS_MIGRATION_PLAN.md), under "Handoff checklist". It covers the SFTP and Sucuri secrets, the webhook relay, and confirming the 23 hand-matched redirects in [docs/REDIRECT_MAP.md](docs/REDIRECT_MAP.md).
+
+**The package for the client:** `npm.cmd run handoff` (from a clean, committed tree). It builds the export with `ALLOW_INDEXING=true`, so the output is indexable, unlike every Vercel build. It refuses to package if:
+- a page is `noindex`
+- the canonical domain is wrong
+- a redirect points at a missing page
+- the accessibility scan fails
+
+The result goes to `handoff/nyc-spinal-website-<date>/` (git-ignored) and contains:
+- `site/` and `site.zip`, the same files
+- `INSTALL.md` and `PROJECT_REPORT.md`, copied from [docs/handoff/](docs/handoff/). These are the client-facing install guide and the decisions, Core Web Vitals and accessibility report. Edit them there.
+- `ACCESSIBILITY_SCAN.txt`, the scan of that exact build
+- `BUILD_INFO.txt`, the commit and the checks
+
+The content is a snapshot of what's published at build time, so make a new package whenever content changes before launch.
 
 # Content model (Storyblok)
 

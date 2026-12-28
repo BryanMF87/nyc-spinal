@@ -26,7 +26,8 @@
     "test:a11y": "node scripts/a11y-scan.mjs",
     "schema:pull": "node scripts/pull-schema.mjs",
     "schema:check": "node scripts/check-schema.mjs",
-    "thumbnails": "node scripts/thumbnails.mjs"
+    "thumbnails": "node scripts/thumbnails.mjs",
+    "handoff": "cross-env ALLOW_INDEXING=true npm run build:export && npm run test:export && node scripts/handoff.mjs"
   },
   "browserslist": {
     "production": [

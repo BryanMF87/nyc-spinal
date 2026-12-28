@@ -218,4 +218,6 @@ const print = (title, map) => {
 print("WARNINGS (best practice or known issues; not failing):", warnings);
 print("FAILURES (WCAG 2.1 A/AA, heading outline, Content Security Policy):", failures);
 console.log(`\n${done} page views scanned. ${failures.size} failing rule(s), ${warnings.size} warning rule(s).`);
+// --list: name every page scanned (the handoff package keeps this as evidence).
+if (args.includes("--list")) console.log(`\nPages scanned (${paths.length}), each at ${Object.keys(VIEWPORTS).join(" and ")} width:\n${paths.map((p) => `  ${p}`).join("\n")}`);
 process.exit(failures.size ? 1 : 0);

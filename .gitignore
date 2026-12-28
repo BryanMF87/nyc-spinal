@@ -36,3 +36,6 @@ next-env.d.ts
 
 # Block thumbnail screenshots (npm run thumbnails)
 /.thumbnails
+
+# Client handoff packages (npm run handoff)
+/handoff

@@ -279,16 +279,18 @@ The repo is fully usable without this. Everything in "Ready now" is built and te
 - [x] **GoDaddy deploy job** (`deploy-godaddy` in `.github/workflows/site.yml`). It skips itself until these GitHub Actions secrets exist: `GODADDY_SFTP_HOST`, `GODADDY_SFTP_USER`, `GODADDY_SFTP_PASSWORD`, plus optional `SUCURI_API_KEY` and `SUCURI_API_SECRET`. Optional repository variables: `GODADDY_SFTP_PATH` (default `public_html`) and `GODADDY_DELETE_STALE` (default `false`).
 - [x] **The `main` CI build sets `ALLOW_INDEXING=true`,** so the `site` artifact is exactly what GoDaddy should serve. Vercel builds never set it.
 - [x] **"Deploy now":** GitHub → Actions → Site → Run workflow (branch `main`).
+- [x] **Client handoff package (2026-12-28):** `npm.cmd run handoff` builds the production export and checks it. It writes `handoff/nyc-spinal-website-<date>/` with:
+  - `site/` and `site.zip`
+  - the install guide `docs/handoff/INSTALL.md`, for manual cPanel or SFTP upload: backup, `.htaccess` merge, Sucuri, checks, Search Console and rollback
+  - `docs/handoff/PROJECT_REPORT.md`: decisions, Core Web Vitals and accessibility, plus the decisions the client must make
+  - the accessibility scan of that build, and build info
+- [x] **Found 2026-12-28:** GoDaddy's cPanel hosting injects a monitoring script (`img1.wsimg.com`) into every HTML page. It's documented for the client, with a recommendation to opt out through GoDaddy support. It must be settled before CSP enforcement (docs/CSP.md, risk 8).
 
 ### To do at handoff
 - [ ] **Confirm the 23 hand-matched redirects** in `docs/REDIRECT_MAP.md` with the content owner. Change each row's Match column to `confirmed`, then run `npm run htaccess` and commit.
 - [ ] **Storyblok → GoDaddy trigger.** Storyblok's webhook can't send the auth header GitHub requires, so add a small relay: for example a route on the `preview` deployment, `/api/storyblok-publish?secret=…`, that calls GitHub's `repository_dispatch` (`storyblok-publish`) with a fine-grained token limited to this repo. The workflow already listens for it. Until then, use "Deploy now" after publishing.
 - [ ] **Check the Sucuri cache-clear call** against Sucuri's current API documentation, using the client's key.
-- [ ] **Manual fallback, documented for the client:**
-  - download the `site` artifact from the latest successful `main` run
-  - upload its contents to `public_html`, including the hidden `.htaccess` file
-  - clear Sucuri
-  - roll back by re-uploading the previous artifact (they're kept for 14 days)
+- [x] **Manual fallback, documented for the client:** `docs/handoff/INSTALL.md` (in every handoff package). The CI `site` artifact from a `main` run holds the same files, kept for 14 days.
 - [ ] **Editor guide:** publishing goes live after the build and upload, about 3–6 minutes.
 
 - [ ] **Accessibility statement (legal text): only with the client's law team.** The published statement is UserWay's stock template: it describes an "accessibility menu" widget the site doesn't have, uses the wrong domain (nycspinaldisorders.com), and has no date, response time or known limitations. The review and a proposed rewrite are archived in `docs/handoff/ACCESSIBILITY_STATEMENT_REVIEW.md`. Open questions for counsel: the conformance wording (WCAG 2.1 AA; whether HHS's 2024 Section 504 rule applies), who monitors compliance@spine-nyc.com, the response time, and which other formats staff can provide.
