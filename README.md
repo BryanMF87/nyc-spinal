@@ -122,22 +122,22 @@ The static export runs on GoDaddy unchanged: `out/` plus `public/.htaccess` (red
 Documentation: https://www.storyblok.com/docs/guide/introduction
 
 ## How the block library is organised
-Five folders, following atomic design (decisions and history in [docs/STORYBLOK_CONTENT_AUDIT.md](docs/STORYBLOK_CONTENT_AUDIT.md)):
+Four folders, following atomic design (decisions and history in [docs/STORYBLOK_CONTENT_AUDIT.md](docs/STORYBLOK_CONTENT_AUDIT.md)):
 
 | Folder | What's in it | Where editors can add it |
 |---|---|---|
 | **Content types** | Page, Condition, Procedure, Global settings (and Physician, unused) | when creating a story |
-| **Sections** | Hero, Hero banner, Card grid, Two columns, Logo list, Feature banner, Featured card, CTA banner, CTA section, and the two listing pages | a Page's body only |
-| **Elements** | headings, text, buttons, media, cards, grids, accordion groups | inside sections, columns and cards |
-| **Child blocks** | FAQ item, Accordion item | only in the one field made for them (a Condition's or Procedure's FAQs; an Accordion group) |
+| **Sections** | Hero, Hero banner, Card grid, Two columns, Logo list, Feature banner, Featured card, CTA banner, CTA section, Story list | a Page's body only |
+| **Elements** | headings, text, buttons, media, cards, grids, accordions; child items such as FAQ item, Accordion item and Story list group | inside sections, columns and cards |
 | **Globals** | Header, Footer and their parts; SEO | the Global settings story; a page's SEO field |
 
 "depreciated" holds old templates until they're deleted.
 
-- **Allow-lists follow the folders:** a Page body accepts the Sections folder; columns, cards, grids and accordion panels accept the Elements folder. A few fields name their blocks (Card grid's items, a CTA's buttons). Allow-lists only limit what editors can add; existing content always renders.
-- **Child blocks and Globals are in no folder allow-list,** so their blocks only appear in fields that name them. A block that only makes sense inside one parent goes in Child blocks, with the parent's field naming it. Keep that folder top-level: Storyblok doesn't document whether a folder allow-list also covers its subfolders.
+- **Allow-lists follow the folders:** a Page body accepts the Sections folder; columns, cards, grids and accordion panels accept the Elements folder. A few fields name their blocks (Card grid's items, a CTA's buttons, Accordion group's items, the FAQ fields). Allow-lists only limit what editors can add; existing content always renders.
+- **Child items stay in Elements** (decided 2026-12-28): FAQ item, Accordion item and Story list group don't need a folder of their own. The rule is only that nothing but a section can be added directly to a page.
+- **Story list** lists every published story of one content type (Conditions or Procedures) as linked cards, A to Z, with a search box; optional Story list groups split it under headings (the Procedures page groups by surgical and non-surgical). The stories aren't picked in the block: the server fetches them when the page is built (`src/lib/story-list-data.js`), so a newly published condition appears after the publish rebuild without editing the listing page. Card text is the story's short description; conditions without one use the first sentence of their overview (or the SEO description), procedures their hero description. To list another content type, add it to `SOURCES` in that file and to the block's "Stories" option.
 - **Every section has a Label** as its first field: a note for editors, shown under the block name in the layout and never on the page. It's usually the section's heading. Elements show their own heading or title instead (Heading group and Rich text have a Label for this).
-- **Display names, help text and thumbnails:** every block in use has a display name and a screenshot of itself as its preview image (asset folder "Block thumbnails"). Give a new block both.
+- **Display names, help text and thumbnails:** every block in use has a display name and a screenshot of itself as its preview image (asset folder "Block thumbnails"). Give a new block both. `npm run thumbnails` makes the screenshots: build in server mode (`npm.cmd run build`), then `npm run thumbnails -- story_list` shoots the first instance of that block it finds on the site (draft content, as in the editor), uploads it and sets it as the block's preview image. `--dry` only saves the screenshots to `.thumbnails/`; `--all` redoes every block; `card@about#2` picks the third Card on /about/. A replaced thumbnail stays in Assets until deleted there.
 - **Header and footer** live in the `global-settings` story. The site reads them from a Global settings content type (`header` and `footer` fields) and still accepts the older shape, a Page whose body holds both.
 
 ## The content model in git
@@ -150,13 +150,14 @@ Five folders, following atomic design (decisions and history in [docs/STORYBLOK_
 2. Create the React component in `src/storyblok/`. Spread `{...storyblokEditable(blok)}` on its root element so it's clickable in the editor.
 3. Register it in `src/lib/storyblok-components.js`. The key is the Storyblok technical name.
 4. Until it's registered, the editor shows a "No React component for …" notice in its place.
+5. Once a page uses it: `npm run schema:pull`, then `npm run thumbnails -- <name>` for its preview image.
 
 ## Heading levels
 Never hard-code `<h2>`–`<h6>` in a blok. Levels are automatic (`src/lib/heading-level.js`), so pages always have one `<h1>` and no skipped levels. The `<h1>` is the first Heading blok in the hero, whatever its variant; the Heading blok's variant only sets its size and style, never its level.
 - **A card or list item's heading:** `const H = useHeadingTag("item")`, then `<H className="…">`. With the Heading component: `<Heading … kind="item" />`.
 - **A section-style title:** `kind="title"`.
-- **A blok that draws a heading and then renders nested bloks:** wrap the nested bloks in `<ContentBelow level={…} bloks={body}>` (see `SubSection.jsx`).
-- **A blok that is a section:** wrap its body in `<SectionLevel bloks={body}>` (see `SectionWrapper.jsx`).
+- **A blok that draws a heading and then renders nested bloks:** wrap the nested bloks in `<ContentBelow level={…} bloks={body}>` (see `AccordionCard.jsx`, or `StoryList.jsx` for group headings over cards).
+- **A blok that is a section:** render it through `SectionShell`, which wraps the body in `<SectionLevel bloks={body}>` (see `CardGrid.jsx`).
 
 The smoke test and the accessibility scan fail if a page has no `<h1>`, more than one, or skips a level.
 

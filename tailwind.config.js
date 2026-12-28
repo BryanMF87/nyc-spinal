@@ -59,6 +59,14 @@ module.exports = {
   },
   safelist: [
 
+    // Hero banner image opacity (its `opacity` option builds `opacity-${value}`)
+    "opacity-0",
+    "opacity-20",
+    "opacity-40",
+    "opacity-60",
+    "opacity-80",
+    "opacity-100",
+
     // Background colors
     "bg-light-gray",
     "bg-light-blue",

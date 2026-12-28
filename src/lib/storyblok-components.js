@@ -56,6 +56,7 @@ import FeatureBanner from "@/storyblok/FeatureBanner";
 import ListItem from "@/storyblok/ListItem";
 import MediaBlock from "@/storyblok/MediaBlock";
 import CardGrid from "@/storyblok/CardGrid";
+import StoryList from "@/storyblok/StoryList";
 import { asSection } from "@/storyblok/SectionShell";
 
 const rawComponents = {
@@ -82,6 +83,7 @@ const rawComponents = {
 
       // Sections
         card_grid: CardGrid,
+        story_list: StoryList, // renders its Story list groups (story_list_group) itself
         accordion_content: AccordionContent,
 
       // Layouts

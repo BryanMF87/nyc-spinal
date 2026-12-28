@@ -25,7 +25,8 @@
     "local:serve": "node scripts/local-https.mjs",
     "test:a11y": "node scripts/a11y-scan.mjs",
     "schema:pull": "node scripts/pull-schema.mjs",
-    "schema:check": "node scripts/check-schema.mjs"
+    "schema:check": "node scripts/check-schema.mjs",
+    "thumbnails": "node scripts/thumbnails.mjs"
   },
   "browserslist": {
     "production": [

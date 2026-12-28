@@ -1,0 +1,276 @@
+{
+  "color": null,
+  "description": "Every published condition or procedure as linked cards, A to Z, with a search box. New stories appear on their own.",
+  "display_name": "Story list",
+  "folder": "Sections",
+  "icon": null,
+  "internal_tags": [],
+  "is_nestable": true,
+  "is_root": false,
+  "name": "story_list",
+  "preview_field": "label",
+  "preview_image": null,
+  "preview_tmpl": null,
+  "schema": {
+    "background_color": {
+      "datasource_slug": "background-colors",
+      "default_value": "bg-light-gray",
+      "description": "Colour behind the whole section.",
+      "display_name": "Section background",
+      "id": "qBk9VrCUT5uVaSVLtKFgfw",
+      "options": [
+        {
+          "_uid": "ebadefd0-76ab-4ef6-b054-be8b2bd45a08",
+          "name": "white",
+          "value": "white"
+        },
+        {
+          "_uid": "7fefd21f-2681-4a4b-adc4-df933aa6cd7d",
+          "name": "blue",
+          "value": "[]"
+        }
+      ],
+      "pos": 5,
+      "source": "internal",
+      "type": "option",
+      "use_uuid": true
+    },
+    "background_image": {
+      "description": "Optional image behind the whole section, over the background colour.",
+      "display_name": "Section background image",
+      "filetypes": [
+        "images"
+      ],
+      "id": "fI5tZ3WWQCOV2WqRkSBIMQ",
+      "pos": 6,
+      "translatable": true,
+      "type": "asset"
+    },
+    "background_image_opacity": {
+      "decimals": 0,
+      "default_value": "100",
+      "description": "How strongly the background image shows (0–100). Lower values blend it into the background colour.",
+      "display_name": "Background image opacity",
+      "id": "rfGjY65mT5-CmiOxLVhQ-A",
+      "max_value": 100,
+      "min_value": 0,
+      "pos": 7,
+      "steps": 10,
+      "type": "number",
+      "use_uuid": true
+    },
+    "gap": {
+      "default_value": "md",
+      "description": "Space between the parts of this section (header, content, closing).",
+      "display_name": "Gap",
+      "id": "O664D_5ASz64Z7NCmbb3Uw",
+      "options": [
+        {
+          "_uid": "2882edd3-87bc-4c3e-be56-66a4005378c8",
+          "name": "none",
+          "value": "none"
+        },
+        {
+          "_uid": "9eca0b59-681e-4209-9924-72056fe58624",
+          "name": "sm",
+          "value": "sm"
+        },
+        {
+          "_uid": "63701553-7d13-4ef3-82f1-b51e03a8321a",
+          "name": "md",
+          "value": "md"
+        },
+        {
+          "_uid": "9952ed07-a207-46a2-9897-8fd115244d32",
+          "name": "lg",
+          "value": "lg"
+        },
+        {
+          "_uid": "acf8a0a7-a338-46d5-9cab-090edc937500",
+          "name": "xl",
+          "value": "xl"
+        }
+      ],
+      "pos": 11,
+      "type": "option",
+      "use_uuid": true
+    },
+    "groups": {
+      "component_whitelist": [
+        "story_list_group"
+      ],
+      "description": "Optional: headings that split the list, e.g. surgical and non-surgical procedures. Without groups, every story shows in one list.",
+      "display_name": "Groups",
+      "id": "X-A-ieXATL2pww7Km1KoLQ",
+      "pos": 2,
+      "restrict_components": true,
+      "type": "bloks"
+    },
+    "label": {
+      "description": "Note for editors, shown under the block name in the layout; not shown on the page. Usually the section's heading.",
+      "display_name": "Label",
+      "id": "2Z-v9GhmQmaeKwbp0nq6rA",
+      "pos": 0,
+      "required": false,
+      "tooltip": true,
+      "translatable": true,
+      "type": "text"
+    },
+    "link_text": {
+      "default_value": "Learn more",
+      "description": "Shown at the bottom of every card.",
+      "display_name": "Link text",
+      "id": "HtjUT0IqT1aqXmak0pCiLg",
+      "pos": 4,
+      "translatable": true,
+      "type": "text"
+    },
+    "search_placeholder": {
+      "default_value": "Search",
+      "description": "Shown in the empty search box, e.g. \"Search conditions...\".",
+      "display_name": "Search box text",
+      "id": "1-r7UqFmSsSVcO3sELlTMg",
+      "pos": 3,
+      "translatable": true,
+      "type": "text"
+    },
+    "source": {
+      "description": "Which stories to list. Every published story of this type is shown, A to Z; a newly published one appears without editing this page.",
+      "display_name": "Stories",
+      "id": "n-az4ZmjRRuVhSiAYYYy8A",
+      "options": [
+        {
+          "name": "Conditions",
+          "value": "condition"
+        },
+        {
+          "name": "Procedures",
+          "value": "procedure"
+        }
+      ],
+      "pos": 1,
+      "required": true,
+      "type": "option",
+      "use_uuid": true
+    },
+    "spacing_vertical": {
+      "default_value": "py-24",
+      "description": "Space above and below the section.",
+      "display_name": "Vertical spacing",
+      "id": "ZHlsVIP2QtqQK7pcf67Rgw",
+      "options": [
+        {
+          "_uid": "ca7cf089-b01e-4823-bdb7-4380d47bcbe3",
+          "name": "none",
+          "value": "py-0"
+        },
+        {
+          "_uid": "eafbafe1-160a-44d6-928f-ef57f24f866f",
+          "name": "small",
+          "value": "py-8"
+        },
+        {
+          "_uid": "56fede26-dc33-43e1-aa91-f1886517067f",
+          "name": "medium",
+          "value": "py-12"
+        },
+        {
+          "_uid": "bbc0f5d5-22ba-4d8f-833c-2a936a8c682f",
+          "name": "default",
+          "value": "py-16"
+        },
+        {
+          "_uid": "66d65248-77e3-4905-b371-94120b018bae",
+          "name": "large",
+          "value": "py-20"
+        },
+        {
+          "_uid": "d0a12c5d-3629-4e2f-9e7b-080fee6a217f",
+          "name": "x-large",
+          "value": "py-24"
+        }
+      ],
+      "pos": 10,
+      "tooltip": false,
+      "type": "option",
+      "use_uuid": true
+    },
+    "tab-style": {
+      "display_name": "Style",
+      "id": "zSXg",
+      "keys": [
+        "background_color",
+        "background_image",
+        "background_image_opacity",
+        "text_align",
+        "width",
+        "spacing_vertical",
+        "gap"
+      ],
+      "pos": 12,
+      "type": "tab"
+    },
+    "text_align": {
+      "default_value": "text-left",
+      "description": "Alignment of the section's text. Centred text is left-aligned on phones.",
+      "display_name": "Text alignment",
+      "id": "OnfWOtsARO-7_CfDi9vd2Q",
+      "options": [
+        {
+          "_uid": "076d143d-cfa1-4778-a62c-05188a1b1ef1",
+          "name": "left",
+          "value": "text-left"
+        },
+        {
+          "_uid": "92f172f3-3493-45e5-ab18-bd38e190d1fa",
+          "name": "center",
+          "value": "text-center"
+        },
+        {
+          "_uid": "4b71bcbb-ab28-42d7-a42f-7c7491282950",
+          "name": "right",
+          "value": "text-right"
+        }
+      ],
+      "pos": 8,
+      "type": "option",
+      "use_uuid": true
+    },
+    "width": {
+      "default_value": "default",
+      "description": "Maximum width of the section's content.",
+      "display_name": "Width",
+      "id": "Cggrw1pbR1uyiBy3teKL-Q",
+      "options": [
+        {
+          "_uid": "5591b70c-5bfc-4930-bed3-59195bfe5d3e",
+          "name": "small",
+          "value": "small"
+        },
+        {
+          "_uid": "a053966d-c4b9-40f1-bcea-01f21084ede4",
+          "name": "medium",
+          "value": "medium"
+        },
+        {
+          "_uid": "5307ad53-62fe-44f9-b0f6-ed8cdfb025b7",
+          "name": "default",
+          "value": "default"
+        },
+        {
+          "_uid": "a7f92fe0-5172-40a6-ad91-4fbf63961994",
+          "name": "wide",
+          "value": "wide"
+        },
+        {
+          "_uid": "94a3f175-c9b8-4a73-a904-c93bc9b25f5b",
+          "name": "full",
+          "value": "full"
+        }
+      ],
+      "pos": 9,
+      "type": "option",
+      "use_uuid": true
+    }
+  }
+}

@@ -79,6 +79,15 @@ export const getStory = cache(async (slug, draft = false) => {
   }
 });
 
+/** Every story of one content type (e.g. all conditions), draft or published. For the Story list block. */
+export const getStoriesByType = cache(async (contentType, draft = false) => {
+  return client(draft ? previewToken : publicToken).getAll("cdn/stories", {
+    content_type: contentType,
+    version: draft ? "draft" : "published",
+    ...(draft ? { cv: Date.now() } : EXPORT_CV && { cv: EXPORT_CV }),
+  });
+});
+
 /** Every published page slug, for generateStaticParams. */
 // Every published page: { slug, publishedAt }. Used for static params and the sitemap.
 export const getAllPages = cache(async () => {

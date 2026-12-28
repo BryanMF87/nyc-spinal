@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import StoryView from "@/components/StoryView";
 import { getStory, getAllPageSlugs, isValidEditorRequest, isExport } from "@/lib/storyblok-server";
+import { getStoryLists } from "@/lib/story-list-data";
 import { SITE_URL, SITE_NAME, DEFAULT_DESCRIPTION, ALLOW_INDEXING } from "@/lib/site";
 
 const toPath = (slug = []) => (slug.length ? slug.map(decodeURIComponent).join("/") : "home");
@@ -27,8 +28,9 @@ export default async function Page({ params, searchParams }) {
     getStory("global-settings", draft),
   ]);
   if (!story) notFound();
+  const storyLists = await getStoryLists(story, draft); // {} unless the page has a Story list
 
-  return <StoryView story={story} globals={globals} isEditor={draft} />;
+  return <StoryView story={story} globals={globals} isEditor={draft} storyLists={storyLists} />;
 }
 
 // Replaces SEO.jsx + Helmet: same fields, read from the story's `seo` blok.

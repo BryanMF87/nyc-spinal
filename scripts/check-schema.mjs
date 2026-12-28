@@ -26,6 +26,7 @@ const EXCEPTIONS = {
   noReactComponent: {
     accordion_item: "rendered by its parent, AccordionGroup",
     faq_item: "rendered by its parent, ProcedureTemplate (procedure.faqs)",
+    story_list_group: "rendered by its parent, StoryList (story_list.groups)",
     location: "unused; kept for possible future use (decision 2026-12-18)",
     physician: "unused content type; kept for possible future use (decision 2026-12-18)",
   },

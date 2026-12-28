@@ -33,3 +33,6 @@ next-env.d.ts
 
 # Local HTTPS certificate for npm run local (mkcert)
 /.certs
+
+# Block thumbnail screenshots (npm run thumbnails)
+/.thumbnails

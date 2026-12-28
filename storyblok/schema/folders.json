@@ -1,10 +1,5 @@
 [
   {
-    "name": "Child blocks",
-    "parent": null,
-    "uuid": "e44f1bc9-e4fd-4c99-b8a3-04fd1a62e0a3"
-  },
-  {
     "name": "Content types",
     "parent": null,
     "uuid": "bfd626e3-e616-4fa2-8817-00b84a09af27"

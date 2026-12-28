@@ -2,7 +2,7 @@
   "color": null,
   "description": "The basic building blok for all accordian group bloks",
   "display_name": "Accordion item",
-  "folder": "Child blocks",
+  "folder": "Elements",
   "icon": null,
   "internal_tags": [],
   "is_nestable": true,

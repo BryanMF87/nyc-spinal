@@ -40,8 +40,9 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
   - [x] Phase 6: labels on every section, four folders with allow-lists, display names, preview text, help text, thumbnails, Global settings content type
   - [x] `global-settings` story converted to the Global settings type (2026-12-24)
   - [x] section headers stay as they are, no flattening (decided 2026-12-28)
-  - [x] FAQ item and Accordion item moved to a Child blocks folder, offered only in their own fields (2026-12-28)
-  - [ ] replace the two listing blocks (`conditions_page`, `procedures_page`) with the Hero plus one shared, self-filling list section. All Conditions shows only 8 of 36 conditions today. Proposal in the audit doc's open questions.
+  - [x] FAQ item and Accordion item stay in Elements (decided 2026-12-28, after a same-day try with a separate folder)
+  - [x] the two listing blocks (`conditions_page`, `procedures_page`) replaced by Hero banner + Story list, which lists every published condition or procedure on its own (2026-12-28). All Conditions went from 8 to 36 conditions.
+  - [x] block thumbnail script in the repo: `npm run thumbnails` (2026-12-28)
 
 - [ ] **Condition and procedure pages can't be clicked in the Visual Editor.** Their templates (`ConditionTemplate.jsx`, `ProcedureTemplate.jsx`) render the content type's fields directly and have no `storyblokEditable` markers, so clicking the preview selects nothing on these 64 pages (editing in the side panel works). Add the markers to the template's root and field areas.
 
@@ -54,7 +55,7 @@ Findings from a codebase review on 2026-12-14. Items are grouped by priority and
 - [x] **Fix the `Map.jsx` padding bug.** Done in the Next.js migration (2026-12-16). The padding is now applied when an editor ticks the option.
 - [ ] **Delete or replace the broken appointment form.** The `appointment_page` component is kept because an unpublished draft story, "appointment", uses it. [src/pages/Appointment.jsx](src/pages/Appointment.jsx) posts to `/backend/appointment.php`, which doesn't exist on Vercel. However, no published story uses the `appointment_page` template (checked 2026-12-15), so the form can't be reached. If online booking is wanted later, it collects health information (PHI) and needs a HIPAA-appropriate handler: a vendor that has signed a BAA, or an embedded scheduling tool such as ZocDoc.
 - [x] **Default viewport tag and titles.** Done in the Next.js migration: Next.js adds the viewport tag to every page, and `generateMetadata` sets titles from the `seo` blok.
-- [ ] **Finish migrating off the legacy page templates.** Only 3 remain in `src/templates`: `AllConditions` and `AllProcedures` (used as the `conditions_page` and `procedures_page` bloks) and `Appointment` (the draft story). Rebuild them as regular bloks later.
+- [ ] **Finish migrating off the legacy page templates.** `AllConditions` and `AllProcedures` were replaced by the Story list block (2026-12-28). Only `Appointment` (the draft story) remains in `src/templates`.
 - [x] **Delete the dead files that nothing imports:** Done in the Next.js migration (2026-12-16), together with 18 unused legacy templates and the Create React App files.
 - [x] **Clean up dependencies.** Done in the Next.js migration (2026-12-16). Down to 9 runtime and 4 dev packages; `npm audit` went from 67 findings to 3, all from the PostCSS bundled inside Next.js 15, which Next.js 16 fixes.
 - [x] **Replace Create React App.** Done (2026-12-16): Next.js 15. `main` = static export (GoDaddy-ready, on Vercel as the stand-in), `preview` = server mode for the Visual Editor. npm audit went from 67 findings to 3, all from the `postcss` bundled inside Next 15. See docs/NEXTJS_MIGRATION_PLAN.md.
